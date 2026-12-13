@@ -27,6 +27,11 @@
       url: "https://apps.apple.com/us/app/wset-level-1-award-in-beer/id6807272310",
       linkLabel: "View on the US App Store",
     },
+    "glb-2489": {
+      name: "Carta de Caçador Portugal",
+      url: "https://apps.apple.com/pt/app/carta-de-ca%C3%A7ador-portugal/id6801904047",
+      linkLabel: "Ver na App Store de Portugal",
+    },
     "glb-2510": {
       name: "Dance Grade 6 Companion",
       url: "https://apps.apple.com/us/app/dance-grade-6-companion/id6807275950",
