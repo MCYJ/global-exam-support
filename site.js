@@ -37,6 +37,11 @@
       url: "https://apps.apple.com/us/app/dance-grade-6-companion/id6807275950",
       linkLabel: "View on the US App Store",
     },
+    "glb-2512": {
+      name: "SIAS L2 Nuclear Industry",
+      url: "https://apps.apple.com/us/app/sias-l2-nuclear-industry/id6807276557",
+      linkLabel: "View on the US App Store",
+    },
     "glb-2665": {
       name: "Solo Grade 3 Study",
       url: "https://apps.apple.com/gb/app/solo-grade-3-study/id6829988691",
