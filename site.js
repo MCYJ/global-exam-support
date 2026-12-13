@@ -44,6 +44,11 @@
       name: "Musical Theatre Entry 3 Study",
       url: "https://apps.apple.com/gb/app/musical-theatre-entry-3-study/id6829991437",
     },
+    "glb-3009": {
+      name: "ボイラー整備 学習ノート",
+      url: "https://apps.apple.com/jp/app/%E3%83%9C%E3%82%A4%E3%83%A9%E3%83%BC%E6%95%B4%E5%82%99-%E5%AD%A6%E7%BF%92%E3%83%8E%E3%83%BC%E3%83%88/id6826655478",
+      linkLabel: "View on the Japan App Store",
+    },
   };
   const listing = Object.prototype.hasOwnProperty.call(iosListings, app)
     ? iosListings[app]
