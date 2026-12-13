@@ -5,6 +5,11 @@
   if (!app) return;
 
   const iosListings = {
+    "glb-2463": {
+      name: "Finland Hunting Exam Prep",
+      url: "https://apps.apple.com/fi/app/finland-hunting-exam-prep/id6801895338",
+      linkLabel: "View on the Finnish App Store",
+    },
     "glb-2464": {
       name: "GQ ESOL Reading E2",
       url: "https://apps.apple.com/gb/app/gq-esol-reading-e2/id6801917236",
@@ -12,6 +17,10 @@
     "glb-2465": {
       name: "NCFE EL 1 Functional Skills",
       url: "https://apps.apple.com/gb/app/ncfe-el-1-functional-skills/id6801920142",
+    },
+    "glb-2466": {
+      name: "ESB Speech Grade 8 Prep",
+      url: "https://apps.apple.com/gb/app/esb-speech-grade-8-prep/id6801923388",
     },
     "glb-2487": {
       name: "WSET Level 1 Award in Beer",
