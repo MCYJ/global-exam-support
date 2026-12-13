@@ -5,6 +5,14 @@
   if (!app) return;
 
   const iosListings = {
+    "glb-2464": {
+      name: "GQ ESOL Reading E2",
+      url: "https://apps.apple.com/gb/app/gq-esol-reading-e2/id6801917236",
+    },
+    "glb-2465": {
+      name: "NCFE EL 1 Functional Skills",
+      url: "https://apps.apple.com/gb/app/ncfe-el-1-functional-skills/id6801920142",
+    },
     "glb-2487": {
       name: "WSET Level 1 Award in Beer",
       url: "https://apps.apple.com/us/app/wset-level-1-award-in-beer/id6807272310",
