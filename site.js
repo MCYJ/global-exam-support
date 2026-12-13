@@ -5,6 +5,11 @@
   if (!app) return;
 
   const iosListings = {
+    "glb-0007": {
+      name: "PBA Business Analysis Prep",
+      url: "https://apps.apple.com/us/app/pba-business-analysis-prep/id6795573749",
+      linkLabel: "View on the US App Store",
+    },
     "glb-2463": {
       name: "Finland Hunting Exam Prep",
       url: "https://apps.apple.com/fi/app/finland-hunting-exam-prep/id6801895338",
