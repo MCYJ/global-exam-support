@@ -69,3 +69,7 @@
 - Before deploy: source diff/whitespace, local rendered page and app-reference checks. Commit/push alone is not live deployment evidence; public HTTP/body hashes and rendered verification must follow.
 
 - Live deployment confirmed 2026-11-18T20:32:12.600Z: source commit `3a190833c28efa638e2b906c176aeae2326bcbbc`, Pages build status `built` at20:31:42Z. Public privacy URL with app=kor-0258 and site.js both returned HTTPS200 with byte-exact source SHA-256 (`e41f0f510b8ee8259b51661240cb979d4e2bec2a180fc0fa014dfa57143b06f2`, `19f3fac968a67fd7a45a0f1bfe150a42190c6be5076889b4c7c9a603d00384a7`). Actual public browser rendering confirmed the full app name/package and Android version-specific diagnostics section with existing responsive styling. This is website publication, not app review submission or approval.
+
+## 2026-12-14 KST 공개 iOS 앱 지원 경로
+
+- GLB2665·GLB2683·GLB2692의 ASC 영국 지원 URL과 Apple 공개 앱 ID·1.0.0을 직접 대조했다. 공유 지원 페이지에서 이 세 앱에 공개 제목, 기존 참조 코드, 영국 App Store 링크를 표시한다. 나머지 앱 경로와 지원 이메일, 개인정보 안내는 기존 흐름을 유지한다.

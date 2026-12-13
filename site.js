@@ -4,15 +4,42 @@
   const app = raw && /^[a-z0-9-]{1,40}$/.test(raw) ? raw : null;
   if (!app) return;
 
+  const iosListings = {
+    "glb-2665": {
+      name: "Solo Grade 3 Study",
+      url: "https://apps.apple.com/gb/app/solo-grade-3-study/id6829988691",
+    },
+    "glb-2683": {
+      name: "Solo Dance G5 Evidence Study",
+      url: "https://apps.apple.com/gb/app/solo-dance-g5-evidence-study/id6829989008",
+    },
+    "glb-2692": {
+      name: "Musical Theatre Entry 3 Study",
+      url: "https://apps.apple.com/gb/app/musical-theatre-entry-3-study/id6829991437",
+    },
+  };
+  const listing = Object.prototype.hasOwnProperty.call(iosListings, app)
+    ? iosListings[app]
+    : null;
+
   const reference = document.querySelector("#app-reference");
   if (reference) {
     reference.textContent = app === "kor-0258"
       ? "청소년상담사 1급 필기·면접 (KOR-0258) · app.mcyj.examprep.kor0258"
-      : app;
+      : listing ? `${listing.name} (${app.toUpperCase()})` : app;
   }
 
   const intro = document.querySelector("#support-intro");
-  if (intro) intro.textContent = `Help for RushLabs app ${app}.`;
+  if (intro) intro.textContent = listing
+    ? `Help for ${listing.name} by RushLabs.`
+    : `Help for RushLabs app ${app}.`;
+
+  const storeEntry = document.querySelector("#app-store-entry");
+  const storeLink = document.querySelector("#app-store-link");
+  if (listing && storeEntry && storeLink) {
+    storeLink.href = listing.url;
+    storeEntry.hidden = false;
+  }
 
   const supportEmail = document.querySelector("#support-email");
   if (supportEmail) {
