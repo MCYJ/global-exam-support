@@ -5,6 +5,16 @@
   if (!app) return;
 
   const iosListings = {
+    "glb-2487": {
+      name: "WSET Level 1 Award in Beer",
+      url: "https://apps.apple.com/us/app/wset-level-1-award-in-beer/id6807272310",
+      linkLabel: "View on the US App Store",
+    },
+    "glb-2510": {
+      name: "Dance Grade 6 Companion",
+      url: "https://apps.apple.com/us/app/dance-grade-6-companion/id6807275950",
+      linkLabel: "View on the US App Store",
+    },
     "glb-2665": {
       name: "Solo Grade 3 Study",
       url: "https://apps.apple.com/gb/app/solo-grade-3-study/id6829988691",
@@ -38,6 +48,7 @@
   const storeLink = document.querySelector("#app-store-link");
   if (listing && storeEntry && storeLink) {
     storeLink.href = listing.url;
+    if (listing.linkLabel) storeLink.textContent = listing.linkLabel;
     storeEntry.hidden = false;
   }
 
