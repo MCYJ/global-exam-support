@@ -427,6 +427,12 @@
     {
       "en": "Choose Invoice for a sale on credit and Credit note for a return. Enter amounts without a currency symbol. In Job 1 check Invoice, then enter 54, 10.80 and 64.80 in order. Use backspace to edit a number. Show hint explains the calculation and Next job moves on after the total."
     }
+  ],
+  "glb-0876": [
+    "Bitloom: Binary and BCD",
+    {
+      "en": "The first target is 42. Light 32, 8 and 2 and tap Check binary. For BCD, light 4 in TENS and 2 in ONES, then tap Check BCD. Next pair opens 79. Use Show hint to see the weights. Retry missed pairs at the end of the run."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
