@@ -494,6 +494,12 @@
     {
       "en": "In The pier gate, mark sentence B, tap Classify and select Distinguishing. Use the bookmark to save a file. Glossary explains all eight terms. At the end of the round, replay missed or saved files. All cases are invented for study and do not provide legal advice."
     }
+  ],
+  "glb-0414": [
+    "Lifefold: PIES Revision",
+    {
+      "en": "Start with Mina at age 1. Select Emotional for the first story, then tap Next card. Use the name menu to switch people, or Compare to explore both lives at a single stage. Review missed cards reopens observations that need another attempt. These are fictional study examples, not developmental assessments."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
