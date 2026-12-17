@@ -304,6 +304,12 @@
     {
       "en": "Count the gold dots and all equal slices on wheel A. Set the fraction with the plus and minus controls, tap Check, then repeat for B. Choose A, Equal or B and compare the bars. Tap the grid counter to revisit pairs."
     }
+  ],
+  "glb-0983": [
+    "Ink Verdict: Level 2 English",
+    {
+      "en": "Choose a line in a letter. Mark it as a fact, judgement or proposal. Tap Next line to continue. After both letters, compare the views. Use the top counter to retry an issue and the book to review definitions."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
