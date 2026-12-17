@@ -469,11 +469,19 @@
     {
       "ko": "첫 문제에서 아래 슬라이더나 더하기 버튼으로 오른쪽 반력 B를 4 kN으로 맞추고 평형 확인을 누르세요. 다음 문제에서는 B가 10 kN입니다. 하중 실험실에서 위치를 바꿔 양쪽 반력을 비교하세요. 문제로 복귀하면 이전 입력이 유지됩니다. 한국산업인력공단과 무관한 학습용 앱입니다."
     }
+  ],
+  "glb-0717": [
+    "Slovopis: Slovak Interview",
+    {
+      "sk": "V časti Rozhovor odpovedzte nahlas a otvorte pomôcku. V časti Čítanie prečítajte jeden z dvoch príbehov. Spustite písanie, napíšte krátke zhrnutie a porovnajte ho so šiestimi bodmi. Výber iného textu vymaže predchádzajúce zhrnutie. Aplikácia nie je prepojená so štátnymi orgánmi.",
+      "en": "In Rozhovor, answer aloud and reveal the hint. In Čítanie read one of two stories. Start writing with Začať písať, enter a summary and compare it with six points. Selecting another text clears your summary after confirmation. The app is in Slovak and independent of government authorities."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
       const [name, tips] = paid[app];
       const labels = {
+        sk: ["Ako začať", "Platená verzia pre iOS nevyžaduje prihlásenie ani ďalšie nákupy. Na opätovné stiahnutie použite pôvodný Apple účet.", "Iné verzie"],
         cy: ["Dechrau arni", "Nid oes angen mewngofnodi na phrynu dim arall yn y fersiwn taledig ar gyfer iOS. I’w lawrlwytho eto, defnyddiwch yr un cyfrif Apple.", "Fersiynau eraill"],
         gd: ["A’ tòiseachadh", "Chan fheum thu clàradh a-steach no dad eile a cheannach san tionndadh pàighte airson iOS. Cleachd an aon chunntas Apple gus a luchdachadh a-nuas a-rithist.", "Tionndaidhean eile"],
         ko: ["사용 방법", "iOS 유료판은 앱 설치 후 별도 결제나 로그인이 필요하지 않습니다. 다시 설치할 때는 구매한 Apple 계정을 사용하세요.", "이전 버전 및 다른 제품 안내"],
