@@ -409,6 +409,12 @@
     {
       "en": "Use plus and minus to aim the line through both gold points. Each gradient tap changes m by 0.5. On the first line set m to 1 and c to 1, then tap Check line. Move P to y = 5 and tap Check point. Show steps explains the rise and run. Finish the line to retry mistakes."
     }
+  ],
+  "glb-0737": [
+    "Rootkiln: Quadratic Forge",
+    {
+      "en": "Choose the number of distinct real roots and tap Check count. In the first puzzle choose 2, then use tiles 2 and 3 to match sum 5 and product 6. Tap Check factors. For a repeated factor tap a tile twice. For no real roots, complete the square to find the minimum. Use Show hint or Undo while solving."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
