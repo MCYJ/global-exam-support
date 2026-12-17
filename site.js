@@ -415,6 +415,12 @@
     {
       "en": "Choose the number of distinct real roots and tap Check count. In the first puzzle choose 2, then use tiles 2 and 3 to match sum 5 and product 6. Tap Check factors. For a repeated factor tap a tile twice. For no real roots, complete the square to find the minimum. Use Show hint or Undo while solving."
     }
+  ],
+  "glb-0839": [
+    "Slipmatch: Bookkeeping Lab",
+    {
+      "en": "Match entries by name and signed amount. In Case 1 tap Fee and Interest in Bank and check. Tap Deposit and Cheque in Cash book and check. Choose £738 and check the receipt. How it works explains each step. Tap a selected entry again to remove it, or finish a case to revisit mistakes."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
