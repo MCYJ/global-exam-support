@@ -476,6 +476,12 @@
       "sk": "V časti Rozhovor odpovedzte nahlas a otvorte pomôcku. V časti Čítanie prečítajte jeden z dvoch príbehov. Spustite písanie, napíšte krátke zhrnutie a porovnajte ho so šiestimi bodmi. Výber iného textu vymaže predchádzajúce zhrnutie. Aplikácia nie je prepojená so štátnymi orgánmi.",
       "en": "In Rozhovor, answer aloud and reveal the hint. In Čítanie read one of two stories. Start writing with Začať písať, enter a summary and compare it with six points. Selecting another text clears your summary after confirmation. The app is in Slovak and independent of government authorities."
     }
+  ],
+  "glb-0405": [
+    "Scatterdock: Lab Statistics",
+    {
+      "en": "Choose 15.00 mm for the first mean. Read the working below the answer and tap Next set. In Spread lab select a reading and move the slider to compare the mean and sample standard deviation. Reset readings restores the four original values. Missed sets are available after the round."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
