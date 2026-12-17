@@ -84,6 +84,12 @@
   // Start paid download support
   if (intro && !listing) {
     const paid = {
+  "glb-0743": [
+    "Letter Loft: Entry 3 English",
+    {
+      "en": "Drag a word onto a row or tap the up and down arrows. Compare the highlighted letters from top to bottom. Check order explains the first pair that needs attention. Open Shelves and select Retry to revisit a missed set. Turn off Highlight letters to practise without colour hints."
+    }
+  ],
   "glb-0626": [
     "Metric Wharf: Entry 3 Maths",
     {
