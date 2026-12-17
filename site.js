@@ -391,6 +391,12 @@
       "en": "Tap the lower row to change the fourth octet. For the first /26, turn off 16, 4 and 1, then tap Check address. Use Continue for broadcast and the two hosts. Open Prefix lab to compare masks. Finish a missed block to review it.",
       "ja": "下の段で第4オクテットを変更します。最初の /26 では16、4、1をオフにして「答え合わせ」を押します。「次へ」で残りのアドレスを求め、「実験室」でマスクを比較できます。間違えた問題は最後まで解いてから復習できます。"
     }
+  ],
+  "glb-2868": [
+    "Span Trail: Critical Path",
+    {
+      "en": "Use plus and minus to set the finish day and tap Check days. Next, tap every zero-float task, including both branches if they tie. In Delay studio extend one task to compare the baseline and new finish. Choose Back to plan to continue. Complete a missed plan to review it."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
