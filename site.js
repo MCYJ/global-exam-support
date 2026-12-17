@@ -310,6 +310,12 @@
     {
       "en": "Choose a line in a letter. Mark it as a fact, judgement or proposal. Tap Next line to continue. After both letters, compare the views. Use the top counter to retry an issue and the book to review definitions."
     }
+  ],
+  "glb-1542": [
+    "Word Shift: Level 1 English",
+    {
+      "en": "Read the underlined word in its sentence. Reveal a clue, then choose the matching noun or verb meaning. Tap the bookmark to save both uses. The books counter opens My words, with search, Saved and Retry filters."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
