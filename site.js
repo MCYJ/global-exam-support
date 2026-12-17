@@ -451,6 +451,12 @@
     {
       "en": "Read notes A and B. Choose Parallel for Blocks and Associative for Art table, then tap Check pair. Tap Next pair and try Onlooker for Sand tray and Co-operative for Music. Use Guide to compare the stage descriptions. Tap either note to change a tag. Retry missed pairs after pair 25."
     }
+  ],
+  "glb-0831": [
+    "Pawtrace: Activity Budgets",
+    {
+      "en": "On Rabbit, tap the Rest samples at 00:00, 01:30, 02:30 and 03:30. Slide Your estimate to 40% and tap Check budget. Read the chart and tap Next watch. For Red fox, mark the four Feed samples and select 40%. Tap Ethogram for the observation key. Review missed watches after the final chart."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
