@@ -342,6 +342,12 @@
       "en": "Add the customer receipt and supplier payment in the months when cash changes hands. The bars update as you go. Add each month’s net flow to the previous balance, then select the lowest closing amount. Tap the progress count to retry forecasts.",
       "cy": "Cofnodwch y derbyniad gan y cwsmer a’r taliad i’r cyflenwr yn y misoedd pan fydd yr arian yn newid dwylo. Mae’r bariau’n newid wrth i chi weithio. Adiwch lif net pob mis at y balans blaenorol, yna dewiswch y balans cau isaf."
     }
+  ],
+  "glb-0454": [
+    "Reply Studio: Listening Lab",
+    {
+      "en": "Read the message or tap the speaker to hear it. Tap Normal to slow down the next reading. Choose a reply and identify the skill it uses. The bookmark saves a scene and the progress counter opens Saved, Retry and All scenes. Speech is optional and uses the device voice."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
