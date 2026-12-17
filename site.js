@@ -316,6 +316,12 @@
     {
       "en": "Read the underlined word in its sentence. Reveal a clue, then choose the matching noun or verb meaning. Tap the bookmark to save both uses. The books counter opens My words, with search, Saved and Retry filters."
     }
+  ],
+  "kor-0256": [
+    "물류관리사 발주연구소",
+    {
+      "ko": "막대나 더하기·빼기 버튼을 눌러 연간 관련 비용이 가장 낮은 주문량을 고르세요. 주문량 확인 후 하루 출고량에 입고 소요일을 곱하고 안전재고를 더하세요. 상단의 함수 버튼은 계산 원리, 목록 버튼은 오답과 전체 사례를 엽니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
