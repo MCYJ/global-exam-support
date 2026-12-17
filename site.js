@@ -397,6 +397,12 @@
     {
       "en": "Use plus and minus to set the finish day and tap Check days. Next, tap every zero-float task, including both branches if they tie. In Delay studio extend one task to compare the baseline and new finish. Choose Back to plan to continue. Complete a missed plan to review it."
     }
+  ],
+  "glb-2880": [
+    "Driftboard: Kanban Lab",
+    {
+      "en": "Tap all matching cards and choose Check answer. On day 8, Print, Cut and Frame are active. Use Next challenge to practice throughput, age and cycle time. Drag the Time machine slider to replay each day. Return with Back to challenge. Finish a board to retry mistakes."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
