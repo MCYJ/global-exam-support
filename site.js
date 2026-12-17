@@ -384,6 +384,13 @@
     {
       "en": "Look at the stage from the audience. Stage right is on your left. Downstage is near you. Tap a mark for each of the four cues. Show labels adds position codes and Playbill explains them. Tap Replay after the fourth cue to see the sequence. Revisit missed scenes takes you back to an unfinished exercise."
     }
+  ],
+  "glb-2778": [
+    "Subnet Loom: IPv4 Lab",
+    {
+      "en": "Tap the lower row to change the fourth octet. For the first /26, turn off 16, 4 and 1, then tap Check address. Use Continue for broadcast and the two hosts. Open Prefix lab to compare masks. Finish a missed block to review it.",
+      "ja": "下の段で第4オクテットを変更します。最初の /26 では16、4、1をオフにして「答え合わせ」を押します。「次へ」で残りのアドレスを求め、「実験室」でマスクを比較できます。間違えた問題は最後まで解いてから復習できます。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
