@@ -84,6 +84,12 @@
   // Start paid download support
   if (intro && !listing) {
     const paid = {
+  "glb-0775": [
+    "Quarter Stop: Entry 2 Maths",
+    {
+      "en": "Use Hour to change the hour and drag the long red hand to a quarter. Check AM or PM before tapping Check ticket. In Read clock tickets the dial stays still while the buttons change your digital answer. For calendar practice, open All tickets and select Dates. Entered dates use day/month/year order."
+    }
+  ],
   "kor-0106": [
     "실내건축기사 평면공방",
     {
