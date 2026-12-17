@@ -403,6 +403,12 @@
     {
       "en": "Tap all matching cards and choose Check answer. On day 8, Print, Cut and Frame are active. Use Next challenge to practice throughput, age and cycle time. Drag the Time machine slider to replay each day. Return with Back to challenge. Finish a board to retry mistakes."
     }
+  ],
+  "glb-1377": [
+    "Rayplot: Algebra Lines",
+    {
+      "en": "Use plus and minus to aim the line through both gold points. Each gradient tap changes m by 0.5. On the first line set m to 1 and c to 1, then tap Check line. Move P to y = 5 and tap Check point. Show steps explains the rise and run. Finish the line to retry mistakes."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
