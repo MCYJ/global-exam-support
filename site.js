@@ -445,6 +445,12 @@
     {
       "en": "Drag the timeline to the left to see the start angle, then use the play triangle. For Elbow choose Flexion and 70°. Tap Next motion, then choose Adduction and 60° for Shoulder. Show clue explains the direction. Revisit missed motions after the 60 cases."
     }
+  ],
+  "glb-0756": [
+    "Playlens: Case Notes",
+    {
+      "en": "Read notes A and B. Choose Parallel for Blocks and Associative for Art table, then tap Check pair. Tap Next pair and try Onlooker for Sand tray and Co-operative for Music. Use Guide to compare the stage descriptions. Tap either note to change a tag. Retry missed pairs after pair 25."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
