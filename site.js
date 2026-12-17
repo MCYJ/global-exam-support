@@ -298,6 +298,12 @@
     {
       "en": "Tap solid squares to count tiles. Choose the floor area, then tap Measure trim and follow every gold edge. Open the grid counter at the top to choose a room or retry a missed plan."
     }
+  ],
+  "glb-1543": [
+    "Spin Atlas: Level 1 Maths",
+    {
+      "en": "Count the gold dots and all equal slices on wheel A. Set the fraction with the plus and minus controls, tap Check, then repeat for B. Choose A, Equal or B and compare the bars. Tap the grid counter to revisit pairs."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
