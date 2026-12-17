@@ -84,6 +84,12 @@
   // Start paid download support
   if (intro && !listing) {
     const paid = {
+  "glb-0836": [
+    "Tenfold Grove: Entry 1 Maths",
+    {
+      "en": "Tap an empty space to add one apple or tap a fruit to remove one in Pack and Pick. The plus and minus buttons do the same. In Sort, tap just the round red apples. In Compare, count apples first and choose fewer, equal or more. Use Tasks and choose Retry to revisit mistakes."
+    }
+  ],
   "kor-0006": [
     "빅데이터분석기사 분포 실험실",
     {
