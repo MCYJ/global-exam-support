@@ -360,6 +360,12 @@
     {
       "en": "In Drill, read A and B and choose LOW or HIGH. For two gates, solve X first, then use it to find Y. In Lab, tap any input to flip it, or select a truth table row and tap Practise selected row. Guide opens a working example of each gate. Retry mistakes appears after an incorrect answer and clears as you solve those rows."
     }
+  ],
+  "glb-0700": [
+    "Limit Line: Tolerance Lab",
+    {
+      "en": "Read the nominal width, subtract the lower allowance and add the upper allowance. Pick both limits before checking five measured parts. Choose Within at either exact boundary. The summary lists each difference. Notebook opens a fresh example of each type. Retry flagged prints reopens an unfinished drawing after a mistake."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
