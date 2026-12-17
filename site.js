@@ -421,6 +421,12 @@
     {
       "en": "Match entries by name and signed amount. In Case 1 tap Fee and Interest in Bank and check. Tap Deposit and Cheque in Cash book and check. Choose £738 and check the receipt. How it works explains each step. Tap a selected entry again to remove it, or finish a case to revisit mistakes."
     }
+  ],
+  "glb-0840": [
+    "Paperpress: Invoice Practice",
+    {
+      "en": "Choose Invoice for a sale on credit and Credit note for a return. Enter amounts without a currency symbol. In Job 1 check Invoice, then enter 54, 10.80 and 64.80 in order. Use backspace to edit a number. Show hint explains the calculation and Next job moves on after the total."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
