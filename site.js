@@ -84,6 +84,12 @@
   // Start paid download support
   if (intro && !listing) {
     const paid = {
+  "glb-0626": [
+    "Metric Wharf: Entry 3 Maths",
+    {
+      "en": "Read the first scale mark and the tick value. In Match, set the scale to the requested amount. In Add, add the delivery to the initial reading. Drag the pointer or use plus and minus, then choose Check reading. Reset restores the initial reading. Open Jobs and select Retry to revisit mistakes."
+    }
+  ],
   "glb-0836": [
     "Tenfold Grove: Entry 1 Maths",
     {
