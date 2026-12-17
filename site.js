@@ -482,6 +482,12 @@
     {
       "en": "Choose 15.00 mm for the first mean. Read the working below the answer and tap Next set. In Spread lab select a reading and move the slider to compare the mean and sample standard deviation. Reset readings restores the four original values. Missed sets are available after the round."
     }
+  ],
+  "glb-0381": [
+    "Jointplay: Sport Anatomy",
+    {
+      "en": "On Curl ascent, press Play or scrub the slider, then choose Flexion. In Motion atlas, tap the movement title to pick a scene. Show opposite opens a contrasting example at the same joint. With Reduce Motion on, tap the step control to advance in quarters. Finish the quiz to retry missed moves."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
