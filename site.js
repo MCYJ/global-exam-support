@@ -433,6 +433,12 @@
     {
       "en": "The first target is 42. Light 32, 8 and 2 and tap Check binary. For BCD, light 4 in TENS and 2 in ONES, then tap Check BCD. Next pair opens 79. Use Show hint to see the weights. Retry missed pairs at the end of the run."
     }
+  ],
+  "glb-1090": [
+    "Quillshift: Apostrophe Lab",
+    {
+      "en": "Tap the letter just before the missing apostrophe. On line one, tap r in bakers and then Check edit. Tap Next line and choose the first e in Were. If the word needs no apostrophe, choose No mark needed. Use Show clue for a rule. Retry missed lines at the end."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
