@@ -84,6 +84,12 @@
   // Start paid download support
   if (intro && !listing) {
     const paid = {
+  "glb-1122": [
+    "Parcel Radio: Entry 1 English",
+    {
+      "en": "Tap Listen to hear the call. Tap Normal to switch to Slow and listen again. Show text displays the instruction if you cannot hear it. Choose the parcel and town, then tap Send parcel. Use Log and Retry to revisit a mistake."
+    }
+  ],
   "glb-0743": [
     "Letter Loft: Entry 3 English",
     {
