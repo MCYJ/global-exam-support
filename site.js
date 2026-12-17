@@ -335,6 +335,13 @@
       "en": "Drag the sales slider until revenue first covers total cost. Use plus or minus for single units. Check sales, then use the new closing quantity to calculate profit or loss. Tap the progress count to revisit stalls or Cymraeg to switch to Welsh.",
       "cy": "Llusgwch y llithrydd nes bod y refeniw yn talu cyfanswm y gost am y tro cyntaf. Defnyddiwch y botymau plws a minws i newid y nifer fesul uned. Dewiswch Gwirio gwerthiant, yna defnyddiwch y nifer wrth gau i gyfrifo elw neu golled. Tapiwch y rhif cynnydd i ailymweld â stondinau."
     }
+  ],
+  "glb-1229": [
+    "Cash Current: Forecast Lab",
+    {
+      "en": "Add the customer receipt and supplier payment in the months when cash changes hands. The bars update as you go. Add each month’s net flow to the previous balance, then select the lowest closing amount. Tap the progress count to retry forecasts.",
+      "cy": "Cofnodwch y derbyniad gan y cwsmer a’r taliad i’r cyflenwr yn y misoedd pan fydd yr arian yn newid dwylo. Mae’r bariau’n newid wrth i chi weithio. Adiwch lif net pob mis at y balans blaenorol, yna dewiswch y balans cau isaf."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
