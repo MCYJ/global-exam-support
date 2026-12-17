@@ -378,6 +378,12 @@
     {
       "ja": "「累積和」などのテーマを選び、「進む」で配列や変数の変化を確認します。前のステップに戻って値を見比べ、最後に結果を選んでください。一覧に戻るにはグリッドのボタンを使います。"
     }
+  ],
+  "glb-0884": [
+    "Cuecraft: Stage Directions",
+    {
+      "en": "Look at the stage from the audience. Stage right is on your left. Downstage is near you. Tap a mark for each of the four cues. Show labels adds position codes and Playbill explains them. Tap Replay after the fourth cue to see the sequence. Revisit missed scenes takes you back to an unfinished exercise."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
