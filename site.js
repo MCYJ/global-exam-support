@@ -348,6 +348,12 @@
     {
       "en": "Read the message or tap the speaker to hear it. Tap Normal to slow down the next reading. Choose a reply and identify the skill it uses. The bookmark saves a scene and the progress counter opens Saved, Retry and All scenes. Speech is optional and uses the device voice."
     }
+  ],
+  "kor-0326": [
+    "전산세무 2급 공정노트",
+    {
+      "ko": "생산 기록에서 기초·기말 재공품의 가공 완성도를 읽으세요. 재료비와 가공비 환산량을 차례로 고른 뒤 다른 방법과 비교를 켜면 같은 자료를 다른 방식으로 계산합니다. 책 버튼은 계산 원리, 진행 숫자는 다시 풀기와 공정 목록을 엽니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
