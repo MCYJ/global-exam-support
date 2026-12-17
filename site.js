@@ -328,6 +328,13 @@
     {
       "ko": "분홍 곡선이 민트색 파형의 바깥선을 따라가도록 슬라이더를 조절한 뒤 변조도 확인을 누르세요. 측파대 문제에서 주파수를 고르면 두 단계의 풀이를 확인할 수 있습니다. 함수 버튼은 공식, 격자 버튼은 신호 목록과 다시 도전을 엽니다."
     }
+  ],
+  "glb-0996": [
+    "Stall Street: Break-Even Lab",
+    {
+      "en": "Drag the sales slider until revenue first covers total cost. Use plus or minus for single units. Check sales, then use the new closing quantity to calculate profit or loss. Tap the progress count to revisit stalls or Cymraeg to switch to Welsh.",
+      "cy": "Llusgwch y llithrydd nes bod y refeniw yn talu cyfanswm y gost am y tro cyntaf. Defnyddiwch y botymau plws a minws i newid y nifer fesul uned. Dewiswch Gwirio gwerthiant, yna defnyddiwch y nifer wrth gau i gyfrifo elw neu golled. Tapiwch y rhif cynnydd i ailymweld â stondinau."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
