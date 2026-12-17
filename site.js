@@ -292,6 +292,12 @@
     {
       "ja": "身近な場面から練習を始め、用語とその使い方を結び付けてみましょう。お問い合わせには場面と用語をお知らせください。"
     }
+  ],
+  "glb-0699": [
+    "Tilewright: Level 2 Maths",
+    {
+      "en": "Tap solid squares to count tiles. Choose the floor area, then tap Measure trim and follow every gold edge. Open the grid counter at the top to choose a room or retry a missed plan."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
