@@ -457,6 +457,12 @@
     {
       "en": "On Rabbit, tap the Rest samples at 00:00, 01:30, 02:30 and 03:30. Slide Your estimate to 40% and tap Check budget. Read the chart and tap Next watch. For Red fox, mark the four Feed samples and select 40%. Tap Ethogram for the observation key. Review missed watches after the final chart."
     }
+  ],
+  "kor-0291": [
+    "한국사 흐름첩 - 한능검 심화 연습",
+    {
+      "ko": "첫 문제에서 3번 뗀석기를 선택하고 정답 확인을 누르세요. 다음 문제는 2번 간석기입니다. 다섯 문제를 푼 뒤 연표 잇기에서 뗀석기, 빗살무늬 토기, 비파형 동검 순으로 누르고 순서 확인을 선택하세요. 선택한 카드를 다시 누르면 취소됩니다. 마지막 장을 마치면 틀린 문제만 다시 풀 수 있습니다. 국사편찬위원회와 무관한 독립 학습 앱입니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
