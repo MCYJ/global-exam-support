@@ -366,6 +366,18 @@
     {
       "en": "Read the nominal width, subtract the lower allowance and add the upper allowance. Pick both limits before checking five measured parts. Choose Within at either exact boundary. The summary lists each difference. Notebook opens a fresh example of each type. Retry flagged prints reopens an unfinished drawing after a mistake."
     }
+  ],
+  "jp-intro": [
+    "簿記初級 月末の試算表",
+    {
+      "ja": "仕訳の借方と貸方を確認し、試算表の空欄に金額を数字だけで入力します。迷ったら「ヒント」で計算式を確認できます。「完了」でキーボードを閉じ、「答え合わせ」を押します。間違えた問題は「復習」から解き直せます。"
+    }
+  ],
+  "jp-ipa-fe": [
+    "基本情報 科目B アルゴリズムトレース",
+    {
+      "ja": "「累積和」などのテーマを選び、「進む」で配列や変数の変化を確認します。前のステップに戻って値を見比べ、最後に結果を選んでください。一覧に戻るにはグリッドのボタンを使います。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
