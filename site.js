@@ -439,6 +439,12 @@
     {
       "en": "Tap the letter just before the missing apostrophe. On line one, tap r in bakers and then Check edit. Tap Next line and choose the first e in Were. If the word needs no apostrophe, choose No mark needed. Use Show clue for a rule. Retry missed lines at the end."
     }
+  ],
+  "glb-0704": [
+    "Pivotdeck: Joint Motion",
+    {
+      "en": "Drag the timeline to the left to see the start angle, then use the play triangle. For Elbow choose Flexion and 70°. Tap Next motion, then choose Adduction and 60° for Shoulder. Show clue explains the direction. Revisit missed motions after the 60 cases."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
