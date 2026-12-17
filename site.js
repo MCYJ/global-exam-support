@@ -81,6 +81,225 @@
     ? `Help for ${listing.name} by RushLabs.`
     : `Help for RushLabs app ${app}.`;
 
+  // Start paid download support
+  if (intro && !listing) {
+    const paid = {
+  "kor-0335": [
+    "ADsP 노트 - 분류 실험실",
+    {
+      "ko": "분류 기준을 움직여 보세요. 예측이 바뀐 표본을 찾아 혼동 행렬의 숫자와 비교하세요."
+    }
+  ],
+  "kor-0333": [
+    "SQLD 노트 - 집계 실험실",
+    {
+      "ko": "주문표의 빈칸을 찾고 COUNT(*)와 COUNT(price)의 결과를 비교하세요. 오류를 신고할 때는 선택한 열과 예상한 행 수를 알려 주세요."
+    }
+  ],
+  "kor-0336": [
+    "ADP 분석실 - 교차검증",
+    {
+      "ko": "검증용 표본을 바꿔 가며 오차를 비교하세요. 같은 결과를 재현하려면 선택한 표본을 함께 기록해 주세요."
+    }
+  ],
+  "kor-0334": [
+    "SQLP 튜닝랩 - 실행 계획",
+    {
+      "ko": "주문 검색 조건과 인덱스를 바꾸고 실행 계획을 비교하세요. 문의할 때는 검색 범위와 선택한 인덱스를 함께 알려 주세요."
+    }
+  ],
+  "kor-0337": [
+    "DAsP 모델링 공방",
+    {
+      "ko": "업무 규칙을 읽고 두 대상이 반드시 연결돼야 하는지 판단해 보세요. 헷갈리는 경우 연결이 하나도 없는 경우를 떠올려 보세요."
+    }
+  ],
+  "kor-0039": [
+    "전자기사 회로 실험실",
+    {
+      "ko": "회로 그림에서 입력과 출력을 먼저 구별하세요. 결과가 예상과 다르면 계산에 쓴 값과 단위를 함께 알려 주세요."
+    }
+  ],
+  "kor-0077": [
+    "정밀측정산업기사 눈금랩",
+    {
+      "ko": "버니어와 마이크로미터 중 하나를 고르세요. 먼저 눈금을 읽은 뒤 영점 오차를 빼세요. 음수라면 보정값의 부호에 유의하세요."
+    }
+  ],
+  "kor-0100": [
+    "승강기산업기사 계산 연습실",
+    {
+      "ko": "승객 질량을 바꿔 빈 카와 승객의 질량을 더한 값이 균형추 질량과 얼마나 다른지 살펴보세요. 문제를 신고할 때는 층과 입력값을 적어 주세요."
+    }
+  ],
+  "kor-0330": [
+    "FAT 2급 오늘의 분개장",
+    {
+      "ko": "거래 내용을 읽고 계정을 고르세요. 이미 발생한 외상매출금을 회수하는 거래인지 새로 매출이 발생하는 거래인지 구별해 보세요."
+    }
+  ],
+  "kor-0328": [
+    "전산회계 2급 전표수리소",
+    {
+      "ko": "거래 내역에서 수량과 단가를 곱한 뒤 전표의 금액과 대조하세요. 오류 신고에는 실제 장부나 고객 정보를 첨부하지 마세요."
+    }
+  ],
+  "kor-0293": [
+    "사이연습 - 한국어 띄어쓰기",
+    {
+      "ko": "연습에서 새 문장 풀기를 누르세요. 표시된 위치에서 붙여 쓰기 또는 띄어 쓰기를 선택하면 해설이 보입니다. 틀린 문장은 오답에서 다시 맞히면 사라져요. 이미 맞힌 문장은 XP가 다시 쌓이지 않습니다."
+    }
+  ],
+  "kor-0348": [
+    "GTQ 2급 레이어 공방",
+    {
+      "ko": "레이어 효과를 하나씩 바꿔 포스터를 비교하세요. 원하는 결과가 나오지 않으면 선택한 레이어와 효과를 확인하세요.",
+      "en": "Change one layer effect at a time. If the poster looks different than expected, check which layer you selected before adjusting its hue or shadow."
+    }
+  ],
+  "kor-0187": [
+    "미용사 실기 스튜디오",
+    {
+      "ko": "슬라이더로 커트 선을 돌리거나 색상환에서 색을 고르세요. 대칭 문제에서는 세로 중심선 양쪽의 방향을 비교하세요.",
+      "vi": "Kéo thanh trượt để xoay đường cắt hoặc chọn màu trên vòng màu. Với bài đối xứng, hãy so sánh hai bên của trục dọc.",
+      "zh": "拖动滑块旋转剪发线，或在色环上选择颜色。练习镜像时，请比较垂直中轴线两侧的方向。"
+    }
+  ],
+  "glb-1173": [
+    "Recital Run: Grade 5",
+    {
+      "en": "Enter four titles in Plan and tap Start run. Alternate End piece and Begin next piece, then tap Finish run. Runs shows the three transitions separately. There is no recording or microphone access."
+    }
+  ],
+  "glb-1256": [
+    "Chronicle: UK History Practice",
+    {
+      "cy": "Trefnwch y digwyddiadau yn ôl amser. Os oes problem, nodwch y ddau ddigwyddiad a’r blynyddoedd a ddangosir.",
+      "gd": "Cuir na tachartasan ann an òrdugh ùine. Ma tha duilgheadas ann, innis dhuinn dè an dà thachartas agus dè na bliadhnaichean a nochd.",
+      "en": "Compare the events in chronological order. If you get an unexpected result, check the years shown and include the two events in your report."
+    }
+  ],
+  "glb-0307": [
+    "Fieldwork Core Maths",
+    {
+      "en": "Start with the quantities in the scenario. Check that your units agree before comparing answers. Include the scenario name and units when reporting a problem."
+    }
+  ],
+  "glb-0349": [
+    "Orbit Further Maths",
+    {
+      "en": "Check the direction of rotation and the starting coordinates before moving the point. For help, tell us the starting point and the transformation."
+    }
+  ],
+  "glb-0667": [
+    "Proof Desk: Level 1 English",
+    {
+      "en": "Choose a text, read the whole sentence, then try an edit. Compare your choice with the explanation before moving to the next passage."
+    }
+  ],
+  "glb-1413": [
+    "Poštni izziv A2–B1",
+    {
+      "sl": "Odpri sporočilo in poišči podatke o času in kraju. Če želiš prijaviti napako, navedi naslov vaje in opiši težavo."
+    }
+  ],
+  "glb-1779": [
+    "Evidence Lab for MYP",
+    {
+      "en": "Choose an investigation and compare the evidence. Check which variable changed and whether another factor might explain the result.",
+      "fr": "Choisissez une enquête et comparez les données. Repérez la variable qui a changé et cherchez une autre explication possible.",
+      "es": "Elige una investigación y compara los datos. Identifica qué variable cambió y busca otra posible explicación del resultado."
+    }
+  ],
+  "glb-0812": [
+    "Prep Board: Food Handler",
+    {
+      "en": "In Boards, assign each ingredient to a board. For help, include the ingredient and board you selected.",
+      "ko": "도마 연습에서 각 재료에 맞는 도마를 고르세요. 문의할 때는 재료와 선택한 도마를 알려 주세요.",
+      "vi": "Chọn thớt cho từng nguyên liệu. Khi cần trợ giúp, hãy ghi tên nguyên liệu và thớt đã chọn.",
+      "es": "Elige una tabla para cada ingrediente. Si necesitas ayuda, indica el ingrediente y la tabla seleccionada.",
+      "zh": "为每种食材选择砧板。需要帮助时，请说明食材和你选择的砧板。"
+    }
+  ],
+  "jp-boki3": [
+    "仕訳日和 - 簿記3級の練習帳",
+    {
+      "ja": "取引の前と後で何が増えたかを確認してから、借方と貸方を選びましょう。お問い合わせには選んだ勘定科目をお書きください。"
+    }
+  ],
+  "jp-cost": [
+    "焼き菓子の原価ノート - 原価計算初級",
+    {
+      "ja": "販売数や単価を一つずつ変えて、焼き菓子の利益を比べてください。計算結果については、入力した数量と金額をお知らせください。"
+    }
+  ],
+  "jp-boki2": [
+    "決算パズル 簿記2級の計算練習",
+    {
+      "ja": "計算の前に、どの会社の取引かを確認してください。お問い合わせには、選んだ論点と計算に使った数値をお書きください。"
+    }
+  ],
+  "jp-ipa-ip": [
+    "IT路線図 - ITパスポート用語と実践",
+    {
+      "ja": "身近な場面から練習を始め、用語とその使い方を結び付けてみましょう。お問い合わせには場面と用語をお知らせください。"
+    }
+  ]
+};
+    if (Object.prototype.hasOwnProperty.call(paid, app)) {
+      const [name, tips] = paid[app];
+      const labels = {
+        cy: ["Dechrau arni", "Nid oes angen mewngofnodi na phrynu dim arall yn y fersiwn taledig ar gyfer iOS. I’w lawrlwytho eto, defnyddiwch yr un cyfrif Apple.", "Fersiynau eraill"],
+        gd: ["A’ tòiseachadh", "Chan fheum thu clàradh a-steach no dad eile a cheannach san tionndadh pàighte airson iOS. Cleachd an aon chunntas Apple gus a luchdachadh a-nuas a-rithist.", "Tionndaidhean eile"],
+        ko: ["사용 방법", "iOS 유료판은 앱 설치 후 별도 결제나 로그인이 필요하지 않습니다. 다시 설치할 때는 구매한 Apple 계정을 사용하세요.", "이전 버전 및 다른 제품 안내"],
+        ja: ["使い方", "iOS の買い切り版は追加購入やログインなしで使えます。再ダウンロードには購入時の Apple Account をお使いください。", "旧版などのご案内"],
+        en: ["Getting started", "The paid iOS edition needs no sign-in or additional purchase. To download it again, use the Apple Account that bought it.", "Help for other editions"],
+        es: ["Primeros pasos", "La edición de pago para iOS no requiere iniciar sesión ni compras adicionales. Para volver a descargarla, usa la cuenta de Apple con la que la compraste.", "Otras ediciones"],
+        fr: ["Premiers pas", "La version payante pour iOS ne demande ni connexion ni achat supplémentaire. Pour la télécharger à nouveau, utilisez le compte Apple utilisé pour l’achat.", "Autres éditions"],
+        sl: ["Prvi koraki", "Plačljiva različica za iOS ne zahteva prijave ali dodatnih nakupov. Za ponovni prenos uporabi isti račun Apple kot pri nakupu.", "Druge različice"],
+        zh: ["使用说明", "iOS 付费版无需登录或额外购买。重新下载时，请使用购买时的 Apple 账户。", "其他版本"],
+        vi: ["Bắt đầu", "Bản trả phí trên iOS không yêu cầu đăng nhập hay mua thêm. Để tải lại, hãy dùng Tài khoản Apple đã mua ứng dụng.", "Các phiên bản khác"]
+      };
+      const languages = Object.keys(tips);
+      const preferred = (navigator.languages || []).map(s => s.split("-")[0]).find(l => languages.includes(l));
+      const card = document.createElement("section");
+      card.style.cssText = "background:#f0f4ff;color:#15284b;padding:20px;border-radius:20px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere";
+      const heading = document.createElement("h2");
+      const tip = document.createElement("p");
+      const access = document.createElement("p");
+      const select = document.createElement("select");
+      select.setAttribute("aria-label", "Language");
+      select.style.cssText = "font:inherit;padding:8px;border-radius:8px";
+      for (const l of languages) select.add(new Option(new Intl.DisplayNames([l], {type:"language"}).of(l),l));
+      select.hidden = languages.length === 1;
+      const other = document.createElement("details");
+      const summary = document.createElement("summary");
+      summary.style.cssText = "cursor:pointer;padding:12px 0;font-weight:600";
+      other.append(summary);
+      const render = () => {
+        const l = select.value;
+        card.lang = summary.lang = l;
+        [heading.textContent, access.textContent, summary.textContent] = labels[l];
+        tip.textContent = tips[l];
+      };
+      select.value = preferred || (languages.includes("en") ? "en" : languages[0]);
+      select.addEventListener("change", render);
+      render();
+      card.append(select, heading, tip, access);
+      document.title = name + " · RushLabs Support";
+      intro.textContent = name;
+      const sections = [...document.querySelectorAll("main.document > section")];
+      const payment = sections.find(el => el.querySelector("h2")?.textContent === "Paid downloads and redownloads");
+      if (payment) payment.before(card);
+      else intro.after(card);
+      const older = sections.filter(el => /^(Older subscription editions|Reset study progress|Lock Quiz)/i.test(el.querySelector("h2")?.textContent || ""));
+      if (older.length) {
+        older[0].before(other);
+        other.append(...older);
+      }
+    }
+  }
+  // End paid download support
   const storeEntry = document.querySelector("#app-store-entry");
   const storeLink = document.querySelector("#app-store-link");
   if (listing && storeEntry && storeLink) {
