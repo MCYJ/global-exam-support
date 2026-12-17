@@ -488,6 +488,12 @@
     {
       "en": "On Curl ascent, press Play or scrub the slider, then choose Flexion. In Motion atlas, tap the movement title to pick a scene. Show opposite opens a contrasting example at the same joint. With Reduce Motion on, tap the step control to advance in quarters. Finish the quiz to retry missed moves."
     }
+  ],
+  "glb-0402": [
+    "Caseweave: Applied Law",
+    {
+      "en": "In The pier gate, mark sentence B, tap Classify and select Distinguishing. Use the bookmark to save a file. Glossary explains all eight terms. At the end of the round, replay missed or saved files. All cases are invented for study and do not provide legal advice."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
