@@ -677,6 +677,12 @@
     {
       "ko": "분석 1 시작을 눌러 노란 점을 분홍 점선에 맞추세요. 농도 확인을 누른 뒤 읽은 농도에 희석 배수를 곱해 원래 농도를 선택합니다. 두 선이 만나지 않으면 범위 밖을 선택하세요. 기록실의 오답 복습에서 틀린 문제를 다시 풀고 검량선 실험실에서 기울기와 절편을 바꿀 수 있습니다. 한국산업인력공단·큐넷과 무관한 독립 학습 앱입니다. 가상 수치로 연습하며 실제 분석용이 아닙니다."
     }
+  ],
+  "glb-0994": [
+    "Beatweld: Rhythm Lab",
+    {
+      "en": "Tap Start bar 1 and Hear target. Tap the Kick pads under 1 and 3, then Play mine and Check pattern. Turn on Slow for 60 BPM playback. Show score reveals the target if sound is unavailable. Hide score to edit your version. From Library, use Retry missed bars or open Loop studio to programme and play your own repeating bar. Edits stop playback. Your progress and studio loop stay on this device."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
