@@ -829,6 +829,12 @@
       "en": "Open Read the pitch and choose a receiver. Play pass shows where the ball stops. A pass touching either orange circle is blocked. Drag defenders on the Tactics board to test new layouts.",
       "cy": "Dewiswch Darllen y cae a dewiswch dderbynnydd. Mae Chwarae pas yn dangos ble mae’r bêl yn stopio. Mae cyffwrdd â chylch oren yn atal y pas. Symudwch yr amddiffynwyr ar y Bwrdd tactegau."
     }
+  ],
+  "glb-0578": [
+    "Ramshift: Fluid Power",
+    {
+      "en": "Tap Size a piston and choose an output area that meets both targets. Run test shows the working. In Hydraulic lab change the input stroke and force to compare results."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
