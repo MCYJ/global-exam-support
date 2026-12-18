@@ -540,7 +540,7 @@
   "glb-0860": [
     "Tilltide: Cash Flow Practice",
     {
-      "en": "Tap Start forecast. Choose when the sale and bill settle, then the first month ending below zero. In Forecast 1 choose Feb, Mar and Jan. Tap Check forecast for a monthly breakdown. Use Home to find Retry misses after a mistake."
+      "en": "Choose Open case and tap the largest adverse change. For Case 1 tap Sales, then Build plan. Switch on Early collection and Rent extension only. Test plan compares the two closes and fees. Use Home and Retry misses to revisit errors."
     }
   ],
   "glb-0768": [
