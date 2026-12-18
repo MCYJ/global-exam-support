@@ -796,6 +796,13 @@
       "en": "Use Compare sessions to compare made shots divided by attempts. Find the largest percentage point gain and the lowest second rate. Shot tracker stores your own practice on the device.",
       "cy": "Defnyddiwch Cymharu sesiynau i gymharu cyfraddau llwyddo. Nodwch y cynnydd mwyaf a’r gyfradd isaf yn yr ail sesiwn. Mae Cofnodi ergydion yn cadw eich canlyniadau ar y ddyfais."
     }
+  ],
+  "glb-1320": [
+    "Focaloom: Lens Lab",
+    {
+      "en": "Tap Aim a ray and choose a lens shape and focal distance to hit the ring. Check ray compares heights. Use Free lab to explore both shapes with a movable light source.",
+      "cy": "Dewiswch Anelu pelydr a newid siâp y lens a’r pellter ffocal i daro canol y cylch. Mae Gwirio’r pelydr yn cymharu uchderau. Symudwch y pelydr yn y Lab rhydd."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
