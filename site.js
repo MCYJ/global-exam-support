@@ -847,6 +847,12 @@
     {
       "en": "Open Around town and tap a word to preview the change. Check meaning reveals the answer and clue. Use Save to keep a sentence or open Retry misses on Home after a mistake."
     }
+  ],
+  "glb-0508": [
+    "Byteberth: Storage Lab",
+    {
+      "en": "Open kB to B, adjust the number of blocks and tap Check load. Show rule gives a conversion hint. From Home use Compare kB and KiB to experiment with the same capacity in different units."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
