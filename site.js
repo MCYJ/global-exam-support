@@ -865,6 +865,12 @@
     {
       "en": "Open Round 1, tap the people requested and choose Name the method. Tap a person again to undo a selection. Use Method cards to compare sampling rules and Retry misses after a wrong answer."
     }
+  ],
+  "glb-1099": [
+    "Pulsepair: Social Metrics",
+    {
+      "en": "Tap Set 1. Select A or B and a metric, then Check pair. Change Counts to Rates to compare the chart. Use Metric guide for formulas or Retry misses to practise a pair again."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
