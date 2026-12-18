@@ -761,6 +761,13 @@
       "en": "Turn silent mode off and start at low volume. Compare Hear target and My mix. Select one level per tone. Check mix shows corrections. Use Show target for visual practice.",
       "cy": "Diffoddwch y modd tawel a dechreuwch gyda sain isel. Cymharwch y targed â’ch cymysgedd. Dewiswch lefel i bob tôn. Defnyddiwch Dangos y targed i weld y lefelau."
     }
+  ],
+  "glb-1212": [
+    "Tickjaw: Vernier Lab",
+    {
+      "en": "Select a whole millimetre and the matching lower tick. Subtract the zero error if shown. Use 2× to zoom. Slide lab demonstrates the calculation. Independent of EAL.",
+      "cy": "Dewiswch filimetr cyfan a’r marc isaf cyfatebol. Tynnwch y gwall sero. Defnyddiwch 2× i chwyddo. Mae’r labordy yn dangos y cyfrifiad. Annibynnol ar EAL."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
