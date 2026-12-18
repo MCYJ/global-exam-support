@@ -617,6 +617,12 @@
       "en": "Tap Choose support. Select Kit loans and Travel pass in Club 1, then Check choices. Budget lab shows how £150 can include Late session. Tap Cymraeg to switch languages.",
       "cy": "Tapiwch Dewis cymorth. Dewiswch Benthyca cit a Tocyn teithio yng Nghlwb 1. Tapiwch Gwirio dewisiadau. Yn Lab cyllideb codwch y terfyn i £150 i gynnwys Sesiwn hwyr."
     }
+  ],
+  "glb-1005": [
+    "Framecue: Shot Studio",
+    {
+      "en": "Tap Start directing. For Brief 1 choose Full, Left and Amber, then Check shot. After a miss toggle Show my shot to compare the framing. Tap Home and Retry briefs to try again. In Free framing change the view and toggle Thirds grid. No camera access is needed."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
