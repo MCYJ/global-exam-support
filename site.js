@@ -518,6 +518,12 @@
     {
       "ko": "작업대에서 첫 과제의 B 오른쪽 아래 화살표를 누르면 순서가 A, C, B로 바뀝니다. 전체 완료 시각이 29분에서 25분이 되면 순서 채점을 누르세요. 풀이법에서 C의 대기 이유를 확인할 수 있습니다. 한국생산성본부와 무관한 독립 학습 앱입니다."
     }
+  ],
+  "glb-1403": [
+    "Chordbay: Triad Studio",
+    {
+      "en": "In Studio, tap Target, then choose C, E and G for the first C major chord. The first pad sets the bass. In Listen, compare the three examples with In steps. Check Silent Mode and media volume if needed. Missed chords appear in Library under Revisit."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
