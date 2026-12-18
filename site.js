@@ -822,6 +822,13 @@
     {
       "en": "Choose Start a course. Look for the orange ring, tap a compass direction and select the nearest metre. Punch control checks both choices. In Bearing lab drag B to explore grid bearings."
     }
+  ],
+  "glb-1213": [
+    "Laneflick: Passing Lab",
+    {
+      "en": "Open Read the pitch and choose a receiver. Play pass shows where the ball stops. A pass touching either orange circle is blocked. Drag defenders on the Tactics board to test new layouts.",
+      "cy": "Dewiswch Darllen y cae a dewiswch dderbynnydd. Mae Chwarae pas yn dangos ble mae’r bêl yn stopio. Mae cyffwrdd â chylch oren yn atal y pas. Symudwch yr amddiffynwyr ar y Bwrdd tactegau."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
