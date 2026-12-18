@@ -610,6 +610,13 @@
       "en": "Tap Start planning. In Plan 1 use Rotate row once and set Minutes per round to 6. Tap Check plan then Time lab. Increase Change time to 2 to see the session reach 22 minutes. Tap Cymraeg for Welsh.",
       "cy": "Tapiwch Dechrau cynllunio. Yng Nghynllun 1 tapiwch Cylchdroi rhes unwaith a gosodwch 6 munud fesul rownd. Tapiwch Gwirio’r cynllun ac yna Lab amser. Newidiwch Amser newid i 2 i weld sesiwn 22 munud."
     }
+  ],
+  "glb-1353": [
+    "Teamreach: Sport Access",
+    {
+      "en": "Tap Choose support. Select Kit loans and Travel pass in Club 1, then Check choices. Budget lab shows how £150 can include Late session. Tap Cymraeg to switch languages.",
+      "cy": "Tapiwch Dewis cymorth. Dewiswch Benthyca cit a Tocyn teithio yng Nghlwb 1. Tapiwch Gwirio dewisiadau. Yn Lab cyllideb codwch y terfyn i £150 i gynnwys Sesiwn hwyr."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
