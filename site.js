@@ -584,6 +584,12 @@
     {
       "en": "Tap Build a basket. Add one Small and one Large pack of oats. Check basket shows 850 g for £3.10. Tap Compare packs and change Quantity to 1200 g. Both plans now use two large packs. Return with Back to results. After a missed order, tap Home and Retry orders."
     }
+  ],
+  "glb-0829": [
+    "Quadfolio: Product Matrix",
+    {
+      "en": "Tap Sort a product. For Backpack, compare 36% with 24% and growth of 14% with the 10% exercise line. Choose Star and Check placement. Open Change the market and lower growth to 5% to see Cash cow. Use Reset values to restore the case. Missed cases are under Retry cards on Home."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
