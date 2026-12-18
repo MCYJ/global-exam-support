@@ -740,6 +740,13 @@
     {
       "ko": "기록 비교하기에서 두 비율을 곱해 효율이 높은 쪽과 기준을 충족하는 기록을 각각 고르세요. 결과 확인 뒤 오답을 보관하거나 넓이 실험실에서 두 비율을 바꿔 보세요. 가상 수치로 학습하며 산림청 및 한국산업인력공단과 관련 없는 독립 앱입니다."
     }
+  ],
+  "glb-1133": [
+    "Cueflare: Lighting Fades",
+    {
+      "en": "Choose Set a cue. Move both sliders to the levels at the given time and tap Check cue. Fade studio lets you replay the transition or drag through it. Use Cymraeg for Welsh. Independent practice, not affiliated with UAL.",
+      "cy": "Dewiswch Gosod ciw. Symudwch y ddau lithrydd i osod y lefelau ar yr amser a roddwyd. Pwyswch Gwirio’r ciw. Defnyddiwch Stiwdio oleuo i chwarae’r newid eto. Ymarfer annibynnol heb gysylltiad ag UAL."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
