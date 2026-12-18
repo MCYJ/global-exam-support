@@ -683,6 +683,12 @@
     {
       "en": "Tap Start bar 1 and Hear target. Tap the Kick pads under 1 and 3, then Play mine and Check pattern. Turn on Slow for 60 BPM playback. Show score reveals the target if sound is unavailable. Hide score to edit your version. From Library, use Retry missed bars or open Loop studio to programme and play your own repeating bar. Edits stop playback. Your progress and studio loop stay on this device."
     }
+  ],
+  "glb-1013": [
+    "Baystack: Elevation Studio",
+    {
+      "en": "Open model 1 and tap Show height plan. For the front view, take the tallest stack in each column from left to right. Tap each number to cycle its height and select Check view. For the right view, compare rows from front to back. Models opens the library, where Retry models appears after an error. In Block studio tap a plan cell to change a stack or use Turn clockwise to rotate your model."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
