@@ -775,6 +775,13 @@
       "en": "Choose the blue gear speed and direction. Check answer explains the ratio. Use Spin or Step to trace the dots. In Gear bench, change either tooth count and toggle the middle gear.",
       "cy": "Dewiswch gyflymder a chyfeiriad y gêr glas. Defnyddiwch Troelli neu Cam i ddilyn y dotiau. Ar y Fainc gerau, newidiwch nifer y dannedd neu ychwanegwch gêr canol."
     }
+  ],
+  "glb-1177": [
+    "Wingclock: Show Planner",
+    {
+      "en": "Tap two rows to swap their positions. Fit each task inside its time window. Check plan shows early starts or late finishes. Use Time studio to step through a solved plan.",
+      "cy": "Tapiwch ddwy res i gyfnewid eu safleoedd. Rhaid i bob tasg ffitio yn ei chyfnod. Defnyddiwch Gwirio cynllun i weld camgymeriadau neu Stiwdio amser i archwilio cynllun cywir."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
