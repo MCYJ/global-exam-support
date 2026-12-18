@@ -747,6 +747,13 @@
       "en": "Choose Set a cue. Move both sliders to the levels at the given time and tap Check cue. Fade studio lets you replay the transition or drag through it. Use Cymraeg for Welsh. Independent practice, not affiliated with UAL.",
       "cy": "Dewiswch Gosod ciw. Symudwch y ddau lithrydd i osod y lefelau ar yr amser a roddwyd. Pwyswch Gwirio’r ciw. Defnyddiwch Stiwdio oleuo i chwarae’r newid eto. Ymarfer annibynnol heb gysylltiad ag UAL."
     }
+  ],
+  "glb-0999": [
+    "Looprank: Waste Hierarchy",
+    {
+      "en": "Use Rank actions to order five choices. Check order explains errors. Save for later adds the site to Retry. Tap Looprank for Home. Independent of EAL.",
+      "cy": "Dewiswch Trefnu camau i osod pum dewis mewn trefn. Mae Gwirio trefn yn esbonio camgymeriadau. Mae Cadw am wedyn yn ychwanegu’r safle at Ailgynnig. Annibynnol ar EAL."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
