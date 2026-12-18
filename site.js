@@ -816,6 +816,12 @@
     {
       "en": "Choose Size a layer and try the thinnest layer that keeps loss within the limit. Test wall compares nearby sizes. Use Heat sandbox to vary conductivity, area and temperature difference."
     }
+  ],
+  "glb-1714": [
+    "Punchvale: Compass Trails",
+    {
+      "en": "Choose Start a course. Look for the orange ring, tap a compass direction and select the nearest metre. Punch control checks both choices. In Bearing lab drag B to explore grid bearings."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
