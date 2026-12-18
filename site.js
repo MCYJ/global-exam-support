@@ -653,6 +653,12 @@
     {
       "en": "Choose Read a trace. Count complete waves and drag across a peak to read volume. Multiply the count by four, then by mL per breath and divide by 1000. For trace 1 enter 3 cycles and 500 mL. Tap 6 then 0 for 6.0 L/min. Choose Check trace and Compare curves. Use Retry traces on the home screen for missed graphs."
     }
+  ],
+  "kor-0109": [
+    "표고노트 - 토목기사 수준측량",
+    {
+      "ko": "노선 1 연습하기를 누르고 후시와 전시의 가로선이 가리키는 눈금을 읽으세요. 한 눈금은 1 cm입니다. 출발 표고에 후시를 더하고 전시를 뺀 뒤 슬라이더와 1 cm 버튼으로 표고를 맞추세요. 표고 확인을 누르면 계산 결과가 나옵니다. 노선 목록의 측량 야장 읽는 법에서 각 지점의 계산을 확인할 수 있습니다. 한국산업인력공단·큐넷과 무관한 독립 학습 앱입니다. 실제 현장 측량용이 아닙니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
