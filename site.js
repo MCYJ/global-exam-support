@@ -572,6 +572,12 @@
     {
       "en": "Tap Start challenge. Drag through an input turn. For Train 1 choose 60 rpm and Anticlockwise, then tap Check train. Read the calculation and follow each change of direction. From Home open Gear bench to add an idler or reverse the input. Retry misses appears after an incorrect attempt."
     }
+  ],
+  "glb-1820": [
+    "Turnchime: Listen & Navigate",
+    {
+      "en": "Tap Start listening and Listen. Turn on Slow to replay at a slower speed or use Show text. From Bank tap Hotel then Library, then Check route. Choose Speak the way back, describe the return trip aloud and tap Hear an example. Use Retry routes from Home after a missed route."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
