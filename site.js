@@ -578,6 +578,12 @@
     {
       "en": "Tap Start listening and Listen. Turn on Slow to replay at a slower speed or use Show text. From Bank tap Hotel then Library, then Check route. Choose Speak the way back, describe the return trip aloud and tap Hear an example. Use Retry routes from Home after a missed route."
     }
+  ],
+  "glb-0838": [
+    "PantryPair: Pack Planner",
+    {
+      "en": "Tap Build a basket. Add one Small and one Large pack of oats. Check basket shows 850 g for £3.10. Tap Compare packs and change Quantity to 1200 g. Both plans now use two large packs. Return with Back to results. After a missed order, tap Home and Retry orders."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
