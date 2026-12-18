@@ -722,6 +722,12 @@
       "en": "Tap Start a tank. Set the water depth to match the target in US gallons, then tap Check level. Find the remaining cubic feet. Retry missed problems or compare tanks in Flow lab. Independent study only, not affiliated with MassDEP or WPI.",
       "es": "Pulsa Iniciar ejercicio. Ajusta el nivel y pulsa Comprobar nivel. Calcula el espacio libre. Elige Repasar para corregir errores o Laboratorio para comparar tanques. Práctica independiente sin afiliación con MassDEP ni WPI."
     }
+  ],
+  "kor-0292": [
+    "유산우체국 - 한능검 기본 문화유산",
+    {
+      "ko": "엽서 배달하기에서 단서를 읽고 유산 이름과 받는 지역을 고른 뒤 소인 찍기를 누르세요. 틀린 엽서는 반송함에 보관해 다시 풀 수 있어요. 유산 도감에서는 주제를 선택하고 다음 유산으로 넘겨 보세요. 국사편찬위원회 및 국가유산청과 관련 없는 독립 학습 앱입니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
