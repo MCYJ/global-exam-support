@@ -548,6 +548,12 @@
     {
       "en": "Choose Start shuttle, then play or drag along the track. On Shuttle 1 select 4 for speed and 2 for velocity. Tap Check motion for the calculations. From Home, use Motion notes for an example or Fix misses after an incorrect answer."
     }
+  ],
+  "kor-0075": [
+    "단차공방 - 컴퓨터응용선반기능사",
+    {
+      "ko": "도면 풀기를 누르고 단면 보기로 두 원의 크기를 비교하세요. 도면 1은 B 구간 길이 24, A·B 사이 단차 8을 선택한 뒤 치수 확인을 누릅니다. 틀린 도면은 처음으로 돌아가 오답 다시 풀기에서 연습할 수 있습니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
