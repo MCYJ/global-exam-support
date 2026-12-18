@@ -486,7 +486,7 @@
   "glb-0381": [
     "Jointplay: Sport Anatomy",
     {
-      "en": "On Curl ascent, press Play or scrub the slider, then choose Flexion. In Motion atlas, tap the movement title to pick a scene. Show opposite opens a contrasting example at the same joint. With Reduce Motion on, tap the step control to advance in quarters. Finish the quiz to retry missed moves."
+      "en": "In Phases label the three sections of Curl sequence as Concentric, Isometric and Eccentric. Tap Check sequence for the explanation. Key explains the index. Quiz opens the movement player and Atlas lets you compare opposites. Tap Retry traces after a miss."
     }
   ],
   "glb-0402": [
