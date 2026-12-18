@@ -859,6 +859,12 @@
     {
       "en": "Open Set 1. Enter gross and net percentages separately using the keypad. Tap Check both for the worked answer. Test expenses opens the chart. Use Zero net to find the point where expenses equal gross profit."
     }
+  ],
+  "glb-0483": [
+    "Samplepark: Survey Lab",
+    {
+      "en": "Open Round 1, tap the people requested and choose Name the method. Tap a person again to undo a selection. Use Method cards to compare sampling rules and Retry misses after a wrong answer."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
