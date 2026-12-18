@@ -566,6 +566,12 @@
     {
       "en": "Tap Compare teams. For Case 1 choose Jade, 8 and Jade, then Check comparison. Switch the chart from Rates to Leavers. In What if? select Jade and set Fewer leavers to 3 to see a revised rate of 12.5%. Home opens your progress and any missed cases."
     }
+  ],
+  "glb-0701": [
+    "Cogtempo: Gear Lab",
+    {
+      "en": "Tap Start challenge. Drag through an input turn. For Train 1 choose 60 rpm and Anticlockwise, then tap Check train. Read the calculation and follow each change of direction. From Home open Gear bench to add an idler or reverse the input. Retry misses appears after an incorrect attempt."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
