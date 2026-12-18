@@ -703,6 +703,12 @@
       "en": "Tap Start query 1, select A and E, then Check rows. Tap E then A for shortest first and select Check order. Home opens the list of queries. Use Filter lab to compare AND with OR and change the sort order. Tap Cymraeg on any screen for Welsh.",
       "cy": "Dewiswch Dechrau ymholiad 1, yna A ac E a Gwirio rhesi. Dewiswch E ac yna A ar gyfer y daith fyrraf yn gyntaf, yna Gwirio trefn. Dewiswch Hafan i weld yr ymholiadau. Yn y Lab hidlo, cymharwch AC a NEU a newidiwch y drefn. Dewiswch English i newid i’r Saesneg."
     }
+  ],
+  "glb-0803": [
+    "Plotacre: Parcel Math",
+    {
+      "en": "Choose Study parcels and subtract the orange cutout from the whole rectangle. Divide by 43,560 and select the nearest hundredth of an acre. Use Retry for missed parcels or change dimensions in Corner lab. Independent practice, not affiliated with the North Carolina Real Estate Commission."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
