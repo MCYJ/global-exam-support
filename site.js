@@ -835,6 +835,12 @@
     {
       "en": "Tap Size a piston and choose an output area that meets both targets. Run test shows the working. In Hydraulic lab change the input stroke and force to compare results."
     }
+  ],
+  "glb-1087": [
+    "Shelfchat: A2 Picture Talk",
+    {
+      "en": "Use Compare shelves and Listen or Show script. Tap the two objects that changed places. Check pair reveals the other picture. Speak aloud before you open the example. No voice is recorded."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
