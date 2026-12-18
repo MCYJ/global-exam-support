@@ -768,6 +768,13 @@
       "en": "Select a whole millimetre and the matching lower tick. Subtract the zero error if shown. Use 2× to zoom. Slide lab demonstrates the calculation. Independent of EAL.",
       "cy": "Dewiswch filimetr cyfan a’r marc isaf cyfatebol. Tynnwch y gwall sero. Defnyddiwch 2× i chwyddo. Mae’r labordy yn dangos y cyfrifiad. Annibynnol ar EAL."
     }
+  ],
+  "glb-1500": [
+    "Spurspin: Gear Ratios",
+    {
+      "en": "Choose the blue gear speed and direction. Check answer explains the ratio. Use Spin or Step to trace the dots. In Gear bench, change either tooth count and toggle the middle gear.",
+      "cy": "Dewiswch gyflymder a chyfeiriad y gêr glas. Defnyddiwch Troelli neu Cam i ddilyn y dotiau. Ar y Fainc gerau, newidiwch nifer y dannedd neu ychwanegwch gêr canol."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
