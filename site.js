@@ -623,6 +623,12 @@
     {
       "en": "Tap Start directing. For Brief 1 choose Full, Left and Amber, then Check shot. After a miss toggle Show my shot to compare the framing. Tap Home and Retry briefs to try again. In Free framing change the view and toggle Thirds grid. No camera access is needed."
     }
+  ],
+  "glb-0780": [
+    "PaybackArc: Cash Timeline",
+    {
+      "en": "Tap Start a case. For Print press drag the Month slider to 18 and tap Check month. Tap Change the cost, then press plus six times to compare £4,800 with £4,200. Use Reset cost to restore the original. Tap Home and Retry cases to revisit mistakes."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
