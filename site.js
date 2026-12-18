@@ -536,6 +536,12 @@
     {
       "en": "For the first copy from C3 to D4, tap B2 and then E2. Select Check formula to compare both addresses. Under Locks, tap Reset lab and then Column to see why the letter stays fixed. Use Record and Revisit only to find missed copies."
     }
+  ],
+  "glb-0860": [
+    "Tilltide: Cash Flow Practice",
+    {
+      "en": "Tap Start forecast. Choose when the sale and bill settle, then the first month ending below zero. In Forecast 1 choose Feb, Mar and Jan. Tap Check forecast for a monthly breakdown. Use Home to find Retry misses after a mistake."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
