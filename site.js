@@ -542,6 +542,12 @@
     {
       "en": "Tap Start forecast. Choose when the sale and bill settle, then the first month ending below zero. In Forecast 1 choose Feb, Mar and Jan. Tap Check forecast for a monthly breakdown. Use Home to find Retry misses after a mistake."
     }
+  ],
+  "glb-0768": [
+    "Runvector: Motion Lab",
+    {
+      "en": "Choose Start shuttle, then play or drag along the track. On Shuttle 1 select 4 for speed and 2 for velocity. Tap Check motion for the calculations. From Home, use Motion notes for an example or Fix misses after an incorrect answer."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
