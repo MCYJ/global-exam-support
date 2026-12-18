@@ -635,6 +635,12 @@
     {
       "en": "Tap Start mapping. Select Lea, Max and Ben below Sol, then Check team. Use Next map for a new chart or Home and Retry maps for mistakes. In Move staff tap Lea to change both spans, then Reset teams."
     }
+  ],
+  "glb-0727": [
+    "Paceplot: Motion Lab",
+    {
+      "en": "Tap Start plotting. For each section multiply the mean of the two speeds by the time interval. On Run 1 enter 12, 18 and 8 metres. Choose Check distances and Replay motion. Drag the time slider or change a speed, then use Reset graph. Open Retry runs on the home screen for missed graphs."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
