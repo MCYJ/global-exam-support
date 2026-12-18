@@ -709,6 +709,12 @@
     {
       "en": "Choose Study parcels and subtract the orange cutout from the whole rectangle. Divide by 43,560 and select the nearest hundredth of an acre. Use Retry for missed parcels or change dimensions in Corner lab. Independent practice, not affiliated with the North Carolina Real Estate Commission."
     }
+  ],
+  "glb-0745": [
+    "Verbloom: Tense Workshop",
+    {
+      "en": "Tap Build a sentence and choose a helper and verb form. Tap Check sentence for a teaching point or a correction. Use Retry to revisit saved mistakes. Time lab compares twelve forms of each example. Independent practice, not affiliated with Qualifi or The TEFL Academy."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
