@@ -871,6 +871,12 @@
     {
       "en": "Tap Set 1. Select A or B and a metric, then Check pair. Change Counts to Rates to compare the chart. Use Metric guide for formulas or Retry misses to practise a pair again."
     }
+  ],
+  "glb-0587": [
+    "Railrise: Energy Ramp",
+    {
+      "en": "Open Set 1, choose whether the block reaches the top and select the absolute energy gap. Tap Launch for the calculation. Ramp lab lets you change speed, mass and rise. With Reduce Motion, Launch shows the final position immediately."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
