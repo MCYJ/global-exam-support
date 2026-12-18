@@ -641,6 +641,12 @@
     {
       "en": "Tap Start plotting. For each section multiply the mean of the two speeds by the time interval. On Run 1 enter 12, 18 and 8 metres. Choose Check distances and Replay motion. Drag the time slider or change a speed, then use Reset graph. Open Retry runs on the home screen for missed graphs."
     }
+  ],
+  "glb-0879": [
+    "Massmosaic: Atom Builder",
+    {
+      "en": "Tap Build an atom. In O–16 set 8 neutrons, then use the electron controls to add 2 in Shell 1 and 6 in Shell 2. Tap Check atom and Compare isotopes. Select O–18 to see two extra neutrons. Use Home and Retry atoms to revisit missed models."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
