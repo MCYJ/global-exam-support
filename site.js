@@ -789,6 +789,13 @@
       "en": "Select Role A or Role B, then choose a colour, length and pattern. One feature must match across the pair. Check looks explains errors. Free design saves both cloaks on this device.",
       "cy": "Dewiswch rôl A neu B, yna lliw, hyd a phatrwm. Rhaid i un nodwedd fod yr un fath. Mae Dylunio rhydd yn cadw’r ddwy fantell ar y ddyfais hon."
     }
+  ],
+  "glb-1232": [
+    "Shotfold: Court Stats",
+    {
+      "en": "Use Compare sessions to compare made shots divided by attempts. Find the largest percentage point gain and the lowest second rate. Shot tracker stores your own practice on the device.",
+      "cy": "Defnyddiwch Cymharu sesiynau i gymharu cyfraddau llwyddo. Nodwch y cynnydd mwyaf a’r gyfradd isaf yn yr ail sesiwn. Mae Cofnodi ergydion yn cadw eich canlyniadau ar y ddyfais."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
