@@ -603,6 +603,13 @@
       "en": "Tap Start review. In Report 1 set Correct calls to 5, choose Missed foul and tap Check report. Open Inspect incidents and select 7 to see an extra whistle. Use Cymraeg for Welsh.",
       "cy": "Tapiwch Dechrau adolygu. Yn Adroddiad 1 dewiswch 5 penderfyniad cywir a Camwedd a gollwyd. Tapiwch Gwirio’r adroddiad. Agorwch Archwilio digwyddiadau a dewiswch 7 i weld chwiban ddiangen."
     }
+  ],
+  "glb-0828": [
+    "Rotapitch: Station Planner",
+    {
+      "en": "Tap Start planning. In Plan 1 use Rotate row once and set Minutes per round to 6. Tap Check plan then Time lab. Increase Change time to 2 to see the session reach 22 minutes. Tap Cymraeg for Welsh.",
+      "cy": "Tapiwch Dechrau cynllunio. Yng Nghynllun 1 tapiwch Cylchdroi rhes unwaith a gosodwch 6 munud fesul rownd. Tapiwch Gwirio’r cynllun ac yna Lab amser. Newidiwch Amser newid i 2 i weld sesiwn 22 munud."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
