@@ -629,6 +629,12 @@
     {
       "en": "Tap Start a case. For Print press drag the Month slider to 18 and tap Check month. Tap Change the cost, then press plus six times to compare £4,800 with £4,200. Use Reset cost to restore the original. Tap Home and Retry cases to revisit mistakes."
     }
+  ],
+  "glb-1004": [
+    "Spanloom: Team Maps",
+    {
+      "en": "Tap Start mapping. Select Lea, Max and Ben below Sol, then Check team. Use Next map for a new chart or Home and Retry maps for mistakes. In Move staff tap Lea to change both spans, then Reset teams."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
