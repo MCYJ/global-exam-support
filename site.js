@@ -596,6 +596,13 @@
     {
       "en": "Tap Read a message. For Library choose B and tap Check meaning. Read the highlighted words and the explanation, then tap Save clue. In Saved clues tap Show answer to check your memory. Home lets you continue to the next message or Retry misses after a mistake."
     }
+  ],
+  "glb-0837": [
+    "Callscope: Referee Review",
+    {
+      "en": "Tap Start review. In Report 1 set Correct calls to 5, choose Missed foul and tap Check report. Open Inspect incidents and select 7 to see an extra whistle. Use Cymraeg for Welsh.",
+      "cy": "Tapiwch Dechrau adolygu. Yn Adroddiad 1 dewiswch 5 penderfyniad cywir a Camwedd a gollwyd. Tapiwch Gwirio’r adroddiad. Agorwch Archwilio digwyddiadau a dewiswch 7 i weld chwiban ddiangen."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
