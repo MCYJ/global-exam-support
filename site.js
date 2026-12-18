@@ -696,6 +696,13 @@
       "en": "Select Start case 1 and choose 50 J. Set the slider to 75% and tap Check efficiency. From Home, open Energy lab to change the input and useful share. Retry mistakes appears after an incorrect answer. Tap Cymraeg to switch to Welsh.",
       "cy": "Dewiswch Dechrau achos 1 a dewiswch 50 J. Gosodwch y llithrydd i 75% a dewiswch Gwirio effeithlonrwydd. O’r hafan, agorwch Lab egni i newid y mewnbwn a’r gyfran ddefnyddiol. Ar ôl ateb anghywir, gallwch roi cynnig arall arni. Dewiswch English i newid i’r Saesneg."
     }
+  ],
+  "glb-0789": [
+    "Rowtrail: Data Filters",
+    {
+      "en": "Tap Start query 1, select A and E, then Check rows. Tap E then A for shortest first and select Check order. Home opens the list of queries. Use Filter lab to compare AND with OR and change the sort order. Tap Cymraeg on any screen for Welsh.",
+      "cy": "Dewiswch Dechrau ymholiad 1, yna A ac E a Gwirio rhesi. Dewiswch E ac yna A ar gyfer y daith fyrraf yn gyntaf, yna Gwirio trefn. Dewiswch Hafan i weld yr ymholiadau. Yn y Lab hidlo, cymharwch AC a NEU a newidiwch y drefn. Dewiswch English i newid i’r Saesneg."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
