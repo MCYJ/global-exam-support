@@ -647,6 +647,12 @@
     {
       "en": "Tap Build an atom. In O–16 set 8 neutrons, then use the electron controls to add 2 in Shell 1 and 6 in Shell 2. Tap Check atom and Compare isotopes. Select O–18 to see two extra neutrons. Use Home and Retry atoms to revisit missed models."
     }
+  ],
+  "glb-0725": [
+    "Tidalgrid: Sport Graphs",
+    {
+      "en": "Choose Read a trace. Count complete waves and drag across a peak to read volume. Multiply the count by four, then by mL per breath and divide by 1000. For trace 1 enter 3 cycles and 500 mL. Tap 6 then 0 for 6.0 L/min. Choose Check trace and Compare curves. Use Retry traces on the home screen for missed graphs."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
