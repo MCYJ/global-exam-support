@@ -877,6 +877,12 @@
     {
       "en": "Open Set 1, choose whether the block reaches the top and select the absolute energy gap. Tap Launch for the calculation. Ramp lab lets you change speed, mass and rise. With Reduce Motion, Launch shows the final position immediately."
     }
+  ],
+  "glb-0610": [
+    "Ohmweave: Circuit Lab",
+    {
+      "en": "Open Set 1 and fit the missing resistor in the lower branch. Tap Test circuit to see the calculation. Use Retry misses for incorrect attempts. Open live bench to change the resistance from 1 to 40 ohms and compare both branch currents."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
