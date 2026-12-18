@@ -500,6 +500,12 @@
     {
       "en": "Start with Mina at age 1. Select Emotional for the first story, then tap Next card. Use the name menu to switch people, or Compare to explore both lives at a single stage. Review missed cards reopens observations that need another attempt. These are fictional study examples, not developmental assessments."
     }
+  ],
+  "kor-0050": [
+    "컷셋공방 - 건설안전기사 결함수",
+    {
+      "ko": "실험실에서 A만 켜고 조합 확인을 누른 뒤 B를 더 켜서 비교하세요. 풀이법에서 예제 직접 풀기를 누르고 A와 B를 함께 켜거나 C만 켜서 두 가지 최소 컷셋을 찾아보세요. 기록에서 틀린 결함수만 볼 수 있습니다. 정부 기관 및 한국산업인력공단과 무관한 학습용 앱입니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
