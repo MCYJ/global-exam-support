@@ -715,6 +715,13 @@
     {
       "en": "Tap Build a sentence and choose a helper and verb form. Tap Check sentence for a teaching point or a correction. Use Retry to revisit saved mistakes. Time lab compares twelve forms of each example. Independent practice, not affiliated with Qualifi or The TEFL Academy."
     }
+  ],
+  "glb-0813": [
+    "Fillwake: Tank Levels",
+    {
+      "en": "Tap Start a tank. Set the water depth to match the target in US gallons, then tap Check level. Find the remaining cubic feet. Retry missed problems or compare tanks in Flow lab. Independent study only, not affiliated with MassDEP or WPI.",
+      "es": "Pulsa Iniciar ejercicio. Ajusta el nivel y pulsa Comprobar nivel. Calcula el espacio libre. Elige Repasar para corregir errores o Laboratorio para comparar tanques. Práctica independiente sin afiliación con MassDEP ni WPI."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
