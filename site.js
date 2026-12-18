@@ -782,6 +782,13 @@
       "en": "Tap two rows to swap their positions. Fit each task inside its time window. Check plan shows early starts or late finishes. Use Time studio to step through a solved plan.",
       "cy": "Tapiwch ddwy res i gyfnewid eu safleoedd. Rhaid i bob tasg ffitio yn ei chyfnod. Defnyddiwch Gwirio cynllun i weld camgymeriadau neu Stiwdio amser i archwilio cynllun cywir."
     }
+  ],
+  "glb-1312": [
+    "Hemduet: Costume Studio",
+    {
+      "en": "Select Role A or Role B, then choose a colour, length and pattern. One feature must match across the pair. Check looks explains errors. Free design saves both cloaks on this device.",
+      "cy": "Dewiswch rôl A neu B, yna lliw, hyd a phatrwm. Rhaid i un nodwedd fod yr un fath. Mae Dylunio rhydd yn cadw’r ddwy fantell ar y ddyfais hon."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
