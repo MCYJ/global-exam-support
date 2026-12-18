@@ -560,6 +560,12 @@
     {
       "ko": "파형 실험실에서 공진 맞추기를 누르면 전압과 전류가 동상이 됩니다. 처음으로 돌아가 문제 풀기를 누르세요. 1번은 5 Ω, 2 A, 뒤짐을 고른 뒤 풀이 확인을 누릅니다. 틀린 회로는 오답 복습에서 다시 풀 수 있습니다."
     }
+  ],
+  "glb-0765": [
+    "Stafflens: Turnover Lab",
+    {
+      "en": "Tap Compare teams. For Case 1 choose Jade, 8 and Jade, then Check comparison. Switch the chart from Rates to Leavers. In What if? select Jade and set Fewer leavers to 3 to see a revised rate of 12.5%. Home opens your progress and any missed cases."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
