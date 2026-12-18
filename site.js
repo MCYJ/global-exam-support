@@ -524,6 +524,12 @@
     {
       "en": "In Studio, tap Target, then choose C, E and G for the first C major chord. The first pad sets the bass. In Listen, compare the three examples with In steps. Check Silent Mode and media volume if needed. Missed chords appear in Library under Revisit."
     }
+  ],
+  "glb-1015": [
+    "Framefin: Shot Lab",
+    {
+      "en": "In Brief 1, tap the upper left crossing, choose 16:9 and keep Deep selected. Tap Check frame. For Brief 2, place the kite at the upper right, select 4:3 and try Shallow. Open Album to see completed frames or retry a missed brief. No camera is needed."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
