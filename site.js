@@ -841,6 +841,12 @@
     {
       "en": "Use Compare shelves and Listen or Show script. Tap the two objects that changed places. Check pair reveals the other picture. Speak aloud before you open the example. No voice is recorded."
     }
+  ],
+  "glb-1443": [
+    "Inkrelay: B1 Word Swap",
+    {
+      "en": "Open Around town and tap a word to preview the change. Check meaning reveals the answer and clue. Use Save to keep a sentence or open Retry misses on Home after a mistake."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
