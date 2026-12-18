@@ -810,6 +810,12 @@
       "en": "In Predict a turn, add the requested angle and wrap at 720 degrees. Select the resulting stroke and valve state. Cycle explorer lets you run and pause a working model or move it by hand.",
       "cy": "Yn Rhagfynegi tro, adiwch yr ongl a dechreuwch eto ar 720 gradd. Dewiswch y strôc a chyflwr y falfiau. Yn Archwilio’r cylch gallwch symud y llithrydd neu redeg y model."
     }
+  ],
+  "glb-1142": [
+    "Thermbrick: Wall Lab",
+    {
+      "en": "Choose Size a layer and try the thinnest layer that keeps loss within the limit. Test wall compares nearby sizes. Use Heat sandbox to vary conductivity, area and temperature difference."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
