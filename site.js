@@ -803,6 +803,13 @@
       "en": "Tap Aim a ray and choose a lens shape and focal distance to hit the ring. Check ray compares heights. Use Free lab to explore both shapes with a movable light source.",
       "cy": "Dewiswch Anelu pelydr a newid siâp y lens a’r pellter ffocal i daro canol y cylch. Mae Gwirio’r pelydr yn cymharu uchderau. Symudwch y pelydr yn y Lab rhydd."
     }
+  ],
+  "glb-0757": [
+    "Crankora: Engine Cycle",
+    {
+      "en": "In Predict a turn, add the requested angle and wrap at 720 degrees. Select the resulting stroke and valve state. Cycle explorer lets you run and pause a working model or move it by hand.",
+      "cy": "Yn Rhagfynegi tro, adiwch yr ongl a dechreuwch eto ar 720 gradd. Dewiswch y strôc a chyflwr y falfiau. Yn Archwilio’r cylch gallwch symud y llithrydd neu redeg y model."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
