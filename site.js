@@ -530,6 +530,12 @@
     {
       "en": "In Brief 1, tap the upper left crossing, choose 16:9 and keep Deep selected. Tap Check frame. For Brief 2, place the kite at the upper right, select 4:3 and try Shallow. Open Album to see completed frames or retry a missed brief. No camera is needed."
     }
+  ],
+  "glb-1321": [
+    "Cellskate: Formula Lab",
+    {
+      "en": "For the first copy from C3 to D4, tap B2 and then E2. Select Check formula to compare both addresses. Under Locks, tap Reset lab and then Column to see why the letter stays fixed. Use Record and Revisit only to find missed copies."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
