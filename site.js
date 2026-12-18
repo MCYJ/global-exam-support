@@ -853,6 +853,12 @@
     {
       "en": "Open kB to B, adjust the number of blocks and tap Check load. Show rule gives a conversion hint. From Home use Compare kB and KiB to experiment with the same capacity in different units."
     }
+  ],
+  "glb-0418": [
+    "Profitweave: Margin Lab",
+    {
+      "en": "Open Set 1. Enter gross and net percentages separately using the keypad. Tap Check both for the worked answer. Test expenses opens the chart. Use Zero net to find the point where expenses equal gross profit."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
