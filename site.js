@@ -590,6 +590,12 @@
     {
       "en": "Tap Sort a product. For Backpack, compare 36% with 24% and growth of 14% with the 10% exercise line. Choose Star and Check placement. Open Change the market and lower growth to 5% to see Cash cow. Use Reset values to restore the case. Missed cases are under Retry cards on Home."
     }
+  ],
+  "glb-0674": [
+    "Cluepost: B1 Reading",
+    {
+      "en": "Tap Read a message. For Library choose B and tap Check meaning. Read the highlighted words and the explanation, then tap Save clue. In Saved clues tap Show answer to check your memory. Home lets you continue to the next message or Retry misses after a mistake."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
