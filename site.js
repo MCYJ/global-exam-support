@@ -754,6 +754,13 @@
       "en": "Use Rank actions to order five choices. Check order explains errors. Save for later adds the site to Retry. Tap Looprank for Home. Independent of EAL.",
       "cy": "Dewiswch Trefnu camau i osod pum dewis mewn trefn. Mae Gwirio trefn yn esbonio camgymeriadau. Mae Cadw am wedyn yn ychwanegu’r safle at Ailgynnig. Annibynnol ar EAL."
     }
+  ],
+  "glb-1313": [
+    "Toneweft: Mix by Ear",
+    {
+      "en": "Turn silent mode off and start at low volume. Compare Hear target and My mix. Select one level per tone. Check mix shows corrections. Use Show target for visual practice.",
+      "cy": "Diffoddwch y modd tawel a dechreuwch gyda sain isel. Cymharwch y targed â’ch cymysgedd. Dewiswch lefel i bob tôn. Defnyddiwch Dangos y targed i weld y lefelau."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
