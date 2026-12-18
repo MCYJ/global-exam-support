@@ -689,6 +689,13 @@
     {
       "en": "Open model 1 and tap Show height plan. For the front view, take the tallest stack in each column from left to right. Tap each number to cycle its height and select Check view. For the right view, compare rows from front to back. Models opens the library, where Retry models appears after an error. In Block studio tap a plan cell to change a stack or use Turn clockwise to rotate your model."
     }
+  ],
+  "glb-1016": [
+    "Joulefork: Energy Lab",
+    {
+      "en": "Select Start case 1 and choose 50 J. Set the slider to 75% and tap Check efficiency. From Home, open Energy lab to change the input and useful share. Retry mistakes appears after an incorrect answer. Tap Cymraeg to switch to Welsh.",
+      "cy": "Dewiswch Dechrau achos 1 a dewiswch 50 J. Gosodwch y llithrydd i 75% a dewiswch Gwirio effeithlonrwydd. O’r hafan, agorwch Lab egni i newid y mewnbwn a’r gyfran ddefnyddiol. Ar ôl ateb anghywir, gallwch roi cynnig arall arni. Dewiswch English i newid i’r Saesneg."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
