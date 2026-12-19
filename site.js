@@ -913,6 +913,12 @@
     {
       "en": "Start with Observe. Tap a note to place it, then find the next stage. Tap a filled slot to change your choice. Check cycle keeps correct notes in place. Use Guide for clues or Case shelf to revisit a missed activity."
     }
+  ],
+  "kor-0238": [
+    "카트트레이스 전자상거래관리사 2급",
+    {
+      "ko": "첫 주문서 노트 묶음 할인에서 5, 12000, 1200, 10800, 13300을 차례로 입력하고 매번 값 확인을 누르세요. 틀리거나 힌트를 본 주문서는 복습에서 확인할 수 있습니다. 처음부터 힌트 없이 모두 맞히면 복습 목록에서 사라집니다. 대한상공회의소 및 정부 기관과 무관한 독립 학습 앱입니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
