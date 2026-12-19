@@ -901,6 +901,12 @@
     {
       "en": "Tap a plan to pause it. Reach the Money left goal with the smallest total cut. Breakdown shows your starting balance. Tap Check budget to see the result. My weeks lets you resume or retry a missed challenge."
     }
+  ],
+  "glb-1019": [
+    "Gridquill: Map References",
+    {
+      "en": "Read east first, then north. Select the first two digits of each group on the large grid. Check square opens the smaller grid. Match the last digits and tap Check pin. Field guide explains the current site and Field log lists missed locations."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
