@@ -883,6 +883,12 @@
     {
       "en": "Open Set 1 and fit the missing resistor in the lower branch. Tap Test circuit to see the calculation. Use Retry misses for incorrect attempts. Open live bench to change the resistance from 1 to 40 ohms and compare both branch currents."
     }
+  ],
+  "glb-1560": [
+    "Talkkite: A1 Story Timer",
+    {
+      "en": "Choose Daily life and tap Start 30 seconds. Use Speak now to skip preparation or Finish early to end the talk. Answer both questions aloud and tick Answered under each to unlock I feel ready. Save for practice puts the topic in Practise again. No microphone is used."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
