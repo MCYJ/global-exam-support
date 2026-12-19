@@ -907,6 +907,12 @@
     {
       "en": "Read east first, then north. Select the first two digits of each group on the large grid. Check square opens the smaller grid. Match the last digits and tap Check pin. Field guide explains the current site and Field log lists missed locations."
     }
+  ],
+  "glb-0788": [
+    "Roomripple: Planning Cycle",
+    {
+      "en": "Start with Observe. Tap a note to place it, then find the next stage. Tap a filled slot to change your choice. Check cycle keeps correct notes in place. Use Guide for clues or Case shelf to revisit a missed activity."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
