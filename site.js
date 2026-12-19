@@ -895,6 +895,12 @@
     {
       "en": "Open a story, choose a sentence from the shelf and tap Check fit. The two surrounding sentences and the context clue help you decide. Use Full text to read the whole story, or Revisit gaps on the home screen to return to a mistake."
     }
+  ],
+  "glb-1136": [
+    "Purseplot: Budget Lab",
+    {
+      "en": "Tap a plan to pause it. Reach the Money left goal with the smallest total cut. Breakdown shows your starting balance. Tap Check budget to see the result. My weeks lets you resume or retry a missed challenge."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
