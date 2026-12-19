@@ -943,6 +943,25 @@
     {
       "ko": "봄 장터에서 가운데, 굵게, 들여쓰기, 넓게를 선택하고 교정 확인을 누르세요. 줄 간격만 좁게로 두면 해당 항목의 교정 설명이 표시됩니다. 대한상공회의소 및 정부 기관과 무관한 독립 학습 앱입니다."
     }
+  ],
+  "glb-1050": [
+    "Demandink — Economics SL",
+    {
+      "en": "Open Lemonade / 01. Choose Elastic and Falls, then Check predictions. Revenue falls from 2,000 to 1,760. Use Retry to revisit missed markets.",
+      "fr": "Ouvrez Limonade / 01. Choisissez Élastique et Baisse, puis Vérifier. La recette passe de 2 000 à 1 760. Activez À revoir pour retrouver vos erreurs.",
+      "ja": "レモネード / 01 で「弾力的」と「減少」を選び、「予測を確認」を押します。総収入は2,000から1,760に減少します。「復習」で間違えた問題を確認できます。",
+      "pt": "Abra Limonada / 01. Escolha Elástica e Cai e toque em Conferir. A receita cai de 2.000 para 1.760. Use Revisar para treinar os erros.",
+      "de": "Öffne Limonade / 01. Wähle Elastisch und Sinkt und tippe auf Prüfen. Der Erlös sinkt von 2.000 auf 1.760. Mit Üben wiederholst du Fehler.",
+      "zh": "打开柠檬水 / 01，选择“富有弹性”和“下降”，再点“核对预测”。总收益从 2,000 降至 1,760。开启“重练”即可查看错题。",
+      "ko": "레모네이드 / 01에서 탄력적과 감소를 고르고 예측 확인을 누르세요. 총수입은 2,000에서 1,760으로 감소합니다. 재도전을 켜면 틀린 사례만 모아 볼 수 있습니다.",
+      "es": "Abre Limonada / 01. Elige Elástica y Baja y pulsa Comprobar. El ingreso baja de 2.000 a 1.760. Activa Repasar para volver a tus errores."
+    }
+  ],
+  "kor-0069": [
+    "응력궤도 - 일반기계기사",
+    {
+      "ko": "실험 01에서 중심 C를 20, 반지름 R을 10으로 맞춘 뒤 궤도 확인을 누르세요. 정답 화면에서 좌표축을 45°로 돌리면 원 위의 노란 점이 90° 이동합니다. 한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
@@ -953,6 +972,8 @@
         gd: ["A’ tòiseachadh", "Chan fheum thu clàradh a-steach no dad eile a cheannach san tionndadh pàighte airson iOS. Cleachd an aon chunntas Apple gus a luchdachadh a-nuas a-rithist.", "Tionndaidhean eile"],
         ko: ["사용 방법", "iOS 유료판은 앱 설치 후 별도 결제나 로그인이 필요하지 않습니다. 다시 설치할 때는 구매한 Apple 계정을 사용하세요.", "이전 버전 및 다른 제품 안내"],
         ja: ["使い方", "iOS の買い切り版は追加購入やログインなしで使えます。再ダウンロードには購入時の Apple Account をお使いください。", "旧版などのご案内"],
+        pt: ["Primeiros passos", "A versão paga para iOS não exige login nem compras adicionais. Para baixar novamente, use a Conta Apple usada na compra.", "Ajuda para outras versões"],
+        de: ["Erste Schritte", "Die kostenpflichtige iOS-Version erfordert keine Anmeldung oder weiteren Käufe. Verwende für den erneuten Download den Apple Account, mit dem du die App gekauft hast.", "Hilfe zu anderen Versionen"],
         en: ["Getting started", "The paid iOS edition needs no sign-in or additional purchase. To download it again, use the Apple Account that bought it.", "Help for other editions"],
         es: ["Primeros pasos", "La edición de pago para iOS no requiere iniciar sesión ni compras adicionales. Para volver a descargarla, usa la cuenta de Apple con la que la compraste.", "Otras ediciones"],
         fr: ["Premiers pas", "La version payante pour iOS ne demande ni connexion ni achat supplémentaire. Pour la télécharger à nouveau, utilisez le compte Apple utilisé pour l’achat.", "Autres éditions"],
