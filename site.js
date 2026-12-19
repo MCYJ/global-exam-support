@@ -1022,6 +1022,12 @@
     {
       "en": "In The Saturday market, select the £12 line and then the £9 line. Tap Compare lines and choose Changed. Retry saves details you missed. Twinbrief is independent of English Speaking Board (International) Ltd."
     }
+  ],
+  "kor-0086": [
+    "유압저울 - 건설기계정비기사",
+    {
+      "ko": "실험 1에서 +를 두 번 눌러 3 cm로 맞춘 뒤 부피 비교를 누르세요. 두 피스톤이 옮긴 부피가 각각 24 ㎤로 같아집니다. 한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
