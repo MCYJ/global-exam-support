@@ -889,6 +889,12 @@
     {
       "en": "Choose Daily life and tap Start 30 seconds. Use Speak now to skip preparation or Finish early to end the talk. Answer both questions aloud and tick Answered under each to unlock I feel ready. Save for practice puts the topic in Practise again. No microphone is used."
     }
+  ],
+  "glb-1613": [
+    "Threadleaf: B2 Reading",
+    {
+      "en": "Open a story, choose a sentence from the shelf and tap Check fit. The two surrounding sentences and the context clue help you decide. Use Full text to read the whole story, or Revisit gaps on the home screen to return to a mistake."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
