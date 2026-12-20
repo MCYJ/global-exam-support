@@ -1102,6 +1102,15 @@
     {
       "ja": "お知らせの根拠になる一文を選び、質問に答えます。答える前なら「根拠を選び直す」で変更できます。間違えたお知らせは最後に再登場します。根拠と答えが両方合うと読了です。"
     }
+  ],
+  "glb-0594": [
+    "Clefpost: Grade 5 Transpose",
+    {
+      "en": "Select each note on the lower staff. Use the arrows to change its position and the accidental buttons to adjust the pitch. Check all four notes, compare the target by ear and queue missed phrases for review.",
+      "zh": "点下方谱表上的音符，用箭头调整位置，再选变音记号。检查四个音，试听目标音，将错题加入复习。 ／ 點下方譜表上的音符，用箭頭調整位置，再選變音記號。檢查四個音，試聽目標音，將錯題加入複習。",
+      "es": "Elige cada nota del pentagrama inferior. Ajusta su posición con las flechas y elige la alteración. Comprueba las cuatro notas, escucha la solución y añade los errores al repaso.",
+      "it": "Tocca una nota sul pentagramma inferiore. Usa le frecce e scegli l’alterazione. Verifica le quattro note, ascolta la soluzione e aggiungi al ripasso le frasi da correggere."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
@@ -1118,6 +1127,7 @@
         es: ["Primeros pasos", "La edición de pago para iOS no requiere iniciar sesión ni compras adicionales. Para volver a descargarla, usa la cuenta de Apple con la que la compraste.", "Otras ediciones"],
         fr: ["Premiers pas", "La version payante pour iOS ne demande ni connexion ni achat supplémentaire. Pour la télécharger à nouveau, utilisez le compte Apple utilisé pour l’achat.", "Autres éditions"],
         sl: ["Prvi koraki", "Plačljiva različica za iOS ne zahteva prijave ali dodatnih nakupov. Za ponovni prenos uporabi isti račun Apple kot pri nakupu.", "Druge različice"],
+        it: ["Come iniziare", "La versione iOS a pagamento non richiede accesso né altri acquisti. Per scaricarla di nuovo usa lo stesso Apple Account.", "Altre versioni"],
         zh: ["使用说明", "iOS 付费版无需登录或额外购买。重新下载时，请使用购买时的 Apple 账户。", "其他版本"],
         vi: ["Bắt đầu", "Bản trả phí trên iOS không yêu cầu đăng nhập hay mua thêm. Để tải lại, hãy dùng Tài khoản Apple đã mua ứng dụng.", "Các phiên bản khác"]
       };
