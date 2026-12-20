@@ -1123,6 +1123,12 @@
     {
       "en": "Tap Start writing and change EXPECT to unexpected. Use Full article to see all eight prompts in context. Tap Check word, then Next gap or Save for retry. Revisit misses from the library between words. Inkwick is independent of Cambridge University Press & Assessment."
     }
+  ],
+  "glb-1971": [
+    "Joinjay: ESOL Writing E2",
+    {
+      "en": "At Bus stop tap does, this bus, go and to town. Tap Capital, select the question mark and tap Check line. Use Undo to change a piece. Retry is available between messages. Joinjay is independent of Ascentis."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
