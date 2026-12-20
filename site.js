@@ -1153,6 +1153,12 @@
     {
       "en": "On Phrase 1 choose Listen. Wait for the pad, then echo the low knocks. Your first tap starts the clock. Choose Change settings and Slow practice to reduce the tempo. Tideclave is independent of MTB Exams."
     }
+  ],
+  "kor-0045": [
+    "띠공방 - 의료전자기능사",
+    {
+      "ko": "첫 부품은 노랑, 보라, 빨강, 금색을 차례로 선택한 뒤 조립 확인을 누르세요. 4935 Ω은 최댓값과 같으므로 범위 안입니다. 한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
