@@ -1141,6 +1141,12 @@
     {
       "en": "In Late train tap Left home, Train cancelled and Reached college. Choose Write paragraph, then Compare. Only the outline is marked. Copy your draft before continuing. Quillbay is independent of Ascentis."
     }
+  ],
+  "glb-2026": [
+    "Nibnest: ESOL Writing E1",
+    {
+      "en": "On Art club tap my and mia, then Full stop. Choose Open form and tap M, i and a. Tap Check card. You can reuse a letter or delete the last tile. Nibnest is independent of Ascentis."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
