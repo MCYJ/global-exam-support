@@ -1117,6 +1117,12 @@
     {
       "en": "For First bell choose Expected. Match making friends to Social, pride to Emotional, buttons to Physical and seasons to Intellectual. Scroll through your results and tap Next story or Save for retry. Tap Retry between stories. Turnleaf is independent of Pearson."
     }
+  ],
+  "glb-0459": [
+    "Inkwick: C1 Word Formation",
+    {
+      "en": "Tap Start writing and change EXPECT to unexpected. Use Full article to see all eight prompts in context. Tap Check word, then Next gap or Save for retry. Revisit misses from the library between words. Inkwick is independent of Cambridge University Press & Assessment."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
