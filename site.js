@@ -1064,6 +1064,12 @@
     {
       "en": "Choose a piece, tap the sliders under the dial and set a tempo. Turn up the speaker, tap Start practice and listen for one bar before tapping through the silence. Logbook stores results locally. Reset logbook clears all saved patterns and scores after confirmation."
     }
+  ],
+  "kor-0303": [
+    "文あやとり：N1語順と文法",
+    {
+      "ja": "札を順に押し、例文と比べるを選びます。選択した札をもう一度押すと外せます。文庫の復習から苦手な文を開き、例文の語順と意味が両方合うと復習から外れます。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
