@@ -1129,6 +1129,12 @@
     {
       "en": "At Bus stop tap does, this bus, go and to town. Tap Capital, select the question mark and tap Check line. Use Undo to change a piece. Retry is available between messages. Joinjay is independent of Ascentis."
     }
+  ],
+  "glb-2025": [
+    "Waypuff: ESOL Reading E1",
+    {
+      "en": "On the Market card tap Pears 60p, then choose 90p for plums. Scroll to read the clue and continue. After a mistake tap Save for retry. Open Retry before choosing a new line. Waypuff is independent of Ascentis."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
