@@ -1083,6 +1083,19 @@
       "zh": "移动滑块旋转直线，检查斜率，查看导函数提示并选择纵截距。曲线列表可用于复习错题，确认重置后会清除本机进度。 ／ 移動滑桿旋轉直線，檢查斜率，查看導函數提示並選擇截距。曲線清單可用來複習錯題，確認重設後會清除本機進度。",
       "pt": "Mova o controle para girar a reta e confira a inclinação. Consulte a derivada para obter uma dica. Escolha o intercepto no eixo y. Abra a lista de curvas para rever os erros ou apagar o progresso local após confirmação."
     }
+  ],
+  "glb-0596": [
+    "VoroHarbor: Voronoi Maps",
+    {
+      "en": "Select the closest port and confirm. Predict the best of three new sites, then tap the numbers to compare the buoy counts. Open Charts and switch on Retry to review mistakes. Reset progress asks for confirmation before clearing the local results.",
+      "ko": "가장 가까운 항구를 고른 뒤 확인을 누르세요. 새 항구 위치를 예측한 다음 숫자를 눌러 부표 수를 비교하세요. 해도에서 복습을 켜면 오답을 볼 수 있습니다. 진도 초기화를 확인하면 기기 기록이 삭제됩니다.",
+      "ja": "最寄りの港を選んで決定します。新しい港の場所を予想し、番号を押してブイの数を比べます。海図で復習をオンにすると間違えた問題を確認できます。進捗の消去は確認後に実行されます。",
+      "es": "Elige el puerto más cercano y confirma. Predice el mejor punto y toca los números para comparar las boyas. En Mapas, activa Repasar para volver a los errores. Borrar el progreso requiere confirmación.",
+      "de": "Wähle den nächsten Hafen und prüfe deine Wahl. Tippe nach deiner Vorhersage auf die Zahlen, um die Bojen zu vergleichen. Aktiviere Wiederholen unter Karten. Das Löschen des Fortschritts erfordert eine Bestätigung.",
+      "fr": "Validez le port le plus proche. Choisissez un site puis touchez les numéros pour comparer les bouées. Activez Revoir dans Cartes pour reprendre les erreurs. La réinitialisation demande confirmation.",
+      "pt": "Confirme o porto mais próximo. Escolha o melhor local e toque nos números para comparar as boias. Ative Revisar em Mapas para refazer as questões. Apagar o progresso requer confirmação.",
+      "zh": "确认最近的港口，预测最佳位置，再点数字比较浮标数。在海图中开启复习即可重做错题。确认重置后会清除本机进度。 ／ 確認最近的港口，預測最佳位置，再點數字比較浮標數。在海圖中開啟複習即可重做錯題。確認重設後會清除本機進度。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
