@@ -1058,6 +1058,12 @@
     {
       "en": "In Library renewal, tap the deadline, the reason and the request. Check order reveals the model. In Edit choose are. Write saves your own draft locally. Use Notebook to return to drafts and retry missed items. Independent of Ascentis."
     }
+  ],
+  "glb-0854": [
+    "Beatveil: Grade 8 Pulse",
+    {
+      "en": "Choose a piece, tap the sliders under the dial and set a tempo. Turn up the speaker, tap Start practice and listen for one bar before tapping through the silence. Logbook stores results locally. Reset logbook clears all saved patterns and scores after confirmation."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
