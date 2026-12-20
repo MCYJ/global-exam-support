@@ -1135,6 +1135,12 @@
     {
       "en": "On the Market card tap Pears 60p, then choose 90p for plums. Scroll to read the clue and continue. After a mistake tap Save for retry. Open Retry before choosing a new line. Waypuff is independent of Ascentis."
     }
+  ],
+  "glb-1992": [
+    "Quillbay: ESOL Writing E3",
+    {
+      "en": "In Late train tap Left home, Train cancelled and Reached college. Choose Write paragraph, then Compare. Only the outline is marked. Copy your draft before continuing. Quillbay is independent of Ascentis."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
