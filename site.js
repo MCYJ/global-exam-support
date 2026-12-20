@@ -1070,6 +1070,19 @@
     {
       "ja": "札を順に押し、例文と比べるを選びます。選択した札をもう一度押すと外せます。文庫の復習から苦手な文を開き、例文の語順と意味が両方合うと復習から外れます。"
     }
+  ],
+  "glb-0759": [
+    "Slopewake: Tangent Lab",
+    {
+      "en": "Move the slider to rotate the line and check its slope. Use Show derivative for a hint. Choose the y-intercept, then open Curves and Retry to practise missed problems. Reset progress in Curves clears local results after confirmation.",
+      "es": "Mueve el control para girar la recta y comprueba la pendiente. Consulta la derivada si necesitas una pista. Elige la ordenada en el origen. Abre la lista de curvas para repetir los errores o borrar el progreso local previa confirmación.",
+      "fr": "Déplacez le curseur pour faire pivoter la droite puis vérifiez la pente. Affichez la dérivée pour obtenir un indice. Choisissez l’ordonnée à l’origine. La liste des courbes permet de revoir les erreurs ou de réinitialiser la progression après confirmation.",
+      "ja": "スライダーで直線を回し、傾きを確認します。ヒントが必要な場合は導関数を表示し、切片を選びます。曲線の一覧から間違えた問題を復習できます。進捗のリセットを確定すると端末の記録が消えます。",
+      "de": "Drehe die Gerade mit dem Regler und prüfe die Steigung. Die Ableitung hilft dir weiter. Wähle den y-Achsenabschnitt. In der Kurvenliste kannst du Fehler wiederholen oder den lokalen Fortschritt nach Bestätigung zurücksetzen.",
+      "ko": "슬라이더로 직선을 돌려 기울기를 확인하고 y절편을 고르세요. 막히면 도함수 보기를 누르세요. 곡선 목록에서 틀린 문제를 다시 풀 수 있습니다. 진도 초기화를 확인하면 기기에 저장된 기록이 지워집니다.",
+      "zh": "移动滑块旋转直线，检查斜率，查看导函数提示并选择纵截距。曲线列表可用于复习错题，确认重置后会清除本机进度。 ／ 移動滑桿旋轉直線，檢查斜率，查看導函數提示並選擇截距。曲線清單可用來複習錯題，確認重設後會清除本機進度。",
+      "pt": "Mova o controle para girar a reta e confira a inclinação. Consulte a derivada para obter uma dica. Escolha o intercepto no eixo y. Abra a lista de curvas para rever os erros ou apagar o progresso local após confirmação."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
