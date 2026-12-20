@@ -1147,6 +1147,12 @@
     {
       "en": "On Art club tap my and mia, then Full stop. Choose Open form and tap M, i and a. Tap Check card. You can reuse a letter or delete the last tile. Nibnest is independent of Ascentis."
     }
+  ],
+  "glb-2345": [
+    "Tideclave: Grade 5 Rhythm",
+    {
+      "en": "On Phrase 1 choose Listen. Wait for the pad, then echo the low knocks. Your first tap starts the clock. Choose Change settings and Slow practice to reduce the tempo. Tideclave is independent of MTB Exams."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
