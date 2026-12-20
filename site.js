@@ -1052,6 +1052,12 @@
     {
       "ko": "첫 기록 판독에서 둘 다 충족과 20℃/분을 선택하세요. 610℃는 허용 범위 안이며 유지 시간은 14분입니다. 가상 기록으로만 연습하세요. 한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다."
     }
+  ],
+  "glb-1650": [
+    "Draftloom: ESOL Writing L1",
+    {
+      "en": "In Library renewal, tap the deadline, the reason and the request. Check order reveals the model. In Edit choose are. Write saves your own draft locally. Use Notebook to return to drafts and retry missed items. Independent of Ascentis."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
