@@ -1096,6 +1096,12 @@
       "pt": "Confirme o porto mais próximo. Escolha o melhor local e toque nos números para comparar as boias. Ative Revisar em Mapas para refazer as questões. Apagar o progresso requer confirmação.",
       "zh": "确认最近的港口，预测最佳位置，再点数字比较浮标数。在海图中开启复习即可重做错题。确认重置后会清除本机进度。 ／ 確認最近的港口，預測最佳位置，再點數字比較浮標數。在海圖中開啟複習即可重做錯題。確認重設後會清除本機進度。"
     }
+  ],
+  "kor-0304": [
+    "読み札：お知らせ読解",
+    {
+      "ja": "お知らせの根拠になる一文を選び、質問に答えます。答える前なら「根拠を選び直す」で変更できます。間違えたお知らせは最後に再登場します。根拠と答えが両方合うと読了です。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
