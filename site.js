@@ -1271,6 +1271,12 @@
     {
       "en": "Subtract the lower allowance and add the upper allowance to the nominal diameter. Hold only pins outside that interval. Tap a held pin again to release it. Check tray explains every pin and Next tray advances. Both limits pass. Missed trays return after up to three others."
     }
+  ],
+  "glb-2883": [
+    "Foliofin: Audit Desk",
+    {
+      "en": "Pin two records about the same requirement. Tap again to remove a pin. Choose Met if the rule holds, Gap if it was breached, or Open if the evidence is incomplete. Tap File finding to check the reasoning and Next file to continue. Guide explains the controls and reset."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
