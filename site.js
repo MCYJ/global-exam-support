@@ -1425,6 +1425,12 @@
     {
       "en": "Tap a request to shorten it and watch later bars move. Each row lists its prerequisites. Choose the fastest page, then tap Check plan. Compare a missed attempt with Show best plan. Guide explains the timeline and reset option."
     }
+  ],
+  "glb-2808": [
+    "Foldcrest: Route Summary",
+    {
+      "en": "Select blocks that cover all green routes without including extras. Overlapping blocks replace each other. Check summary tests the smallest exact set. Use Show best set after a miss. Guide explains alignment and reset."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
