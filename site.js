@@ -1344,6 +1344,12 @@
     {
       "en": "Choose who can act and which measure would reveal the outcome. Tap Check pair, read the explanation and continue. Red marks return in Review misses at the end. Match both choices to clear a case. Open the question mark for the field guide."
     }
+  ],
+  "glb-2878": [
+    "Branchloom: Test Lab",
+    {
+      "en": "Choose an input from 0 to 5 that makes the code disagree with the rule. Tap Run test to compare both outputs. Open the question mark for notation. Continue through all 24 cases to retry misses."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
