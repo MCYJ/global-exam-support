@@ -1283,6 +1283,12 @@
     {
       "en": "Mark each unit with one or more named defects once. Leave OK and ? unmarked. Select Hold for any missing inspection, otherwise Accept up to the limit and Reject above it. Tap Check lot and Next lot. Missed lots return after up to three others. Guide includes a worked example and reset."
     }
+  ],
+  "glb-2882": [
+    "Loopkiln: Pilot Lab",
+    {
+      "en": "Compare faulty units divided by total units before and during the pilot. Pick Down, Flat or Up. Stop if the rate rises. Otherwise adopt if both limits are met, or adapt if either is exceeded. Check pilot reveals the rates and reasoning. Next pilot continues. Misses return after up to two other trials."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
