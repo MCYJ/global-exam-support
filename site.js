@@ -1320,6 +1320,24 @@
       "es": "Ajusta el intervalo de medidas del eje con el control deslizante o los botones + y −. Cuando la barra verde menta de la holgura esté por completo dentro de la zona dorada, pulsa Check fit. El signo de interrogación muestra las fórmulas. Los ejercicios que falles volverán a aparecer.",
       "pt": "Ajuste a faixa de medidas do eixo com o controle deslizante ou os botões + e −. Quando a barra verde-menta da folga estiver totalmente dentro da área dourada, toque em Check fit. O ponto de interrogação mostra as fórmulas. Os exercícios que você errar voltarão automaticamente."
     }
+  ],
+  "glb-2833": [
+    "Lossloom: Risk Decisions",
+    {
+      "en": "Compare each plan’s yearly loss with the limit. Multiply events per decade by impact and divide by ten. Add the fee only after checking the limit. Choose the lowest eligible total, tap Check choice, then Next. Find missed cases under Review mistakes."
+    }
+  ],
+  "glb-2854": [
+    "Wavepin: Workflow Lab",
+    {
+      "en": "Pick all unfinished tasks with no outstanding inputs. Check wave explains which tasks are missing or blocked. Tap Try again to change an incorrect group. Run wave completes a correct group. Finish all 48 flows to replay mistakes."
+    }
+  ],
+  "glb-2881": [
+    "Turncue: Facilitation Lab",
+    {
+      "en": "Choose an opening move for each room. Compare other moves explains the remaining choices. Tap Next room, then Review misses to revisit a decision. A correct replay clears the case when you move on. Guide lets you reset practice."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
