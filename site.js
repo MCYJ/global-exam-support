@@ -1253,6 +1253,12 @@
     {
       "en": "Choose the largest count, then the next largest, until the total reaches the target. Tap a chosen bar again to remove it. Check order explains the crossing and Continue moves to the next lot. Missed lots return after up to three others. Use Guide to reset local progress."
     }
+  ],
+  "glb-2893": [
+    "Edgepair: Test Design",
+    {
+      "en": "Select neighboring integers with different expected outcomes. Run pair shows the recorded results when the boundary is correct. Identify the wrong result or choose Both match. Tap a selected value again to remove it. Guide explains comparisons and how to reset saved progress."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
