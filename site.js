@@ -1401,6 +1401,12 @@
       "en": "Pick a first route and a backup, then tap Check pair. Each dot marks the destination. Skip AD 255 and ranges that miss it. Choose the longest matching prefix and then the lowest AD for that prefix. Remove your first choice and repeat. The question mark opens the guide.",
       "ja": "優先経路と代替経路を選び、「判定する」をタップします。点は宛先です。AD 255 と範囲外の候補を除外し、最長一致の中で AD が最小のものを選びます。その候補を除いてもう一度判定します。はてなマークでガイドを開けます。"
     }
+  ],
+  "glb-2799": [
+    "Wattquay: AI Energy Lab",
+    {
+      "en": "Use plus or minus to schedule up to three jobs per hour. Minimize grid draw while respecting the stated limit. Check schedule explains the result. Preview best schedule lets you compare a missed attempt. Guide shows the calculation and reset controls."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
