@@ -1240,6 +1240,13 @@
       "en": "On Incident 1 choose C at 09:50 and tap Check choice. The restore and check take 13 minutes. Try an RTO of 17 to preview D. On Incident 2 select None fit.",
       "ja": "障害例1では09:50のCを選び「答え合わせ」を押します。復元と検証は計13分です。RTOを17分にすると試算はDに変わります。障害例2では「該当なし」を選びます。"
     }
+  ],
+  "glb-2839": [
+    "Stampwake: Event Lab",
+    {
+      "en": "On Batch 1 stamp rows 1, 2 and 5. A17 and B17 are different keys. Skip the second A17 and both B42 deliveries. Tap Check stamps for a total of 7 units.",
+      "ja": "便1は1・2・5行目に押印します。A17とB17は別のキーです。2回目のA17と集計済みのB42は飛ばし、「採点する」で合計7個になることを確認します。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
