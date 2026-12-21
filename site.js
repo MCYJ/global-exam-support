@@ -1259,6 +1259,12 @@
     {
       "en": "Select neighboring integers with different expected outcomes. Run pair shows the recorded results when the boundary is correct. Identify the wrong result or choose Both match. Tap a selected value again to remove it. Guide explains comparisons and how to reset saved progress."
     }
+  ],
+  "glb-2886": [
+    "Dialmint: Calibration Lab",
+    {
+      "en": "Count the needle ticks from the center value. Subtract the indicated value from the reference. Use minus or plus once per tick, then tap Check correction. A missed dial returns after up to three others. Guide has an example and a reset for local progress."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
