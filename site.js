@@ -1265,6 +1265,12 @@
     {
       "en": "Count the needle ticks from the center value. Subtract the indicated value from the reference. Use minus or plus once per tick, then tap Check correction. A missed dial returns after up to three others. Guide has an example and a reset for local progress."
     }
+  ],
+  "glb-2885": [
+    "Pinlot: Tolerance Lab",
+    {
+      "en": "Subtract the lower allowance and add the upper allowance to the nominal diameter. Hold only pins outside that interval. Tap a held pin again to release it. Check tray explains every pin and Next tray advances. Both limits pass. Missed trays return after up to three others."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
