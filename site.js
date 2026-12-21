@@ -1364,6 +1364,12 @@
       "en": "Select projects to maximise benefits within the budget. On Board 1 select A and D, tap Check plan, then Compare plans. Use the question mark for rules and Review misses after all 48 boards.",
       "zh": "在预算内选择项目，使收益最大化。练习1中选择 A 和 D，点击「检查方案」，再点击「比较方案」。点击问号查看规则。完成48道练习后可以复习错题。"
     }
+  ],
+  "glb-1244": [
+    "Inkquay: ESOL Reading L1",
+    {
+      "en": "Tap a numbered line and one answer, then Check reading. For Library notice choose line 2 and The café slot. Tap Save to bookmark a text. Use the bookmark count to open saved passages. Review misses after all 24 readings."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
