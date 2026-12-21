@@ -1311,7 +1311,14 @@
   "glb-1065": [
     "Fitverge: Clearance Lab",
     {
-      "en": "Use the slider or the plus and minus buttons to move the shaft range. Keep the entire mint gap bar inside the gold target and tap Check fit. The question mark opens the formulas. A missed exercise will return automatically."
+      "en": "Use the slider or the plus and minus buttons to move the shaft range. Keep the entire mint gap bar inside the gold target and tap Check fit. The question mark opens the formulas. A missed exercise will return automatically.",
+      "ko": "슬라이더나 더하기·빼기 버튼으로 축의 치수 범위를 조절하세요. 민트색 간극 막대 전체가 금색 목표 구간 안에 들어오면 Check fit을 누르세요. 물음표를 누르면 공식이 표시됩니다. 틀린 문제는 자동으로 다시 나옵니다.",
+      "ja": "スライダーまたは＋と−のボタンで軸の寸法範囲を調整します。ミント色のすきまバー全体が金色の目標範囲に入ったら、Check fit をタップします。疑問符を押すと計算式が表示されます。間違えた問題は自動的に再出題されます。",
+      "zh": "用滑块或加减按钮调整轴的尺寸范围。将薄荷绿色的间隙条完全移入金色目标区间，然后轻点 Check fit。轻点问号可查看公式。答错的题目会自动再次出现。",
+      "de": "Verschiebe den Maßbereich der Welle mit dem Regler oder den Plus- und Minustasten. Liegt der mintgrüne Balken für das Spiel ganz im goldenen Zielbereich, tippe auf „Check fit“. Das Fragezeichen zeigt die Formeln an. Falsch gelöste Aufgaben erscheinen automatisch erneut.",
+      "fr": "Réglez la plage de dimensions de l’arbre avec le curseur ou les boutons + et −. Quand la barre vert menthe du jeu se trouve entièrement dans la zone dorée, touchez « Check fit ». Le point d’interrogation affiche les formules. Les exercices manqués reviennent automatiquement.",
+      "es": "Ajusta el intervalo de medidas del eje con el control deslizante o los botones + y −. Cuando la barra verde menta de la holgura esté por completo dentro de la zona dorada, pulsa Check fit. El signo de interrogación muestra las fórmulas. Los ejercicios que falles volverán a aparecer.",
+      "pt": "Ajuste a faixa de medidas do eixo com o controle deslizante ou os botões + e −. Quando a barra verde-menta da folga estiver totalmente dentro da área dourada, toque em Check fit. O ponto de interrogação mostra as fórmulas. Os exercícios que você errar voltarão automaticamente."
     }
   ]
 };
