@@ -1419,6 +1419,12 @@
     {
       "en": "Set the output to the ceiling, pick the fastest mode that meets both limits, then lower output to the minimum. Check link explains the result. Add the margin to both limits. Guide contains the formulas and reset option."
     }
+  ],
+  "glb-2803": [
+    "Cascadefin: Web Timing",
+    {
+      "en": "Tap a request to shorten it and watch later bars move. Each row lists its prerequisites. Choose the fastest page, then tap Check plan. Compare a missed attempt with Show best plan. Guide explains the timeline and reset option."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
