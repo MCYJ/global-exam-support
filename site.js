@@ -1394,6 +1394,13 @@
     {
       "en": "Choose the longest matching prefix permitted by the access list and shift. X stands for one digit. Cut from the left and add new digits at the front. Enter the result on the practice keypad and tap Check digits. Open Guide for examples. After the round you can retry missed lines."
     }
+  ],
+  "glb-2782": [
+    "Hopiris: Route Atlas",
+    {
+      "en": "Pick a first route and a backup, then tap Check pair. Each dot marks the destination. Skip AD 255 and ranges that miss it. Choose the longest matching prefix and then the lowest AD for that prefix. Remove your first choice and repeat. The question mark opens the guide.",
+      "ja": "優先経路と代替経路を選び、「判定する」をタップします。点は宛先です。AD 255 と範囲外の候補を除外し、最長一致の中で AD が最小のものを選びます。その候補を除いてもう一度判定します。はてなマークでガイドを開けます。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
