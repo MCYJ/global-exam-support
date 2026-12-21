@@ -1289,6 +1289,12 @@
     {
       "en": "Compare faulty units divided by total units before and during the pilot. Pick Down, Flat or Up. Stop if the rate rises. Otherwise adopt if both limits are met, or adapt if either is exceeded. Check pilot reveals the rates and reasoning. Next pilot continues. Misses return after up to two other trials."
     }
+  ],
+  "glb-2876": [
+    "Driftbrief: Outcome Lab",
+    {
+      "en": "Read the goal and obstacle, select one move and one result to track, then tap Check pair. Compare your choice with the explanation. Tap Next brief to continue. Misses return after up to two other cases. Guide includes a worked example and a confirmed reset."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
