@@ -1407,6 +1407,12 @@
     {
       "en": "Use plus or minus to schedule up to three jobs per hour. Minimize grid draw while respecting the stated limit. Check schedule explains the result. Preview best schedule lets you compare a missed attempt. Guide shows the calculation and reset controls."
     }
+  ],
+  "glb-2794": [
+    "Tidelatch: API Practice",
+    {
+      "en": "Follow next until null, increase offsets by the returned rows or advance one numbered page. For 429 and 503 retry after the displayed delay. Select Guide for the rules and reset option. Missed routes return for review at the end."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
