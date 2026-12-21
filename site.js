@@ -1357,6 +1357,13 @@
       "en": "Select a snapshot and adjust Stop at with plus and minus. In Incident 1 choose B and T09, then tap Test recovery. Open the question mark for the rules. Retry missed incidents after the last scenario.",
       "ja": "バックアップを選び、プラスとマイナスで復旧先を調整します。ケース1は B と T09 を選んで「復旧を試す」を押します。ルールは「？」から確認できます。全問終了後に間違えた問題に再挑戦できます。"
     }
+  ],
+  "glb-2871": [
+    "Gainharbor: Program Lab",
+    {
+      "en": "Select projects to maximise benefits within the budget. On Board 1 select A and D, tap Check plan, then Compare plans. Use the question mark for rules and Review misses after all 48 boards.",
+      "zh": "在预算内选择项目，使收益最大化。练习1中选择 A 和 D，点击「检查方案」，再点击「比较方案」。点击问号查看规则。完成48道练习后可以复习错题。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
