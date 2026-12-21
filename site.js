@@ -1388,6 +1388,12 @@
     {
       "en": "Connect each leaf to every spine. Vary the spine count, links per pair and link speed. Meet the capacity target after any marked failures while staying within both port limits. Test design checks the cost. Open Guide for credit rates and reset. Complete the round to retry missed designs."
     }
+  ],
+  "glb-2802": [
+    "Dialfern: Route Studio",
+    {
+      "en": "Choose the longest matching prefix permitted by the access list and shift. X stands for one digit. Cut from the left and add new digits at the front. Enter the result on the practice keypad and tap Check digits. Open Guide for examples. After the round you can retry missed lines."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
