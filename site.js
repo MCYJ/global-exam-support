@@ -1350,6 +1350,13 @@
     {
       "en": "Choose an input from 0 to 5 that makes the code disagree with the rule. Tap Run test to compare both outputs. Open the question mark for notation. Continue through all 24 cases to retry misses."
     }
+  ],
+  "glb-2841": [
+    "Restorebay: Recovery Lab",
+    {
+      "en": "Select a snapshot and adjust Stop at with plus and minus. In Incident 1 choose B and T09, then tap Test recovery. Open the question mark for the rules. Retry missed incidents after the last scenario.",
+      "ja": "バックアップを選び、プラスとマイナスで復旧先を調整します。ケース1は B と T09 を選んで「復旧を試す」を押します。ルールは「？」から確認できます。全問終了後に間違えた問題に再挑戦できます。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
