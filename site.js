@@ -1233,6 +1233,13 @@
     {
       "ko": "한 칸이 10 m인 첫 야장에서는 가운데에서 왼쪽으로 두 칸 떨어진 점을 누르고 채점하기를 선택하세요. 채점 전에는 다른 점으로 바꿀 수 있습니다. 한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다."
     }
+  ],
+  "glb-2838": [
+    "Dawnvault: Recovery Lab",
+    {
+      "en": "On Incident 1 choose C at 09:50 and tap Check choice. The restore and check take 13 minutes. Try an RTO of 17 to preview D. On Incident 2 select None fit.",
+      "ja": "障害例1では09:50のCを選び「答え合わせ」を押します。復元と検証は計13分です。RTOを17分にすると試算はDに変わります。障害例2では「該当なし」を選びます。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
