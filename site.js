@@ -1277,6 +1277,12 @@
     {
       "en": "Pin two records about the same requirement. Tap again to remove a pin. Choose Met if the rule holds, Gap if it was breached, or Open if the evidence is incomplete. Tap File finding to check the reasoning and Next file to continue. Guide explains the controls and reset."
     }
+  ],
+  "glb-2889": [
+    "Lotquay: Receiving Lab",
+    {
+      "en": "Mark each unit with one or more named defects once. Leave OK and ? unmarked. Select Hold for any missing inspection, otherwise Accept up to the limit and Reject above it. Tap Check lot and Next lot. Missed lots return after up to three others. Guide includes a worked example and reset."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
