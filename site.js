@@ -1301,6 +1301,12 @@
     {
       "en": "Move the highlighted window by dragging across the graph or tapping a start time. Pick the largest two-step gain. Count a drop as a reset to zero and add the new value. Check window reveals the breakdown. Next trace advances the queue. Misses return after up to three other traces. Guide explains the calculation and includes a confirmed reset."
     }
+  ],
+  "glb-2856": [
+    "Spanwick: Trace Lab",
+    {
+      "en": "Match the trace letter first. Match the focus parent number to a span number for a direct parent, or compare parent numbers with the focus span for children. For time checks include the start and exclude the end. Tap all matching rows, then Check links and Next trace. The slider explores a time without changing the grade. Missed traces return after up to three other exercises."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
