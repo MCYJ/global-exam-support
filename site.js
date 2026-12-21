@@ -1376,6 +1376,12 @@
     {
       "en": "Choose a place and a time, then tap Check ticket. On Train change select Platform 5 and 8:40. Next stop saves your route. At the end review any missed stops. Use the question mark for instructions."
     }
+  ],
+  "glb-0034": [
+    "Parcelark: MD Lot Math",
+    {
+      "en": "Pick Area and try Cedar lot. Subtract the dashed corner to get 2100 square feet. Tap Next plan to advance. Each tab saves its own progress. Tap Hint before answering or Review misses after a set."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
