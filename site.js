@@ -1295,6 +1295,12 @@
     {
       "en": "Read the goal and obstacle, select one move and one result to track, then tap Check pair. Compare your choice with the explanation. Tap Next brief to continue. Misses return after up to two other cases. Guide includes a worked example and a confirmed reset."
     }
+  ],
+  "glb-2855": [
+    "Tickweir: Counter Lab",
+    {
+      "en": "Move the highlighted window by dragging across the graph or tapping a start time. Pick the largest two-step gain. Count a drop as a reset to zero and add the new value. Check window reveals the breakdown. Next trace advances the queue. Misses return after up to three other traces. Guide explains the calculation and includes a confirmed reset."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
