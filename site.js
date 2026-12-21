@@ -1370,6 +1370,12 @@
     {
       "en": "Tap a numbered line and one answer, then Check reading. For Library notice choose line 2 and The café slot. Tap Save to bookmark a text. Use the bookmark count to open saved passages. Review misses after all 24 readings."
     }
+  ],
+  "glb-1401": [
+    "Stopmint: Reading Entry 2",
+    {
+      "en": "Choose a place and a time, then tap Check ticket. On Train change select Platform 5 and 8:40. Next stop saves your route. At the end review any missed stops. Use the question mark for instructions."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
