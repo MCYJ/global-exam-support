@@ -1247,6 +1247,12 @@
       "en": "On Batch 1 stamp rows 1, 2 and 5. A17 and B17 are different keys. Skip the second A17 and both B42 deliveries. Tap Check stamps for a total of 7 units.",
       "ja": "便1は1・2・5行目に押印します。A17とB17は別のキーです。2回目のA17と集計済みのB42は飛ばし、「採点する」で合計7個になることを確認します。"
     }
+  ],
+  "glb-2894": [
+    "Barweft: Pareto Lab",
+    {
+      "en": "Choose the largest count, then the next largest, until the total reaches the target. Tap a chosen bar again to remove it. Check order explains the crossing and Continue moves to the next lot. Missed lots return after up to three others. Use Guide to reset local progress."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
