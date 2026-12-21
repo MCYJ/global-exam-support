@@ -1382,6 +1382,12 @@
     {
       "en": "Pick Area and try Cedar lot. Subtract the dashed corner to get 2100 square feet. Tap Next plan to advance. Each tab saves its own progress. Tap Hint before answering or Review misses after a set."
     }
+  ],
+  "glb-2796": [
+    "Spinebay: Fabric Lab",
+    {
+      "en": "Connect each leaf to every spine. Vary the spine count, links per pair and link speed. Meet the capacity target after any marked failures while staying within both port limits. Test design checks the cost. Open Guide for credit rates and reset. Complete the round to retry missed designs."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
