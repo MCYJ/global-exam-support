@@ -1413,6 +1413,12 @@
     {
       "en": "Follow next until null, increase offsets by the returned rows or advance one numbered page. For 429 and 503 retry after the displayed delay. Select Guide for the rules and reset option. Missed routes return for review at the end."
     }
+  ],
+  "glb-2800": [
+    "Larkmeter: RF Lab",
+    {
+      "en": "Set the output to the ceiling, pick the fastest mode that meets both limits, then lower output to the minimum. Check link explains the result. Add the margin to both limits. Guide contains the formulas and reset option."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
