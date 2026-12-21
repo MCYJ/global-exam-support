@@ -1338,6 +1338,12 @@
     {
       "en": "Choose an opening move for each room. Compare other moves explains the remaining choices. Tap Next room, then Review misses to revisit a decision. A correct replay clears the case when you move on. Guide lets you reset practice."
     }
+  ],
+  "glb-2879": [
+    "Helmplot: Leadership Lab",
+    {
+      "en": "Choose who can act and which measure would reveal the outcome. Tap Check pair, read the explanation and continue. Red marks return in Review misses at the end. Match both choices to clear a case. Open the question mark for the field guide."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
