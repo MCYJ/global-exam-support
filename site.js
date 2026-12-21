@@ -1165,6 +1165,74 @@
     {
       "ja": "下の言葉を順にタップします。上の言葉を押すと戻せます。四つ並べたら「お手本を見る」で星の位置と語順を確認します。「もう一度練習する」でその文を最後に追加できます。"
     }
+  ],
+  "glb-2780": [
+    "Nestpath: JSON Trails",
+    {
+      "en": "For Trail 1 select [\"nest\"], [1], [\"eggs\"], then int and Check path. Index 0 holds the string \"12\". Index 1 holds the integer 12.",
+      "ja": "ルート1で [\"nest\"]、[1]、[\"eggs\"]、int の順に選び、答え合わせをタップ。先頭の [0] は文字列で、[1] に整数の 12 があります。"
+    }
+  ],
+  "glb-2781": [
+    "Arcspan: OSPF Maps",
+    {
+      "en": "On Map 1, choose B and tap Check routes. A → B → E costs 2 + 3 = 5. Tap the other route rows to compare them. On Map 2 select both B and D before checking.",
+      "ja": "マップ1はBを選び「答え合わせ」をタップ。A → B → E のコストは 2 + 3 = 5 です。他の経路をタップして比較します。マップ2はBとDの両方を選びます。"
+    }
+  ],
+  "glb-2784": [
+    "Octetile: Subnet Studio",
+    {
+      "en": "In Pool 1 choose /26 and tap #1, then /27 and #7, then /28 and #11. Check layout explains why each block fits. Tap a team to edit its placement before checking.",
+      "ja": "課題1は/26と#1、/27と#7、/28と#11の順に選びます。「配置を確認」で各区画の根拠を表示します。確認前はチームをタップして配置を変更できます。"
+    }
+  ],
+  "glb-2785": [
+    "Airpatch: Wireless Design",
+    {
+      "en": "In Reading room, tap zone 4 to trace its readings. Select A and E, then Check plan. To change a full selection, tap a selected row again before adding a different site.",
+      "ja": "閲覧室で区画4をタップし、測定値の列を確認します。AとEを選び「設計を確認」を押します。選択が上限に達したら、選択済みの行をタップして解除できます。"
+    }
+  ],
+  "glb-2787": [
+    "Loopfin: Python Tracing",
+    {
+      "en": "Follow the fish. In Loop 1 choose 5, 3, 8 and 6, advancing after each answer. Skip means nothing is added. The out row always shows the correct list.",
+      "ja": "魚が示す値を追います。問題1は5、3、8、6の順です。解答後に「次の反復」を押します。「追加なし」はリストに値を加えない場合です。outには正しい結果を表示します。"
+    }
+  ],
+  "glb-2840": [
+    "Rilltime: Stream Windows",
+    {
+      "en": "On Reading 1 tap [10, 20), then On time. Drag the watermark to 20 for Late • count or 25 for Expired. On Reading 2 choose [0, 10) and Late • count.",
+      "ja": "問題1は [10, 20) と「時間内」を選びます。スライダーを20にすると「遅延・集計」、25にすると「期限切れ」になります。問題2は [0, 10) と「遅延・集計」が正解です。"
+    }
+  ],
+  "glb-2842": [
+    "Flarelay: Error Budget Lab",
+    {
+      "en": "On Shift 1 select A and C and tap Check plan. The 6 added failures leave zero remaining. On Shift 2 use C and D for 2100 requests within the limit.",
+      "ja": "シフト1ではAとCを選び「判定する」を押します。追加失敗は6件で残りは0件です。シフト2はCとDの合計2100件が最適です。"
+    }
+  ],
+  "glb-2845": [
+    "Cutgrove: ML Metrics",
+    {
+      "en": "Pin the initial 50 on Crate 1, then tap 40. The green line includes the threshold itself. Choose Check threshold to see 8 true positives and an F1 of 72.7%.",
+      "ja": "箱1で初期値50を固定し、40の列をタップします。緑の線はしきい値を含む範囲です。「判定する」で真陽性8個とF1の72.7%を確認します。"
+    }
+  ],
+  "glb-2847": [
+    "Rackroute: IT Ticket Lab",
+    {
+      "en": "Choose two responses and tap Check pair. Tap a selected option to remove it before checking. Close a solved ticket or requeue it for another attempt. With no choices selected, tap Queues to switch subjects."
+    }
+  ],
+  "kor-0117": [
+    "길점 - 측량및지형공간정보기사 트래버스 연습",
+    {
+      "ko": "한 칸이 10 m인 첫 야장에서는 가운데에서 왼쪽으로 두 칸 떨어진 점을 누르고 채점하기를 선택하세요. 채점 전에는 다른 점으로 바꿀 수 있습니다. 한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
