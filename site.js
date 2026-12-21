@@ -1307,6 +1307,12 @@
     {
       "en": "Match the trace letter first. Match the focus parent number to a span number for a direct parent, or compare parent numbers with the focus span for children. For time checks include the start and exclude the end. Tap all matching rows, then Check links and Next trace. The slider explores a time without changing the grade. Missed traces return after up to three other exercises."
     }
+  ],
+  "glb-1065": [
+    "Fitverge: Clearance Lab",
+    {
+      "en": "Use the slider or the plus and minus buttons to move the shaft range. Keep the entire mint gap bar inside the gold target and tap Check fit. The question mark opens the formulas. A missed exercise will return automatically."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
