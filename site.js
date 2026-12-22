@@ -1542,6 +1542,15 @@
       "ko": "첫 실습에서 확대를 선택하면 새 버전의 비중이 10%에서 25%로 바뀝니다. 계획 확인을 누르세요. 한도와 같은 값도 통과입니다. 두 번째 실습에서는 A 구간의 요청이 90건뿐이므로 대기를 선택합니다.",
       "zh": "第一题选择“扩大”，占比从10%变成25%。点击“检查方案”。等于上限也算达标。第二题时段A仅有90次请求，应选择“等待”。"
     }
+  ],
+  "aws-genai-pro": [
+    "Quillray: Retrieval Lab",
+    {
+      "en": "In Lab 01 tap row 02, then Check cutoff. The first two hits cost 150 tokens and cover two of five relevant passages. Row 03 adds an off-topic passage, breaking the 100% precision requirement.",
+      "ko": "첫 실습에서 02행을 누르고 범위 확인을 선택하세요. 처음 두 문서는 총 150토큰이며 관련 문서 5개 중 2개를 찾습니다. 03행까지 포함하면 정밀도 100% 조건이 깨집니다.",
+      "ja": "最初の演習で02行目を選び「判定する」をタップします。150トークンで関連文書5件のうち2件を取得します。03行目を含めると適合率100%の条件を満たせません。",
+      "zh": "第一题点按第02行，再点按“检查范围”。前两篇共150个词元，覆盖5篇相关文档中的2篇。加入第03行后，精确率低于要求的100%。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
