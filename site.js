@@ -1590,6 +1590,13 @@
       "ru": "В первой группе выберите Riesling и Chardonnay и нажмите «Проверить». Нажмите на книгу для просмотра словаря.",
       "zh-Hans": "第 1 组请选择 Riesling 和 Chardonnay，然后点击“核对答案”。点击书本图标可查看术语表。"
     }
+  ],
+  "glb-2790": [
+    "Badgefern: Identity Lab",
+    {
+      "en": "In case 01 choose A and PKI, then tap Check pair. A certificate chain points to PKI. The book opens the Field guide. If you miss, tap a different clue or badge before checking again.",
+      "ja": "最初のケースではAとPKIを選び「組み合わせを判定」を押します。証明書チェーンがPKIの手がかりです。本のアイコンで用語ガイドを開けます。不正解の場合は手がかりかバッジを変更して再判定してください。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
