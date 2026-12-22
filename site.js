@@ -1524,6 +1524,15 @@
       "pt": "No plano 01, ajuste o compromisso para 2 e toque em Verificar custo. O total de seis horas é 172. A partir do plano 13, escolha a hora inicial para mover o lote.",
       "es": "En el plan 01, ajusta el compromiso a 2 y toca Verificar costo. El total de seis horas es 172. Desde el plan 13, elige la hora de inicio para mover el lote."
     }
+  ],
+  "glb-2773": [
+    "Cutlark: ML Threshold Lab",
+    {
+      "en": "On round 1 tap Check threshold at 50. Lower it to 40 with minus. Misses drop from five to three while false alarms rise from two to three. Check again for a cost of six. The globe menu changes language and resets progress only after confirmation.",
+      "ja": "第1問で50のまま「しきい値を確認」を押し、マイナスで40に下げます。見逃しは5件から3件に減り、誤検出は2件から3件に増えます。再確認するとコストは6です。地球のメニューで言語を変更できます。",
+      "ko": "첫 실습에서 50으로 기준값 확인을 누르고 빼기 버튼으로 40까지 낮추세요. 누락은 5개에서 3개로 줄고 오탐은 2개에서 3개로 늘어납니다. 다시 확인하면 비용은 6입니다. 지구본 메뉴에서 언어를 바꿀 수 있습니다.",
+      "zh": "第一题在50时点“检查阈值”，再按减号降到40。漏报从5次降到3次，误报从2次增至3次。再次检查，成本为6。点地球图标可以切换语言。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
