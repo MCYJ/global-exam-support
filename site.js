@@ -1492,6 +1492,12 @@
     {
       "en": "Tap all five sources in priority order and choose Run tests. Tap a selected source again to remove it before grading. After grading, toggle devices to compare fallback choices. Guide explains the lab and includes Reset progress."
     }
+  ],
+  "kor-0171": [
+    "간극수첩 - 농업기계정비기능사",
+    {
+      "ko": "두께를 선택해 틈새 확인을 누르세요. 최대 통과값을 찾은 뒤 양쪽 경계값을 포함해 판정합니다. 도움말에서 기록을 초기화할 수 있습니다. 가상 수치를 실제 정비에 사용하지 마세요. 한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
