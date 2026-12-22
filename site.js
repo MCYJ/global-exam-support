@@ -1558,6 +1558,13 @@
       "en": "On the first pass choose Team before the change and Repair after it. Tap Check both. The badge stays valid, but the device needs an update. In Try changes switch Update to Ready to see Team.",
       "ja": "最初の入館証は変更前に「社内」、変更後に「修復」を選び「両方を判定」を押します。身分証は有効ですが端末は要更新です。「条件を試す」で端末を「適合」にすると「社内」に変わります。"
     }
+  ],
+  "glb-2789": [
+    "Twinroost: Failover Lab",
+    {
+      "en": "For Drill 01 pick A, B, B, Off, A and tap Check route. B stays active when A returns in step 3. Both are down in step 4. Tap Replay route to walk through the changes.",
+      "ja": "演習01では左から A、B、B、停止、A を選び「経路を判定」を押します。時点3で A が復帰しても担当は B のままです。時点4は両方が停止します。「経路を再生」で確認できます。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
