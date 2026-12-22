@@ -1480,6 +1480,12 @@
       "en": "Select all paths within the three limits or choose None. Tap Check paths. Red values exceed a limit. Adjust one metric after grading and use Restore to return to the original threshold. Guide includes a reset option.",
       "ja": "3つの上限をすべて満たす経路を選び、該当する経路がなければ「該当なし」を選んで「判定する」をタップします。上限を超えた値は赤くなります。判定後は上限を変更し、「元に戻す」で復元できます。進捗はガイドでリセットできます。"
     }
+  ],
+  "glb-2798": [
+    "Branchkiln: EPG Atlas",
+    {
+      "en": "Select all EPGs matching the prompt and tap Check map. Follow each BD to its VRF below. A plus requires both conditions. After grading, tap a card to trace its links. Guide includes Reset progress."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
