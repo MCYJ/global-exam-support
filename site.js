@@ -1455,6 +1455,18 @@
     {
       "en": "Convert the incoming UTC time to the schedule offset. Pick the local day and time, then the partition status. Check call shows the result. Drag Explore to try nearby times. Guide explains the weekly schedule and reset."
     }
+  ],
+  "glb-2805": [
+    "Keydove: Attendant Lab",
+    {
+      "en": "Pick an action for each highlighted key. Tap a key to change its action before choosing Check menu. Repair keys clears only incorrect assignments. Guide explains each action and lets you reset."
+    }
+  ],
+  "glb-2806": [
+    "Queuevale: Voice Routing",
+    {
+      "en": "Mark every ready agent who meets the skill requirement. Tap a name below the cards, then Check queue. Compare the other rule changes the phone marker without changing your grade. Open Guide for definitions and reset."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
