@@ -1498,6 +1498,12 @@
     {
       "ko": "두께를 선택해 틈새 확인을 누르세요. 최대 통과값을 찾은 뒤 양쪽 경계값을 포함해 판정합니다. 도움말에서 기록을 초기화할 수 있습니다. 가상 수치를 실제 정비에 사용하지 마세요. 한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다."
     }
+  ],
+  "glb-2797": [
+    "Tracewisp: Startup Faults",
+    {
+      "en": "Compare the assignment with the target, then compare the active profile with the assignment. Check the storage path and boot image last. Select the first fault, tap Check diagnosis and apply the repair. Read the updated trace again. Guide contains Reset progress."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
