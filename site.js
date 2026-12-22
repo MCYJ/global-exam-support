@@ -1431,6 +1431,12 @@
     {
       "en": "Select blocks that cover all green routes without including extras. Overlapping blocks replace each other. Check summary tests the smallest exact set. Use Show best set after a miss. Guide explains alignment and reset."
     }
+  ],
+  "glb-2809": [
+    "Tagferry: Route Targets",
+    {
+      "en": "Select every card sharing at least one complete route target. Ignore the RD and tap None if no card matches. Check match highlights eligible cards and explains mistakes. Guide contains the matching rules and reset control."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
