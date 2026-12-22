@@ -1467,6 +1467,12 @@
     {
       "en": "Mark every ready agent who meets the skill requirement. Tap a name below the cards, then Check queue. Compare the other rule changes the phone marker without changing your grade. Open Guide for definitions and reset."
     }
+  ],
+  "glb-2810": [
+    "Rackfin: VNF Placement",
+    {
+      "en": "Tap two hosts with enough resources and select Check pair. Tap a rack or feed under Test one outage to compare surviving copies. Tap again to restore it. Guide explains credits, capacity and reset."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
