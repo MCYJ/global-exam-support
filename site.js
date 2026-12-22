@@ -1486,6 +1486,12 @@
     {
       "en": "Select all EPGs matching the prompt and tap Check map. Follow each BD to its VRF below. A plus requires both conditions. After grading, tap a card to trace its links. Guide includes Reset progress."
     }
+  ],
+  "glb-2795": [
+    "Bootbraid: Boot Order Lab",
+    {
+      "en": "Tap all five sources in priority order and choose Run tests. Tap a selected source again to remove it before grading. After grading, toggle devices to compare fallback choices. Guide explains the lab and includes Reset progress."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
