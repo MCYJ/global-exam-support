@@ -1621,6 +1621,13 @@
     {
       "en": "In Cloud clinic, select Platform service and tap Confident to check your choice. Tap Unsure instead to save a case even if your answer is correct. After ten decisions, open See breakdown and select Replay saved cases. Progress is stored on this device."
     }
+  ],
+  "glb-0971": [
+    "Bendloom: Pipe Path Lab",
+    {
+      "en": "Tap a dimension to highlight its pipe section. In Full route enter 54 and tap Check length. For a missing length subtract the known sections from the total. After the last drawing choose Review misses to practise mistakes. Español switches the display without resetting your work.",
+      "es": "Pulsa una medida para resaltar su tramo. En Ruta completa escribe 54 y pulsa Comprobar. Para obtener la longitud faltante, resta del total las medidas conocidas. Al final, pulsa Revisar errores para repetir los ejercicios pendientes. English cambia el idioma sin borrar tu progreso."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
