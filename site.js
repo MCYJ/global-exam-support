@@ -1609,6 +1609,12 @@
     {
       "en": "In Night market choose Exact location for Clock arch, stall 12 and Access for Entry via the river gate. Open Field guide to compare the two E fields. Finish all seven lines and tap Next scene. Replay missed scenes until clear to switch direction. Progress stays on this device."
     }
+  ],
+  "kor-0261": [
+    "표본정원 청소년지도사 1급 연구방법론",
+    {
+      "ko": "첫 번째 밭에서 답을 고르고 정답 확인을 누르세요. 15번부터는 화면의 숫자판으로 답을 입력하고 지우기로 끝자리를 수정할 수 있습니다. 한 밭을 마치면 틀린 문제만 다시 풀고 다음 밭으로 이동합니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
