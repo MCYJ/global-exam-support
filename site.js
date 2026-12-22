@@ -1571,11 +1571,37 @@
     {
       "en": "On Tank 01 pick 30 min to open Flow lab. Try 2× and drag the slider. At 80 gpm the same 1200 gallons pass in 15 minutes. Tap the question mark for formulas."
     }
+  ],
+  "glb-0886": [
+    "Vinolume: Wine Term Cards",
+    {
+      "en": "In set 1 select Riesling and Chardonnay, then tap Check cards. Open the book to look up any term.",
+      "zh-Hant": "第 1 組請選 Riesling 和 Chardonnay，再按「核對卡片」。點選書本可查詢術語。",
+      "nl": "Kies in reeks 1 Riesling en Chardonnay en tik op Controleer. Open het boek om een term op te zoeken.",
+      "fr": "Dans la série 1, choisissez Riesling et Chardonnay puis touchez Vérifier. Ouvrez le livre pour consulter le lexique.",
+      "de": "Wähle in Runde 1 Riesling und Chardonnay und tippe auf Prüfen. Im Buch findest du das Glossar.",
+      "el": "Στην ομάδα 1 επίλεξε Riesling και Chardonnay και πάτησε Έλεγχος. Άνοιξε το βιβλίο για το γλωσσάρι.",
+      "it": "Nella serie 1 scegli Riesling e Chardonnay e tocca Verifica. Apri il libro per consultare il glossario.",
+      "ja": "セット1で Riesling と Chardonnay を選び「答え合わせ」を押します。本のアイコンから用語を確認できます。",
+      "ko": "첫 세트에서 Riesling과 Chardonnay를 고르고 정답 확인을 누르세요. 책 아이콘을 누르면 용어집이 열립니다.",
+      "pt": "Na série 1 escolha Riesling e Chardonnay e toque em Verificar. Abra o livro para consultar o glossário.",
+      "es": "En el grupo 1 elige Riesling y Chardonnay y pulsa Comprobar. Abre el libro para consultar el glosario.",
+      "tr": "İlk grupta Riesling ve Chardonnay seçip Kontrol et düğmesine dokun. Terimler için kitabı aç.",
+      "ru": "В первой группе выберите Riesling и Chardonnay и нажмите «Проверить». Нажмите на книгу для просмотра словаря.",
+      "zh-Hans": "第 1 组请选择 Riesling 和 Chardonnay，然后点击“核对答案”。点击书本图标可查看术语表。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
       const [name, tips] = paid[app];
       const labels = {
+        it: ["Come iniziare", "La versione iOS a pagamento non richiede accesso né altri acquisti. Per scaricarla di nuovo usa lo stesso Apple Account.", "Altre versioni"],
+        nl: ["Aan de slag", "De betaalde iOS-versie werkt zonder account of extra aankopen. Download opnieuw met het Apple Account van de aankoop.", "Andere versies"],
+        el: ["Πρώτα βήματα", "Η έκδοση iOS επί πληρωμή δεν απαιτεί σύνδεση ή επιπλέον αγορές. Για νέα λήψη χρησιμοποιήστε τον λογαριασμό Apple της αγοράς.", "Άλλες εκδόσεις"],
+        tr: ["Başlarken", "Ücretli iOS sürümü giriş veya ek satın alma gerektirmez. Yeniden indirmek için satın aldığınız Apple Hesabını kullanın.", "Diğer sürümler"],
+        ru: ["Начало работы", "Платная версия для iOS не требует входа или дополнительных покупок. Для повторной загрузки используйте Аккаунт Apple, с которого совершена покупка.", "Другие версии"],
+        "zh-Hant": ["使用說明", "iOS 付費版無需登入或額外購買。重新下載時，請使用購買時的 Apple 帳號。", "其他版本"],
+        "zh-Hans": ["使用说明", "iOS 付费版无需登录或额外购买。重新下载时，请使用购买时的 Apple 账户。", "其他版本"],
         sk: ["Ako začať", "Platená verzia pre iOS nevyžaduje prihlásenie ani ďalšie nákupy. Na opätovné stiahnutie použite pôvodný Apple účet.", "Iné verzie"],
         cy: ["Dechrau arni", "Nid oes angen mewngofnodi na phrynu dim arall yn y fersiwn taledig ar gyfer iOS. I’w lawrlwytho eto, defnyddiwch yr un cyfrif Apple.", "Fersiynau eraill"],
         gd: ["A’ tòiseachadh", "Chan fheum thu clàradh a-steach no dad eile a cheannach san tionndadh pàighte airson iOS. Cleachd an aon chunntas Apple gus a luchdachadh a-nuas a-rithist.", "Tionndaidhean eile"],
@@ -1587,12 +1613,15 @@
         es: ["Primeros pasos", "La edición de pago para iOS no requiere iniciar sesión ni compras adicionales. Para volver a descargarla, usa la cuenta de Apple con la que la compraste.", "Otras ediciones"],
         fr: ["Premiers pas", "La version payante pour iOS ne demande ni connexion ni achat supplémentaire. Pour la télécharger à nouveau, utilisez le compte Apple utilisé pour l’achat.", "Autres éditions"],
         sl: ["Prvi koraki", "Plačljiva različica za iOS ne zahteva prijave ali dodatnih nakupov. Za ponovni prenos uporabi isti račun Apple kot pri nakupu.", "Druge različice"],
-        it: ["Come iniziare", "La versione iOS a pagamento non richiede accesso né altri acquisti. Per scaricarla di nuovo usa lo stesso Apple Account.", "Altre versioni"],
         zh: ["使用说明", "iOS 付费版无需登录或额外购买。重新下载时，请使用购买时的 Apple 账户。", "其他版本"],
         vi: ["Bắt đầu", "Bản trả phí trên iOS không yêu cầu đăng nhập hay mua thêm. Để tải lại, hãy dùng Tài khoản Apple đã mua ứng dụng.", "Các phiên bản khác"]
       };
       const languages = Object.keys(tips);
-      const preferred = (navigator.languages || []).map(s => s.split("-")[0]).find(l => languages.includes(l));
+      const preferred = (navigator.languages || []).flatMap(tag => {
+        const base = tag.split("-")[0];
+        if (base !== "zh") return [tag, base];
+        return [tag, "zh-" + new Intl.Locale(tag).maximize().script, base];
+      }).find(l => languages.includes(l));
       const card = document.createElement("section");
       card.style.cssText = "background:#f0f4ff;color:#15284b;padding:20px;border-radius:20px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere";
       const heading = document.createElement("h2");
