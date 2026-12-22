@@ -1533,6 +1533,15 @@
       "ko": "첫 실습에서 50으로 기준값 확인을 누르고 빼기 버튼으로 40까지 낮추세요. 누락은 5개에서 3개로 줄고 오탐은 2개에서 3개로 늘어납니다. 다시 확인하면 비용은 6입니다. 지구본 메뉴에서 언어를 바꿀 수 있습니다.",
       "zh": "第一题在50时点“检查阈值”，再按减号降到40。漏报从5次降到3次，误报从2次增至3次。再次检查，成本为6。点地球图标可以切换语言。"
     }
+  ],
+  "glb-2775": [
+    "Wavecrane: Rollout Lab",
+    {
+      "en": "Choose Expand on Canary 01. The preview moves from 10% to 25%. Tap Check plan. Both windows pass, including the one exactly at the limits. In the second exercise choose Hold because window A has only 90 requests.",
+      "ja": "最初は「拡大」を選ぶと10%から25%に変わります。「判定する」を押してください。上限と同じ値でも合格です。次の問題では区間Aの件数が90しかないため「保留」を選びます。",
+      "ko": "첫 실습에서 확대를 선택하면 새 버전의 비중이 10%에서 25%로 바뀝니다. 계획 확인을 누르세요. 한도와 같은 값도 통과입니다. 두 번째 실습에서는 A 구간의 요청이 90건뿐이므로 대기를 선택합니다.",
+      "zh": "第一题选择“扩大”，占比从10%变成25%。点击“检查方案”。等于上限也算达标。第二题时段A仅有90次请求，应选择“等待”。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
