@@ -1603,6 +1603,12 @@
     {
       "en": "On File 01 flag Printable file and Separate site, then tap Check file. Leave Retention and Brand name clear. After Audit complete, tap a row to read its Rule card. Rules opens the reference."
     }
+  ],
+  "glb-0818": [
+    "Relayfin: Report Studio",
+    {
+      "en": "In Night market choose Exact location for Clock arch, stall 12 and Access for Entry via the river gate. Open Field guide to compare the two E fields. Finish all seven lines and tap Next scene. Replay missed scenes until clear to switch direction. Progress stays on this device."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
