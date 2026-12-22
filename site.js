@@ -1565,6 +1565,12 @@
       "en": "For Drill 01 pick A, B, B, Off, A and tap Check route. B stays active when A returns in step 3. Both are down in step 4. Tap Replay route to walk through the changes.",
       "ja": "演習01では左から A、B、B、停止、A を選び「経路を判定」を押します。時点3で A が復帰しても担当は B のままです。時点4は両方が停止します。「経路を再生」で確認できます。"
     }
+  ],
+  "glb-0969": [
+    "Basinray: WV Wastewater Math",
+    {
+      "en": "On Tank 01 pick 30 min to open Flow lab. Try 2× and drag the slider. At 80 gpm the same 1200 gallons pass in 15 minutes. Tap the question mark for formulas."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
