@@ -1551,6 +1551,13 @@
       "ja": "最初の演習で02行目を選び「判定する」をタップします。150トークンで関連文書5件のうち2件を取得します。03行目を含めると適合率100%の条件を満たせません。",
       "zh": "第一题点按第02行，再点按“检查范围”。前两篇共150个词元，覆盖5篇相关文档中的2篇。加入第03行后，精确率低于要求的100%。"
     }
+  ],
+  "glb-2788": [
+    "Gatewren: Access Lab",
+    {
+      "en": "On the first pass choose Team before the change and Repair after it. Tap Check both. The badge stays valid, but the device needs an update. In Try changes switch Update to Ready to see Team.",
+      "ja": "最初の入館証は変更前に「社内」、変更後に「修復」を選び「両方を判定」を押します。身分証は有効ですが端末は要更新です。「条件を試す」で端末を「適合」にすると「社内」に変わります。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
