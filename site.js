@@ -1628,6 +1628,12 @@
       "en": "Tap a dimension to highlight its pipe section. In Full route enter 54 and tap Check length. For a missing length subtract the known sections from the total. After the last drawing choose Review misses to practise mistakes. Español switches the display without resetting your work.",
       "es": "Pulsa una medida para resaltar su tramo. En Ruta completa escribe 54 y pulsa Comprobar. Para obtener la longitud faltante, resta del total las medidas conocidas. Al final, pulsa Revisar errores para repetir los ejercicios pendientes. English cambia el idioma sin borrar tu progreso."
     }
+  ],
+  "glb-2792": [
+    "Archmint: Design Pairs",
+    {
+      "en": "Assign Site-to-site IPsec to A and MPLS Layer 3 VPN to B in Branch links. Check pair reveals both matches. Tap Next pair to continue. After 20 pairs, See results opens your Design report. Retry missed pairs appears when either slot was incorrect. Your progress stays on this device."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
