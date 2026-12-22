@@ -1597,6 +1597,12 @@
       "en": "In case 01 choose A and PKI, then tap Check pair. A certificate chain points to PKI. The book opens the Field guide. If you miss, tap a different clue or badge before checking again.",
       "ja": "最初のケースではAとPKIを選び「組み合わせを判定」を押します。証明書チェーンがPKIの手がかりです。本のアイコンで用語ガイドを開けます。不正解の場合は手がかりかバッジを変更して再判定してください。"
     }
+  ],
+  "glb-0970": [
+    "Fieldquill: PA Record Lab",
+    {
+      "en": "On File 01 flag Printable file and Separate site, then tap Check file. Leave Retention and Brand name clear. After Audit complete, tap a row to read its Rule card. Rules opens the reference."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
