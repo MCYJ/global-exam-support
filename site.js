@@ -1504,6 +1504,15 @@
     {
       "en": "Compare the assignment with the target, then compare the active profile with the assignment. Check the storage path and boot image last. Select the first fault, tap Check diagnosis and apply the repair. Read the updated trace again. Guide contains Reset progress."
     }
+  ],
+  "glb-2772": [
+    "Rowtide: SQL Join Lab",
+    {
+      "en": "For query 1 choose R1 and R2 for L1, R3 for L2, then Drop · ∅ for both L3 and L4. Tap Check join. In query 2 change both drops to Keep · NULL. COUNT(*) increases from 3 to 5 while COUNT(R.id) stays at 3.",
+      "ja": "最初のクエリでは L1 に R1 と R2、L2 に R3 を選び、L3 と L4 は「除外 · ∅」にして「答え合わせ」を押します。次は両方を「残す · NULL」にすると COUNT(*) は 3 から 5 に増え、COUNT(R.id) は 3 のままです。",
+      "ko": "첫 쿼리에서 L1은 R1과 R2, L2는 R3을 선택하세요. L3과 L4는 모두 ‘제외 · ∅’를 고르고 ‘채점하기’를 누르세요. 두 번째 쿼리에서는 둘 다 ‘유지 · NULL’로 바꾸세요. COUNT(*)는 3에서 5로 늘고 COUNT(R.id)는 3으로 유지됩니다.",
+      "zh": "第一题给 L1 选 R1 和 R2，给 L2 选 R3，L3 和 L4 都选“舍弃 · ∅”，然后点“检查答案”。第二题将后两行改为“保留 · NULL”。COUNT(*) 从 3 增至 5，而 COUNT(R.id) 仍为 3。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
