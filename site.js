@@ -1443,6 +1443,12 @@
     {
       "en": "Tap the first row that breaks the tie, then select the winning path below the table. Check decision explains both choices. Skip MED if the first AS numbers differ. Guide shows the rule order and reset option."
     }
+  ],
+  "glb-2801": [
+    "Loomport: ACI Maps",
+    {
+      "en": "Tap an EPG card on the left and a bridge domain card on the right. Match the BD names, then tap Check links. In Shared VRF, connect the other group that reaches the same VRF. Open Guide for definitions and reset."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
