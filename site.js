@@ -1449,6 +1449,12 @@
     {
       "en": "Tap an EPG card on the left and a bridge domain card on the right. Match the BD names, then tap Check links. In Shared VRF, connect the other group that reaches the same VRF. Open Guide for definitions and reset."
     }
+  ],
+  "glb-2804": [
+    "Shiftglen: Call Windows",
+    {
+      "en": "Convert the incoming UTC time to the schedule offset. Pick the local day and time, then the partition status. Check call shows the result. Drag Explore to try nearby times. Guide explains the weekly schedule and reset."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
