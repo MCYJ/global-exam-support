@@ -1437,6 +1437,12 @@
     {
       "en": "Select every card sharing at least one complete route target. Ignore the RD and tap None if no card matches. Check match highlights eligible cards and explains mistakes. Guide contains the matching rules and reset control."
     }
+  ],
+  "glb-2807": [
+    "Peervane: BGP Decisions",
+    {
+      "en": "Tap the first row that breaks the tie, then select the winning path below the table. Check decision explains both choices. Skip MED if the first AS numbers differ. Guide shows the rule order and reset option."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
