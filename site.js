@@ -1513,6 +1513,17 @@
       "ko": "첫 쿼리에서 L1은 R1과 R2, L2는 R3을 선택하세요. L3과 L4는 모두 ‘제외 · ∅’를 고르고 ‘채점하기’를 누르세요. 두 번째 쿼리에서는 둘 다 ‘유지 · NULL’로 바꾸세요. COUNT(*)는 3에서 5로 늘고 COUNT(R.id)는 3으로 유지됩니다.",
       "zh": "第一题给 L1 选 R1 和 R2，给 L2 选 R3，L3 和 L4 都选“舍弃 · ∅”，然后点“检查答案”。第二题将后两行改为“保留 · NULL”。COUNT(*) 从 3 增至 5，而 COUNT(R.id) 仍为 3。"
     }
+  ],
+  "glb-2774": [
+    "Loadquay: Capacity Lab",
+    {
+      "en": "Set Committed to 2 in Plan 01 and tap Check cost. The six-hour total is 172. From Plan 13, move the batch by selecting a start hour.",
+      "ja": "プラン01で固定枠を2にして「費用を確認」を押してください。6時間の合計は172です。プラン13からは開始時刻を選んでバッチを移動できます。",
+      "ko": "계획 01에서 약정 용량을 2로 맞추고 ‘비용 확인’을 누르세요. 6시간의 합계는 172입니다. 계획 13부터는 시작 시간을 눌러 배치를 옮길 수 있습니다.",
+      "zh": "在计划01中将承诺用量调到2，点“核对成本”。六小时总费用为172。从计划13开始，选择开始时间即可移动批次。",
+      "pt": "No plano 01, ajuste o compromisso para 2 e toque em Verificar custo. O total de seis horas é 172. A partir do plano 13, escolha a hora inicial para mover o lote.",
+      "es": "En el plan 01, ajusta el compromiso a 2 y toca Verificar costo. El total de seis horas es 172. Desde el plan 13, elige la hora de inicio para mover el lote."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
