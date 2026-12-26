@@ -92,3 +92,7 @@
 
 ## 2026-12-27 · TOEFL 브랜드
 - VocaFoFo 및 보카포포 이름과 4초 기준 자동 분류 설명을 소개·지원·개인정보 페이지에 반영했다. 기존 URL은 유지했다.
+
+## 2026-12-27 TOEFL iOS PRO
+
+TOEFL marketing, support and privacy pages disclose optional monthly/yearly StoreKit subscriptions for printing and PDF export. No change to Android billing.
