@@ -2,7 +2,7 @@ const panels = { en: document.querySelector('#english'), ko: document.querySelec
 const buttons = [...document.querySelectorAll('[data-language]')];
 
 function showLanguage(language) {
-  const name = language === 'ko' ? '4초 단어: TOEFL® 시험 대비' : '4s Words for the TOEFL® Test';
+  const name = language === 'ko' ? '보카포포: TOEFL® 시험 대비' : 'VocaFoFo for the TOEFL® Test';
   document.querySelector('.brand span').textContent = name;
   document.title = name;
   for (const [code, panel] of Object.entries(panels)) {
