@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSSLP Secure Software | RushLabs</title>
+<meta name="description" content="Study requirements and testing with 36 offline CSSLP practice matrices. Try a coverage exercise in your browser.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{background:#f7f6ed;color:#112f29;margin:0;font:17px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+header,main,footer{margin:auto;width:min(92%,1120px)}
+header,nav,.logo,footer{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:24px 0;font-size:15px}
+header{border-bottom:1px solid #c8d2bf;font-weight:650}.logo{gap:9px;font-size:17px}img{border-radius:10px;width:40px}
+a{color:#07574d;text-underline-offset:4px}
+h1,h2,p,h3{margin:0}h1,h2,h3{font-family:Georgia,serif;line-height:1.06;letter-spacing:-.032em}
+h1{font-size:clamp(45px,6.5vw,92px);margin:12px 0 24px}h2{font-size:clamp(26px,3vw,39px);margin:8px 0 16px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding:46px 0}
+.lead{font-size:21px;max-width:415px}.label{font:700 14px/1.4 ui-monospace,monospace;letter-spacing:.055em;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.chips span{padding:7px 12px;border-radius:12px;font-size:14px;font-weight:600;background:#d7efbc}
+.demo{padding:clamp(17px,3.5vw,38px);border-radius:28px;background:#112f29;color:white;box-shadow:0 24px 40px -30px #0a2f27}.demo .label{color:#ffbd81}
+table{width:100%;margin:20px 0 12px;border-spacing:4px;table-layout:fixed;font-size:15px}
+td,th{text-align:center;height:42px;border-radius:9px}
+th:first-child{text-align:left;width:31%}td{background:#31514a;color:#f5f5db;font-size:19px}
+td.selected{background:#c7ed9e;color:#12382f}th.hit{color:#c7ed9e}
+button{font:inherit;font-weight:700;color:#12382f;border:none;border-radius:10px;background:#fff;width:100%;min-height:46px;cursor:pointer}
+button:focus-visible{outline:3px solid #ffbd81;outline-offset:1px}button[aria-pressed=true]{background:#ffbd81}
+output{display:block;color:#d3f398;min-height:3em;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cards article{background:white;border-radius:22px;padding:24px}.cards h3{margin:10px 0 12px;font-size:26px}.cards .label{color:#0d6155}
+@media(max-width:770px){.hero,.cards{grid-template-columns:1fr;gap:16px}.hero{padding:26px 0}.lead{font-size:18px}header{gap:8px;font-size:14px}nav{gap:10px}table{font-size:14px}.demo{border-radius:18px}}
+</style></head>
+<body>
+<header><div class="logo"><img src="icon.png" alt="">RushLabs</div><nav><a href="../support.html?app=glb-2823">Support</a><a href="../privacy.html?app=glb-2823">Privacy</a></nav></header>
+<main>
+<section class="hero">
+<div><p class="label">Requirements &amp; testing</p>
+<h1>CSSLP Secure Software</h1>
+<p class="lead">Read a traceability matrix, spot missing evidence and choose the tests you need.</p>
+<div class="chips"><span>36 offline exercises</span><span>Daily progress</span><span>No account</span></div></div>
+<section class="demo" aria-labelledby="task">
+<p class="label">Try a case · Visitor passes</p>
+<h2 id="task">Cover all three rows with the fewest tests.</h2>
+<p>Each dot links a row to a test. Tap A–D to select or remove tests.</p>
+<table aria-label="Visitor pass requirements and linked tests">
+<thead><tr><th scope="col">Row</th>
+<th scope="col"><button aria-pressed="false">A</button></th>
+<th scope="col"><button aria-pressed="false">B</button></th>
+<th scope="col"><button aria-pressed="false">C</button></th>
+<th scope="col"><button aria-pressed="false">D</button></th>
+</tr></thead>
+<tbody>
+<tr><th scope="row">Sponsor</th><td>●</td><td>●</td><td></td><td></td></tr>
+<tr><th scope="row">Validity</th><td></td><td>●</td><td>●</td><td></td></tr>
+<tr><th scope="row">Gate log</th><td></td><td></td><td></td><td>●</td></tr>
+</tbody></table>
+<output aria-live="polite">0 of 3 rows covered. Select a test to begin.</output>
+</section></section>
+<section class="cards" aria-label="Chapters">
+<article><p class="label">01 · 12 cases</p><h3>Evidence gaps</h3><p>Find requirements without a passing test.</p></article>
+<article><p class="label">02 · 12 cases</p><h3>Change impact</h3><p>Choose which tests to run after a requirement changes.</p></article>
+<article><p class="label">03 · 12 cases</p><h3>Smallest test set</h3><p>Look for tests that cover more than one requirement.</p></article>
+</section></main>
+<footer><p>Independent practice. Not affiliated with ISC2.</p><a href="https://www.isc2.org/certifications/csslp/csslp-certification-exam-outline">Official exam outline ↗</a></footer>
+<script>
+const tests=[...document.querySelectorAll('button')], rows=[...document.querySelectorAll('tbody tr')]
+const selected=new Set()
+function choose(i){
+ if(selected.has(i))selected.delete(i)
+ else selected.add(i)
+ tests[i].setAttribute('aria-pressed',String(selected.has(i)))
+ const missing=[]
+ rows.forEach(row=>{
+  const cells=[...row.querySelectorAll('td')]
+  cells.forEach((cell,j)=>cell.classList.toggle('selected',selected.has(j)))
+  const hit=cells.some((cell,j)=>selected.has(j)&&cell.textContent==='●')
+  const heading=row.querySelector('th')
+  heading.classList.toggle('hit',hit)
+  if(!hit)missing.push(heading.textContent)
+ })
+ const summary=(3-missing.length)+' of 3 rows covered. '
+ document.querySelector('output').textContent=summary+(!selected.size?'Select a test to begin.':missing.length?'Still missing: '+missing.join(', ')+'.':selected.size===2?'Correct. B covers Sponsor and Validity. D covers Gate log.':'Try again with fewer tests.')
+}
+tests.forEach((button,i)=>button.onclick=()=>choose(i))
+</script></body></html>

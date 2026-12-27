@@ -1821,6 +1821,12 @@
     {
       "en": "Open Exam guide to explore the four domains. Choose a chapter and tap a preview row for a hint. Tap Start chapter, select a row and choose Check answer. Use Chapters to return to daily attempts. Missed logs appear first when you resume."
     }
+  ],
+  "glb-2823": [
+    "CSSLP Secure Software",
+    {
+      "en": "Open a chapter and use the preview to explore the dots. Tap Start chapter. Select one or more rows or tests, then Check answer. If no row lacks a passing test, select None. Use Chapters to review daily attempts. Missed cases return first."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
