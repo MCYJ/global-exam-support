@@ -1708,6 +1708,12 @@
     {
       "en": "Adjust the price limit to see which levels fill. Pick a chapter, choose an answer and tap Check answer to see the trade at each price. Retry mistakes reopens missed orders."
     }
+  ],
+  "glb-2890": [
+    "ASQ CPGP Pharmaceutical GMP",
+    {
+      "en": "Slide the day marker to see the active revision. Choose a chapter and tap Start practice. Select one answer, then tap Check record. Both dates count. Use Retry mistakes for missed files."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
