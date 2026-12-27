@@ -1815,6 +1815,12 @@
     {
       "en": "Open Pareto cutoffs and tap a bar to include every bar to its left. Tap Start chapter to practise. In Time intervals, tap each interval separately. Select Check answer to see feedback. Use Chapters to return to your daily history. Missed cases come first when you resume."
     }
+  ],
+  "glb-2858": [
+    "HFCP Hyperledger Fabric",
+    {
+      "en": "Open Exam guide to explore the four domains. Choose a chapter and tap a preview row for a hint. Tap Start chapter, select a row and choose Check answer. Use Chapters to return to daily attempts. Missed logs appear first when you resume."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {

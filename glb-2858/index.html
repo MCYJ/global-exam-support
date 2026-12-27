@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Practise Hyperledger Fabric ledger concepts with 36 offline exercises. Try a world state example here.">
+<title>HFCP Hyperledger Fabric | RushLabs</title>
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#171b3a;background:#f1f2fc;font:17px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif}header,main,footer{width:min(1110px,90%);margin:auto}
+header,nav,header div,footer,.track{display:flex;align-items:center;gap:16px}
+header,footer{justify-content:space-between;padding:22px 0;flex-wrap:wrap;font-weight:650}
+header div{gap:9px}img{width:42px;border-radius:12px}a{color:#3534bc;text-underline-offset:4px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:44px 0 64px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(40px,5.6vw,74px);line-height:1.03;letter-spacing:-.055em;margin:14px 0 24px}h2{font-size:clamp(25px,3vw,37px);line-height:1.1;letter-spacing:-.025em;margin:9px 0 18px}
+.tag{color:#3433bf;font:700 14px/1.5 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}.intro{font-size:20px;max-width:420px}.demo{border-radius:30px;background:#191e4d;color:white;padding:clamp(18px,3vw,36px);box-shadow:0 22px 36px -26px #1e2068}.demo .tag{color:#8ff0e0}
+button{color:#171b3a;font:inherit;font-weight:700;cursor:pointer;display:grid;align-items:center;gap:8px;text-align:left;grid-template-columns:26px 1fr auto;min-height:55px;border:0;border-radius:13px;margin:10px 0;background:white;width:100%;padding:9px 13px}
+button[aria-pressed=true]{background:#ffcc56}button:focus-visible{outline:4px solid #8ff0e0}button span{font-size:13px;color:#36328b}button b{font:600 12px ui-monospace,monospace}
+output{display:block;color:#aff5e9;min-height:3.5em;padding-top:8px}
+.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}article{background:white;padding:22px;border-radius:20px}h3{margin:10px 0 7px;line-height:1.2;font-size:21px}
+footer{font-weight:400;font-size:14px}footer p{max-width:530px}
+.track{flex-wrap:wrap;gap:8px;margin-top:24px}.track span{font-size:14px;font-weight:650;background:#dfe0fa;border-radius:12px;padding:7px 12px}
+@media(max-width:780px){.hero,.chapters{grid-template-columns:1fr;gap:20px}.hero{padding:24px 0}.demo{border-radius:20px}header{font-size:15px;gap:9px}nav{gap:10px}.intro{font-size:18px}}
+</style></head>
+<body>
+<header><div><img src="icon.png" alt="">RushLabs</div><nav><a href="../support.html?app=glb-2858">Support</a><a href="../privacy.html?app=glb-2858">Privacy</a></nav></header>
+<main><section class="hero"><div><p class="tag">Fabric 2.5 · Ledger practice</p><h1>HFCP Hyperledger Fabric</h1>
+<p class="intro">Read a transaction log one row at a time. Trace a key, compare channels and spot outdated reads.</p>
+<div class="track"><span>36 offline exercises</span><span>Daily progress</span><span>No account</span></div></div>
+<section class="demo" aria-labelledby="exercise"><p class="tag">Try a log · Cedar</p>
+<h2 id="exercise">Which row last wrote key A?</h2>
+<button type="button" aria-pressed="false"><span>01</span> A → Port <b>VALID</b></button>
+<button type="button" aria-pressed="false"><span>02</span> A → Depot <b>VALID</b></button>
+<button type="button" aria-pressed="false"><span>03</span> A → Shop <b>INVALID</b></button>
+<button type="button" aria-pressed="false"><span>04</span> B → Mill <b>VALID</b></button>
+<output aria-live="polite">Select a row. Read from top to bottom.</output>
+</section></section>
+<section class="chapters" aria-label="Chapters">
+<article><p class="tag">01 / 12 logs</p><h3>World state</h3><p>See which writes and deletions affect the current value of a key.</p></article>
+<article><p class="tag">02 / 12 logs</p><h3>Channel boundaries</h3><p>Follow one key across two separate ledgers.</p></article>
+<article><p class="tag">03 / 12 logs</p><h3>Read versions</h3><p>Compare each read with the latest valid write and find the first mismatch.</p></article>
+</section></main>
+<footer><p>Independent practice. Not affiliated with the Linux Foundation.</p><a href="https://training.linuxfoundation.org/certification/hyperledger-fabric-certified-practitioner-hfcp/">Official exam outline ↗</a></footer>
+<script>
+const feedback=['A later valid write replaces Port. Try again.','Correct. Key A remains at Depot. Row 3 is invalid and row 4 writes to B.','Invalid entries stay in the log but do not change world state.','This write updates B. Follow key A instead.']
+const choices=document.querySelectorAll('button')
+choices.forEach((button,i)=>button.onclick=()=>{
+ choices.forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
+ document.querySelector('output').textContent=feedback[i]
+})
+</script></body></html>
