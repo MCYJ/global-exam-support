@@ -1896,6 +1896,13 @@
       "en": "Tap a project to inspect its folder. Switch between Before and After. A key on either the project or its folder grants access. Count each project only once.",
       "ja": "プロジェクトをタップして親フォルダを確認し、変更前後を切り替えます。自身か親に鍵があれば閲覧できます。重複は1回だけ数えます。"
     }
+  ],
+  "glb-2846": [
+    "Google Workspace Administrator",
+    {
+      "en": "Tap a count for a hint. Find the free slots first, then the part of the request that will not fit. For two groups, subtract their overlap once.",
+      "ja": "数字をタップするとヒントが出ます。空き枠を求めてから、追加できない数を選びます。2つのグループで重複する人数は1回だけ引きます。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {

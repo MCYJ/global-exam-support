@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Google Workspace Administrator | RushLabs</title>
+<meta name="description" content="Try a shared drive membership puzzle. Practice 36 offline cases for Associate Google Workspace Administrator on iPhone and iPad.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{width:min(1120px,90%);margin:auto;background:radial-gradient(ellipse at top right,#115347,transparent 70%),#0b2220;color:#fbfaff;font:17px/1.54 system-ui,sans-serif}header,nav,footer,.row{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header,footer{padding:26px 0}header{border-bottom:1px solid #277692}img{border-radius:14px}a{color:#78f4db;text-underline-offset:5px}
+button{font:inherit;font-weight:700;color:inherit;border:1px solid #69b3a1;background:none;cursor:pointer;border-radius:14px;padding:10px 14px;min-height:48px}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:9vh 0}
+h1{font-size:clamp(2rem,5.5vw,4.4rem);line-height:1.05;letter-spacing:-.04em;margin:22px 0;text-wrap:balance}p{max-width:44ch;color:#c3eee3}strong{color:#d8fb84}h2{font-size:1.35rem;margin:10px 0;text-wrap:balance}
+section{background:#113c36;border:1px solid #3c9682;border-radius:28px;padding:clamp(14px,3vw,30px);box-shadow:0 25px 70px #10082288}
+.map{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}
+.map button{display:flex;gap:3px;padding:5px;border:2px solid transparent}
+.track{height:13px;background:#071c19;border-radius:14px;overflow:hidden;margin:7px 0 16px}
+.track i{display:block;height:100%;background:#82edd6;border-radius:14px}
+.track:nth-of-type(4) i{background:#d8fb84}
+.map button{background:#0b2924;justify-content:center}
+.map button[aria-pressed=true]{background:#82efba;color:#082134}
+.map button[aria-pressed=true],button:focus-visible{border-color:white;outline-offset:3px}output{display:block;min-height:4em;color:#d8fb84}footer{border-top:1px solid #277692;color:#d2c3ec;font-size:.9rem}
+@media(max-width:820px){main{grid-template-columns:1fr;gap:22px;padding:30px 0}header,nav{gap:12px}section{max-width:540px}h1{font-size:clamp(2rem,10vw,3.6rem)}}
+</style></head>
+<body>
+<header><div class="row"><img width="48" height="48" src="icon.png" alt=""><b>RushLabs</b></div>
+<nav><a href="../support.html?app=glb-2846" data-ja="サポート">Support</a><a href="../privacy.html?app=glb-2846" data-ja="プライバシー">Privacy</a><button id="lang">日本語</button></nav></header>
+<main><article><strong data-ja="オフライン演習 · iPhone と iPad">Offline practice · iPhone and iPad</strong>
+<h1>Google Workspace Administrator</h1>
+<p data-ja="Associate Google Workspace Administrator の共有ドライブ管理を練習しましょう。">Practice shared drive management for the Associate Google Workspace Administrator exam.</p>
+<p data-ja="全3章36問。項目数、グループ数、重複を除いた人数を計算。解説とグラフで復習し、7日間の記録を確認できます。">Explore 36 cases across three chapters. Count items, compare membership limits and find how many people belong to overlapping groups. Check each answer on a chart and track seven days of practice.</p>
+<strong data-ja="英語・日本語対応 · アカウント不要">English and Japanese · No account needed</strong></article>
+<section><strong data-ja="共有ドライブ · 体験問題">Try it · Shared drives</strong>
+<h2 data-ja="あと何グループ追加できますか？">How many more groups can join?</h2>
+<p data-ja="個人490人とグループ92件が参加中です。合計600件、うちグループは100件まで。人数には余裕があります。">490 individual accounts and 92 groups have joined. The drive allows 600 members, including up to 100 groups. Assume room for all users.</p>
+<div class="line"><b data-ja="全メンバー">All members</b><b>582 / 600</b></div>
+<div class="track"><i style="width:97%"></i></div>
+<div class="line"><b data-ja="グループ">Groups</b><b>92 / 100</b></div>
+<div class="track"><i style="width:92%"></i></div>
+<div class="map"><button>8</button><button>18</button><button>100</button><button>110</button></div>
+<output aria-live="polite"></output></section></main>
+<footer><span>RushLabs · 2026</span><span data-ja="自主制作の学習アプリです。Google との提携はありません。">Independent study app. Not affiliated with Google.</span></footer>
+<script>
+let jp=navigator.language.startsWith('ja'),pick=-1
+const button=document.querySelector('#lang'),pairs=[...document.querySelectorAll('.map button')]
+const words=[...document.querySelectorAll('[data-ja]')].map(el=>[el,el.textContent])
+function render(){
+ document.documentElement.lang=jp?'ja':'en'
+ button.textContent=jp?'English':'日本語'
+ words.forEach(([el,en])=>el.textContent=jp?el.dataset.ja:en)
+ pairs.forEach((p,i)=>{
+  p.setAttribute('aria-pressed',String(pick===i))
+ })
+ const feedback=jp?['正解！ 全体の空きは18件でも、グループ枠はあと8件です。','18件は全体の空きです。グループ枠も確認しましょう。','100件は上限です。92件が使用中です。','参加中のグループも全体に含めます。']:['Correct! There are 18 member slots but only 8 group slots.','18 is the overall space. Check the group limit too.','100 is the limit. 92 groups already belong.','Count the existing groups as members too.']
+ document.querySelector('output').textContent=feedback[pick]||''
+}
+button.onclick=()=>{jp=!jp;render()}
+pairs.forEach((p,i)=>p.onclick=()=>{pick=i;render()})
+render()
+</script></body></html>
