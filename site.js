@@ -1882,6 +1882,13 @@
     {
       "en": "Tap a bin to highlight its shipments. In Check revisions, pick the latest effective date on or before the audit. In Rank findings, start with the largest category and stop when the total reaches the target."
     }
+  ],
+  "glb-2843": [
+    "Cloud Network Engineer",
+    {
+      "en": "Tap a pair to read its address range. Subtract four reserved addresses from a primary range. For redundant links, disconnect one before comparing capacity with peak demand.",
+      "ja": "ペアをタップして範囲を確認します。プライマリ範囲では予約済みの4個を引きます。回線を1本切断し、残りの容量とピークを比較しましょう。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
