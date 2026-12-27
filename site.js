@@ -1720,6 +1720,26 @@
     {
       "en": "Move the deposit slider to see how cash affects gains. Open a chapter, compare the four balances and select a return. Check answer shows the calculation. Retry mistakes reopens missed cases."
     }
+  ],
+  "glb-2925": [
+    "CIPM Level II",
+    {
+      "en": "Drag along the line to read a month. Choose Peak, Trough, Depth or Recovery. Tap Check answer to compare the index with its running high. Retry mistakes reopens missed charts."
+    }
+  ],
+  "glb-2926": [
+    "FRM Part I",
+    {
+      "en": "Slide the confidence level to change the orange tail. Select one answer and tap Check value. Retry mistakes reopens missed distributions.",
+      "zh-Hans": "拖动置信水平滑块，查看橙色尾部的变化。选择答案后点击核对数值。点击重练错题可重新练习。"
+    }
+  ],
+  "glb-2927": [
+    "FRM Part II",
+    {
+      "en": "Slide the inflow amount to test the cap. Choose a chapter and tap Check value to see the calculation. Retry mistakes reopens missed cases.",
+      "zh-Hans": "拖动流入量滑块，观察上限的影响。选择章节后点击核对数值，查看计算步骤。点击重练错题可再次作答。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
