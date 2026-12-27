@@ -1791,6 +1791,18 @@
       "en": "Move a slider to change the yield at one stage. Open a chapter, choose a value and tap Check metric. Retry mistakes keeps the cases you missed.",
       "zh-Hans": "拖动滑块调整各阶段通过率。选择章节和答案，轻点“核对结果”查看计算过程。在“重练错题”中复习。"
     }
+  ],
+  "glb-2826": [
+    "ISSMP Contingency Prep",
+    {
+      "en": "Pick a chapter on the Recovery board. Tap tasks in the order one crew should handle them. Undo removes the last task. Check timing compares your schedule with the best plan. Retry missed plans revisits unresolved cases."
+    }
+  ],
+  "glb-2831": [
+    "CDPSE Privacy Engineering",
+    {
+      "en": "Read the recipient’s task and tap a field to send it. Tap again to lock it. Check selection shows missing and extra fields. Open Retry mistakes on Privacy routes to revisit a case."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
