@@ -1827,6 +1827,12 @@
     {
       "en": "Open a chapter and use the preview to explore the dots. Tap Start chapter. Select one or more rows or tests, then Check answer. If no row lacks a passing test, select None. Use Chapters to review daily attempts. Missed cases return first."
     }
+  ],
+  "glb-2822": [
+    "CGRC Compliance Monitoring",
+    {
+      "en": "Open a chapter and tap a month to flag it. Tap Start chapter to begin scoring. Select every exception or None, then Check answer. A dash means no entry. Missed cases return first."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {

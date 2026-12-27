@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CGRC Compliance Monitoring | RushLabs</title>
+<meta name="description" content="Study CGRC compliance maintenance with 36 offline timelines. Try an interactive review schedule.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{background:#eef0fb;color:#191e46;margin:0;font:17px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+header,main,footer{margin:auto;width:min(92%,1120px)}
+header,nav,.logo,footer{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:24px 0;font-size:15px}
+header{border-bottom:1px solid #c8d2bf;font-weight:650}.logo{gap:9px;font-size:17px}img{border-radius:10px;width:40px}
+a{color:#373592;text-underline-offset:4px}
+h1,h2,p,h3{margin:0}h1,h2,h3{font-family:Georgia,serif;line-height:1.06;letter-spacing:-.032em}
+h1{font-size:clamp(45px,5.6vw,82px);margin:12px 0 24px}h2{font-size:clamp(26px,3vw,39px);margin:8px 0 16px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding:46px 0}
+.lead{font-size:21px;max-width:415px}.label{font:700 14px/1.4 ui-monospace,monospace;letter-spacing:.055em;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.chips span{padding:7px 12px;border-radius:12px;font-size:14px;font-weight:600;background:#bdeaff}
+.demo{padding:clamp(17px,3.5vw,38px);border-radius:28px;background:#191e46;color:white;box-shadow:0 24px 40px -30px #0a2f27}.demo .label{color:#ffbd81}
+.months{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:20px 0}
+button{font:inherit;text-align:left;padding:12px;color:#1c2143;background:white;border:0;border-radius:12px;cursor:pointer;position:relative}
+button b,button span{display:block}button span{font-size:14px}button:focus-visible{outline:3px solid #ffc89e;outline-offset:2px}
+button[aria-pressed=true]{background:#ffc89e}button[aria-pressed=true] b::after{content:" ✓"}
+button i{display:block;height:5px;margin-top:8px;border-radius:4px;background:linear-gradient(90deg,#5148ce var(--width,0%),#e4e5f8 0%)}
+output{display:block;min-height:4.5em;color:#bdeaff;font-weight:600}
+@media(max-width:420px){.months{grid-template-columns:1fr 1fr}h1{font-size:40px}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cards article{background:white;border-radius:22px;padding:24px}.cards h3{margin:10px 0 12px;font-size:26px}.cards .label{color:#0d6155}
+@media(max-width:770px){.hero,.cards{grid-template-columns:1fr;gap:16px}.hero{padding:26px 0}.lead{font-size:18px}header{gap:8px;font-size:14px}nav{gap:10px}table{font-size:14px}.demo{border-radius:18px}}
+</style></head>
+<body>
+<header><div class="logo"><img src="icon.png" alt="">RushLabs</div><nav><a href="../support.html?app=glb-2822">Support</a><a href="../privacy.html?app=glb-2822">Privacy</a></nav></header>
+<main>
+<section class="hero">
+<div><p class="label">Compliance maintenance</p>
+<h1>CGRC Compliance Monitoring</h1>
+<p class="lead">Read six months of activity. Spot a missed review, a late approval or a retest that came too soon.</p>
+<div class="chips"><span>36 offline timelines</span><span>Daily progress</span><span>No account</span></div></div>
+<section class="demo" aria-labelledby="task">
+<p class="label">Try a case · Access reviews</p>
+<h2 id="task">Which reviews are missing?</h2>
+<p>Reviews are due every two months starting in January. Tap each missed month. Extra reviews never move the schedule.</p>
+<div class="months">
+<button aria-pressed="false"><b>Jan</b><span>Day 4</span><i style="--width:12.9%"></i></button>
+<button aria-pressed="false"><b>Feb</b><span>No entry</span><i style="--width:0.0%"></i></button>
+<button aria-pressed="false"><b>Mar</b><span>No entry</span><i style="--width:0.0%"></i></button>
+<button aria-pressed="false"><b>Apr</b><span>Day 8</span><i style="--width:25.8%"></i></button>
+<button aria-pressed="false"><b>May</b><span>No entry</span><i style="--width:0.0%"></i></button>
+<button aria-pressed="false"><b>Jun</b><span>No entry</span><i style="--width:0.0%"></i></button>
+</div>
+<output aria-live="polite">Select a month to begin.</output>
+</section></section>
+<section class="cards" aria-label="Chapters">
+<article><p class="label">01 · 12 cases</p><h3>Review cycle</h3><p>Follow the schedule and flag missing reviews.</p></article>
+<article><p class="label">02 · 12 cases</p><h3>Change approval</h3><p>Compare approval and release dates.</p></article>
+<article><p class="label">03 · 12 cases</p><h3>Audit follow-up</h3><p>Check whether the retest covers the fix.</p></article>
+</section></main>
+<footer><p>Independent practice. Not affiliated with ISC2.</p><a href="https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline">Official exam outline ↗</a></footer>
+<script>
+const selected=new Set()
+const hints=['January has a review on day 4.','February falls between reviews.','','April is an extra review.','','June falls between reviews.']
+document.querySelectorAll('button').forEach((button,i)=>button.onclick=()=>{
+ if(selected.has(i))selected.delete(i)
+ else selected.add(i)
+ button.setAttribute('aria-pressed',String(selected.has(i)))
+ const extra=[...selected].find(j=>hints[j])
+ document.querySelector('output').textContent=!selected.size?'Select a month to begin.':
+   extra!==undefined?hints[extra]+' Tap again to remove it.':
+   selected.size===2?'Correct. March and May are missing. The April review does not reset the cycle.':'One more review is missing.'
+})
+</script></body></html>
