@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CFSQA Food Safety Auditor | RushLabs</title>
+<meta name="description" content="Explore shipment records and Pareto charts in 36 offline cases.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(1120px,92%);background:#f2f7e8;color:#08312f;font:17px/1.45 system-ui,sans-serif}
+header,footer,nav,.brand,.labels,button{display:flex;align-items:center;justify-content:space-between;gap:15px}
+header,footer{padding:23px 0;flex-wrap:wrap}a{color:#045844;font-weight:650;text-underline-offset:4px}
+.brand{font-weight:820}.brand img{width:44px;border-radius:13px}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:36px 0}
+h1{font-size:clamp(28px,5.9vw,66px);line-height:.98;letter-spacing:-.052em;margin:12px 0 22px}
+h2{font-size:clamp(22px,4vw,32px);line-height:1.1;margin:14px 0}
+.kicker,.labels{font:bold 13px/1.4 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase}
+.kicker{color:#045844}article{background:#08312f;color:#fff;border-radius:28px;padding:clamp(16px,3vw,36px);box-shadow:0 18px 42px #142f7921}
+article .kicker,.labels{color:#c1f1a9}button{width:100%;font:inherit;font-weight:600;text-align:left;background:#20544c;color:white;border:2px solid transparent;min-height:48px;border-radius:12px;margin:7px 0;padding:8px 13px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #ec7f20;outline-offset:2px}
+button[aria-pressed=true]{background:#c1f1a9;color:#08312f}
+#feedback{display:block;min-height:3em;margin-top:15px;font-size:16px}
+ol{padding:0;list-style:none;display:grid;gap:9px;margin-top:32px}
+li{display:flex;align-items:center;gap:12px;background:#fff;padding:14px;border-radius:13px;font-weight:640}
+li b{color:#045844}footer{border-top:1px solid #bdccea;font-size:14px}
+@media(max-width:880px){main{grid-template-columns:1fr;gap:16px;padding:18px 0}header{font-size:15px}.brand,nav{gap:10px}ol{margin:15px 0}}
+</style></head>
+<body>
+<header><div class="brand"><img src="icon.png" alt="">RushLabs</div><nav><a href="../support.html?app=glb-2891">Support</a><a href="../privacy.html?app=glb-2891">Privacy</a></nav></header>
+<main>
+<section><div class="kicker">Audit trail · Traceability</div>
+<h1>CFSQA<br>Food Safety Auditor</h1>
+<h2>Where did this lot go?</h2>
+<p>Match shipments to lots, read effective dates and explore Pareto charts in 36 offline cases. Your daily history stays on your device.</p>
+<ol><li><b>01</b> Trace a lot</li><li><b>02</b> Check revisions</li><li><b>03</b> Rank findings</li></ol>
+<p>Exam guide · English · Open book<br>Computer and paper formats</p></section>
+<article aria-labelledby="case">
+<div class="kicker">Try a case · Orchard crates</div>
+<h2 id="case">Which shipments include lot L7?</h2>
+<p class="labels"><span>Bin 1 → L7</span><span>Bin 2 → K2</span><span>Bin 3 → K2</span></p>
+<p>Select every matching shipment.</p>
+<button aria-pressed="false">A<span>Bins 1 + 2</span></button>
+<button aria-pressed="false">B<span>Bin 2</span></button>
+<button aria-pressed="false">C<span>Bins 1 + 3</span></button>
+<button aria-pressed="false">D<span>Bin 3</span></button>
+<button id="check" style="justify-content:center;background:#ffcd65;color:#08312f;margin-top:18px">Check answer</button>
+<output id="feedback" aria-live="polite"></output>
+</article>
+</main>
+<footer><span>Independent practice. Not affiliated with ASQ.</span><a href="https://www.asq.org/cert/haccp-auditor">Official exam guide ↗</a></footer>
+<script>
+const buttons=document.querySelectorAll('button[aria-pressed]')
+const feedback=document.getElementById('feedback')
+const selected=new Set()
+buttons.forEach((button,i)=>button.onclick=()=>{
+ if(selected.has(i))selected.delete(i)
+ else selected.add(i)
+ button.setAttribute('aria-pressed',String(selected.has(i)))
+ feedback.textContent=''
+})
+document.getElementById('check').onclick=()=>{
+ feedback.textContent=selected.has(1)||selected.has(3)?'Check bins 2 and 3. Both contain only K2.':selected.size===2?'Correct. Shipments A and C both include bin 1, which holds L7.':'Find all shipments that include bin 1.'
+}
+</script></body></html>

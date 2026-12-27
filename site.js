@@ -1876,6 +1876,12 @@
     {
       "en": "Preview a chapter and tap Start chapter when ready. In Map permissions, match each verb to the namespace in its binding. In policy cases, evaluate the direct requests shown. Check answer explains the result."
     }
+  ],
+  "glb-2891": [
+    "CFSQA Food Safety Auditor",
+    {
+      "en": "Tap a bin to highlight its shipments. In Check revisions, pick the latest effective date on or before the audit. In Rank findings, start with the largest category and stop when the total reaches the target."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
