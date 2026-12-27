@@ -1858,6 +1858,12 @@
     {
       "en": "Choose a chapter and try the preview before tapping Start chapter. Count overlapping outages once and remove maintenance time. Check answer shows the calculation. Reopen a chapter to retry missed cases first."
     }
+  ],
+  "glb-2832": [
+    "Cybersecurity Fundamentals",
+    {
+      "en": "Choose a chapter and try the preview before tapping Start chapter. In the access grid, a check means yes and a dash means no. Select every qualifying row. In Reduce risk, compare likelihood times impact for controls you can afford."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
