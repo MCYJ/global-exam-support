@@ -1920,6 +1920,14 @@
       "es": "Elige el inicio más tardío y el final más temprano. Si hay un cierre, conserva el tramo más largo.",
       "zh-Hans": "选择最晚的开始时间和最早的结束时间。如有闭馆时段，请保留较长的连续时段。"
     }
+  ],
+  "glb-2819": [
+    "SSCP",
+    {
+      "en": "Count arrivals during the outage, minus work done manually. After restart, subtract new arrivals from processing capacity. Round up the final minute.",
+      "ja": "停止中の受付件数から手作業で処理した分を引きます。再開後は処理速度から新規受付を引き、最後の1分は切り上げます。",
+      "es": "Resta el trabajo manual de las entradas durante la parada. Tras el reinicio, descuenta las nuevas entradas de la capacidad y redondea el último minuto hacia arriba."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
