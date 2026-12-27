@@ -1674,6 +1674,28 @@
       "zh-Hans": "调整均值或标准差，观察正态分布曲线接近规格限时 Cp 和 Cpk 如何变化。 每次作答后查看计算步骤，重练错题，回顾最近七天的答题记录。支持八种语言，可离线练习。",
       "ko": "평균과 표준편차를 움직여 보세요. 정규분포 곡선이 규격 한계에 가까워질 때 Cp와 Cpk가 어떻게 달라지는지 확인할 수 있습니다. 답을 고르면 계산 과정을 볼 수 있습니다. 틀린 문제를 다시 풀고 최근 7일의 풀이 기록을 확인하세요. 8개 언어로 오프라인에서 학습할 수 있습니다."
     }
+  ],
+  "glb-2887": [
+    "ASQ CRE Reliability Engineer",
+    {
+      "en": "Tap A, B or C to switch a block off or on. Choose a chapter, calculate system reliability and inspect all eight possible states after checking your answer.",
+      "zh-Hans": "轻点 A、B 或 C 模拟故障或修复。选择章节，计算系统可靠度，核对答案后查看全部八种状态。",
+      "ko": "A, B, C를 눌러 부품 고장과 복구를 시험합니다. 챕터를 선택해 시스템 신뢰도를 계산하고 정답을 확인한 뒤 8가지 작동 상태를 살펴보세요."
+    }
+  ],
+  "glb-2888": [
+    "ASQ CMQ/OE Quality Manager",
+    {
+      "en": "Tap categories from largest to smallest. Stop at the first total that meets the target. Tap again to remove a category. Check order compares your selection with the Pareto chart.",
+      "zh-Hans": "按贡献从高到低依次点选类别，累计占比首次达到目标时停止。再次轻点可移除选项。核对顺序后，可对照帕累托图查看答案。"
+    }
+  ],
+  "glb-2896": [
+    "ASQ CSSBB Six Sigma Black Belt",
+    {
+      "en": "Read A from left to right. The solid line represents low B and the dashed line represents high B. Select one number and tap Check value to inspect the calculation.",
+      "zh-Hans": "从左到右读取 A 的水平。实线代表 B 的低水平，虚线代表高水平。选择数值后轻点“核对数值”查看计算步骤。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
