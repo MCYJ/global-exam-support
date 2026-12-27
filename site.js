@@ -1947,6 +1947,18 @@
       "de": "Addiere die Inaktivität zum letzten Nutzungstag. Vergleiche beide Fristen und die Freigabe. Wähle den ersten Lauf ab dem spätesten Termin.",
       "zh-Hans": "最后使用日加上闲置期即为归档日。比较两个保留期限与解除日期，选择不早于最晚日期的首次处理日。"
     }
+  ],
+  "glb-2827": [
+    "CISA",
+    {
+      "en": "Count from one, skipping voids. Tap the first eligible receipt and move forward by the interval. Start over for each batch. Count only marked receipts with a missing approval.",
+      "ja": "取消を除き、1から数えます。開始位置から一定間隔で明細をタップ。グループごとに数え直し、抽出した中の未承認件数を確認します。",
+      "de": "Zähle ab eins ohne Stornos. Markiere Belege ab der Startposition im vorgegebenen Abstand. Beginne je Gruppe neu und zähle fehlende Freigaben in der Auswahl.",
+      "es": "Cuenta desde uno sin anulados. Marca el primer recibo y avanza según el intervalo. Reinicia en cada lote y cuenta los recibos seleccionados sin aprobar.",
+      "fr": "Comptez dès un sans les pièces annulées. Marquez la première pièce puis avancez du pas indiqué. Recommencez par lot et comptez les accords manquants dans la sélection.",
+      "ko": "취소 건을 빼고 1부터 셉니다. 첫 위치에서 지정한 간격으로 전표를 눌러 보세요. 그룹마다 다시 세고 선택한 전표 중 승인 누락 건수를 확인하세요.",
+      "zh-Hans": "跳过作废凭证，从 1 开始计数。从起始位置按指定间隔点选凭证。每批重新计数，统计样本中缺少审批的凭证。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
