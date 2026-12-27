@@ -1714,6 +1714,12 @@
     {
       "en": "Slide the day marker to see the active revision. Choose a chapter and tap Start practice. Select one answer, then tap Check record. Both dates count. Use Retry mistakes for missed files."
     }
+  ],
+  "glb-2924": [
+    "CIPM Level I",
+    {
+      "en": "Move the deposit slider to see how cash affects gains. Open a chapter, compare the four balances and select a return. Check answer shows the calculation. Retry mistakes reopens missed cases."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
