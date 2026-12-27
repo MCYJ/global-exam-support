@@ -1809,6 +1809,12 @@
     {
       "en": "Open a chapter in Trace lab and tap Start round. Choose a design and one observation, then tap Check links. Green checks identify the matching choices. Repair links opens cases with a missed connection. Tap a day to see its case count."
     }
+  ],
+  "glb-2892": [
+    "CMDA Medical Device Auditor",
+    {
+      "en": "Open Pareto cutoffs and tap a bar to include every bar to its left. Tap Start chapter to practise. In Time intervals, tap each interval separately. Select Check answer to see feedback. Use Chapters to return to your daily history. Missed cases come first when you resume."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {

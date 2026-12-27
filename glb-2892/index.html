@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CMDA Medical Device Auditor · Quality tools practice | RushLabs</title>
+<meta name="description" content="Try a Pareto chart exercise and explore 40 offline quality tools cases for the CMDA exam.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.48 system-ui,sans-serif;color:#0e2433;background:#f0f5ed}
+main,header,footer{max-width:1160px;margin:auto;padding:24px clamp(18px,4vw,56px)}
+header,footer,nav,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+header{font-weight:750}header div{display:flex;align-items:center;gap:12px}img{width:48px;border-radius:12px}
+a{color:#00635e;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid #e38d14;outline-offset:4px}
+.hero{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:clamp(24px,4vw,60px);margin:22px 0 42px}
+h1{font-size:clamp(37px,5vw,68px);line-height:1.04;letter-spacing:-.05em;text-wrap:balance;margin:16px 0 22px}
+h2,h3,p{margin:0 0 12px}h2{font-size:1.55em;line-height:1.16;letter-spacing:-.035em}
+.kicker{font:bold 13px/1.4 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#00635e}
+aside{min-width:0;background:#0e2433;color:white;padding:clamp(16px,3vw,34px);border-radius:28px}
+aside .kicker{color:#7df2c7}aside p{font-size:16px}
+.bars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:22px 0}
+button{padding:0;display:flex;flex-direction:column;justify-content:flex-end;gap:7px;cursor:pointer;background:transparent;color:white;font:inherit;font-weight:700;border:0;min-height:186px;min-width:0}
+button>*{width:100%}button span{background:#496170;height:calc(var(--v)*2.8px);border-radius:7px;transition:background .18s}
+button[aria-pressed=true] span{background:#7df2c7}button[aria-pressed=true] b:before{content:"✓ ";color:#7df2c7}
+small{font-size:clamp(12px,1.6vw,15px);line-height:1.18;min-height:36px}
+output{display:block;color:#ffbf5e;font-weight:650;min-height:3.6em;border-top:1px solid #496170;padding-top:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+article{background:white;padding:22px;border-radius:20px}article b{display:block;font-size:2em;letter-spacing:-.05em;color:#00635e}
+article p,footer{font-size:15px}footer{border-top:1px solid #bfcec8;margin-top:20px}footer p{margin:0}
+@media(max-width:790px){.hero,.cards{grid-template-columns:1fr}.hero{margin-top:0}header,main,footer{padding-block:16px}article b{font-size:1.5em}}
+@media(prefers-reduced-motion:reduce){button span{transition:none}}
+</style>
+<header><div><img src="icon.png" alt="">RushLabs</div><nav><a href="../support.html?app=glb-2892">Support</a><a href="../privacy.html?app=glb-2892">Privacy</a></nav></header>
+<main>
+<section class="hero">
+<div><div class="kicker">Quality tools · CMDA</div>
+<h1>CMDA Medical Device Auditor</h1>
+<p>Read a chart, choose an answer and see how the numbers add up.</p>
+<p>Practise selected quality tools in 40 offline cases for iPhone and iPad. Return to missed cases and track daily attempts on your device.</p>
+<strong>In development</strong></div>
+<aside aria-labelledby="exercise">
+<p class="kicker">Try a case · Pareto cutoffs</p>
+<h2 id="exercise">Which categories cover 70%?</h2>
+<p>Choose the fewest categories that cover at least 70 of 100 index errors. Tap a bar to include it and every bar to its left.</p>
+<div class="bars">
+<button type="button" aria-pressed="false"><b>46</b><span style="--v:46"></span><small>Wrong tab</small></button>
+<button type="button" aria-pressed="false"><b>28</b><span style="--v:28"></span><small>No date</small></button>
+<button type="button" aria-pressed="false"><b>18</b><span style="--v:18"></span><small>Bad link</small></button>
+<button type="button" aria-pressed="false"><b>8</b><span style="--v:8"></span><small>Other</small></button>
+</div>
+<output aria-live="polite">0 of 100 selected. Start with the tallest bar.</output>
+</aside></section>
+<section class="cards" aria-label="Chapters">
+<article><b>12 cases</b><h3>Pareto cutoffs</h3><p>Find the first set of categories that reaches a target share.</p></article>
+<article><b>12 cases</b><h3>Time intervals</h3><p>Select histogram bars to count observations inside a time range.</p></article>
+<article><b>16 cases</b><h3>Cost of quality</h3><p>Sort examples into prevention, appraisal and internal or external failure.</p></article>
+</section>
+</main>
+<footer><p>Independent practice by RushLabs. No affiliation with ASQ.</p><a href="https://www.asq.org/cert/biomedical-auditor">Official exam information</a></footer>
+<script>
+const bars=Array.from(document.querySelectorAll('button'))
+bars.forEach((button,n)=>button.onclick=()=>{
+ bars.forEach((el,i)=>el.setAttribute('aria-pressed',String(i<=n)))
+ const sum=bars.slice(0,n+1).reduce((acc,el)=>acc+Number(el.querySelector('b').textContent),0)
+ document.querySelector('output').textContent=sum+' of 100. '+(n===1?'Correct! 46 + 28 = 74. One category alone covers only 46%.':n===0?'Below the target. Include the next category.':'Target reached. Can you do it with fewer categories?')
+})
+</script>
+</html>
