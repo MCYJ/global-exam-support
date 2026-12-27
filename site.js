@@ -1928,6 +1928,25 @@
       "ja": "停止中の受付件数から手作業で処理した分を引きます。再開後は処理速度から新規受付を引き、最後の1分は切り上げます。",
       "es": "Resta el trabajo manual de las entradas durante la parada. Tras el reinicio, descuenta las nuevas entradas de la capacidad y redondea el último minuto hacia arriba."
     }
+  ],
+  "glb-2820": [
+    "CISSP",
+    {
+      "en": "Pick the highest remaining level. Scan down each column for a team with a check on every included file.",
+      "ja": "残った文書の最も高いレベルを選びます。各列を縦に見て、全てにチェックが付くチームを探します。",
+      "de": "Wähle die höchste verbleibende Stufe. Suche die Spalte mit einem Haken für jede enthaltene Datei.",
+      "es": "Elige el nivel más alto de los archivos incluidos. Busca la columna con una marca en cada fila válida.",
+      "zh-Hans": "选择保留文件中的最高级别。逐列查看，找出在所有保留文件中都有勾选的团队。"
+    }
+  ],
+  "glb-2821": [
+    "CCSP",
+    {
+      "en": "Add inactivity to the last use day. Compare both retention limits and any hold. Choose the first run on or after the latest date.",
+      "ja": "最終使用日に未使用期間を足します。2つの保存期限と保留解除日を比べ、最も遅い日以降の最初の処理日を選びます。",
+      "de": "Addiere die Inaktivität zum letzten Nutzungstag. Vergleiche beide Fristen und die Freigabe. Wähle den ersten Lauf ab dem spätesten Termin.",
+      "zh-Hans": "最后使用日加上闲置期即为归档日。比较两个保留期限与解除日期，选择不早于最晚日期的首次处理日。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
