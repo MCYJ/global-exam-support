@@ -1634,6 +1634,12 @@
     {
       "en": "Assign Site-to-site IPsec to A and MPLS Layer 3 VPN to B in Branch links. Check pair reveals both matches. Tap Next pair to continue. After 20 pairs, See results opens your Design report. Retry missed pairs appears when either slot was incorrect. Your progress stays on this device."
     }
+  ],
+  "glb-2874": [
+    "Professional Scrum Master III",
+    {
+      "en": "Choose a chapter and write an answer. Review draft keeps your first version. Check the points you addressed, revise your answer and compare both versions. Finish review records your practice."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
