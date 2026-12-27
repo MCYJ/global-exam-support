@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRISC | IT risk and control selection</title>
+<link rel="icon" href="dial.png">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#171d3c;background:#f3f4fd;font:16px/1.52 system-ui,sans-serif;overflow-wrap:anywhere}main,header,footer{max-width:1100px;margin:auto;padding:22px clamp(16px,4vw,48px)}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header img{border-radius:12px}select,button,a{font:inherit;color:inherit}select,button{background:white;border:1px solid #d7d7f0;border-radius:13px;padding:12px;cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ed7922;outline-offset:3px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:22px}.deck{grid-column:1/-1;display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:24px;padding:clamp(24px,5vw,60px);border-radius:32px;background:radial-gradient(circle at 77% 10%,#654ae8,transparent 55%),#231c58;color:white}
+h1{font-size:clamp(36px,5vw,65px);line-height:1.08;letter-spacing:-.04em;max-width:15ch;margin:18px 0;text-wrap:balance}h2{line-height:1.17;font-size:26px;margin:12px 0}p{margin:10px 0 18px}b{font-weight:750}.tag{color:#8af4d9;font-weight:bold}.go{display:inline-block;background:#87f3d6;color:#102643;text-decoration:none;padding:13px 19px;font-weight:bold;border-radius:15px}
+.summary{padding:24px;background:#191643a8;border:1px solid #ffffff38;border-radius:22px}.summary strong{display:block;font-size:clamp(22px,3vw,30px)}.summary img{float:right;max-width:38%;height:auto}
+article{background:white;padding:clamp(18px,3vw,32px);border-radius:24px;min-width:0}.num{font-weight:800;color:#5940c7;letter-spacing:.1em}#choices{display:grid;gap:10px}#choices button{text-align:left}#choices [aria-pressed=true]{color:white;background:#5135c4}#note{font-weight:600;color:#126450}#note.retry{color:#992f12}
+.chart{padding:22px;background:#161c3b;border-radius:20px;color:white;margin-top:14px}.chart strong{font-size:36px;line-height:1.1}.track{height:17px;background:#424967;border-radius:30px;position:relative;margin:20px 0}.track:after{content:'';position:absolute;height:29px;width:3px;top:-6px;left:37.5%;background:white}#bar{height:100%;display:block;border-radius:30px;background:#ff974a}input{width:100%;height:44px;accent-color:#5f42dd;margin:6px 0}.finish{grid-column:1/-1;display:flex;gap:22px;align-items:center}.finish img{width:90px}footer{font-size:14px}footer a{padding:10px 0}#reset{padding:8px 14px}html:lang(ja) h1{max-width:10em}
+@media(max-width:730px){main,.deck{grid-template-columns:1fr}.deck{gap:16px}.summary{padding:14px}.summary strong{font-size:19px}.summary img{width:82px}.finish{flex-wrap:wrap}header,main{padding-top:12px;padding-bottom:10px}}
+</style>
+<header><div class="row"><img src="dial.png" alt="" width="44" height="44"><b>CRISC</b></div><select aria-label="Language / Idioma / 言語" id="lang"><option value="en">English</option><option value="es">Español</option><option value="ja">日本語</option></select></header>
+<main>
+<section class="deck"><div><span class="tag" data-k="0"></span><h1 data-k="1"></h1><p data-k="2"></p><a class="go" href="#case"><span data-k="7"></span> ↓</a></div>
+<div class="summary"><img src="ori3.png" width="114" alt=""><strong data-k="4"></strong><strong data-k="5"></strong><strong data-k="6"></strong><p class="tag" data-k="3"></p><small data-k="24"></small></div></section>
+<article id="case"><span class="num">01</span><h2 data-k="8"></h2><p id="prompt"></p><div id="choices"></div><p id="note" role="status"></p></article>
+<article><div class="row"><span class="num">02</span><button id="reset" data-k="25"></button></div><h2 data-k="9"></h2><p data-k="10"></p>
+<div class="chart"><div data-k="13"></div><strong id="loss"></strong> / 12<div class="track"><span id="bar"></span></div><div id="verdict" role="status"></div></div>
+<input id="rate" type="range" min="0" max="40" step="5" value="25"><div class="row"><label for="rate" data-k="11"></label><b id="pct"></b></div><div class="row"><span data-k="12"></span><b>80</b></div></article>
+<article class="finish"><img src="ori8.png" alt=""><div><h2 data-k="19"></h2><span data-k="20"></span></div></article>
+</main><footer><a data-k="21" href="../support.html?app=glb-2829"></a><a data-k="22" href="../privacy.html"></a><small>RushLabs · <span id="independent"></span></small></footer>
+<script>
+const strings={"en": ["IT risk and control selection", "How much risk is left?", "Choose a response. Then adjust the probability to keep expected loss within the limit.", "Offline practice", "4 domains", "12 cases", "24 steps", "Try a case", "Risk owner", "Loss limit", "Find the highest probability that keeps expected loss at or below 12 points.", "Probability", "Impact", "Expected loss", "Within limit", "Above limit", "Exactly at the limit", "Correct", "Try again", "Daily progress and retries", "Track answers by day, revisit mistakes and continue where you left off.", "Support", "Privacy", "Independent practice. Not affiliated with ISACA.", "In development", "Reset"], "es": ["Riesgos y controles de TI", "¿Cuánto riesgo queda?", "Elige una respuesta y ajusta la probabilidad para que la pérdida esperada no supere el límite.", "Práctica sin conexión", "4 áreas", "12 casos", "24 pasos", "Probar un caso", "Responsable del riesgo", "Límite de pérdida", "Busca la mayor probabilidad que mantenga la pérdida esperada en 12 puntos o menos.", "Probabilidad", "Impacto", "Pérdida esperada", "Dentro del límite", "Por encima del límite", "Justo en el límite", "Correcto", "Inténtalo de nuevo", "Progreso diario y repaso", "Consulta tus respuestas por día, repasa errores y retoma la práctica.", "Ayuda", "Privacidad", "Práctica independiente, sin afiliación con ISACA.", "En desarrollo", "Reiniciar"], "ja": ["ITリスクと統制の選択", "リスクはどれだけ残る？", "対応を選び、予想損失が上限を超えないように発生確率を調整しましょう。", "オフライン学習", "4分野", "12事例", "24ステップ", "事例を試す", "リスク所有者", "損失の上限", "予想損失が12ポイント以下になる最大の発生確率を探しましょう。", "発生確率", "影響度", "予想損失", "上限以内", "上限超過", "ちょうど上限です", "正解", "もう一度", "毎日の記録と復習", "日別の解答数を確認し、間違えた問題を復習して、続きから再開できます。", "サポート", "プライバシー", "ISACA非公認の独立した学習アプリです。", "開発中", "リセット"]},brief={"domain": 1, "probability": 40, "loss": 80, "limit": 12, "correct": 1, "content": {"en": {"title": "Who decides?", "prompt": "A service exceeds tolerance. Who can accept the remaining exposure within delegated authority?", "choices": ["Internal audit", "The business risk owner", "The control tester"], "note": "The owner is accountable for the outcome. Audit provides independent assurance."}, "es": {"title": "¿Quién decide?", "prompt": "Un servicio supera la tolerancia. ¿Quién puede aceptar el riesgo restante dentro de su autoridad delegada?", "choices": ["Auditoría interna", "El responsable del riesgo de negocio", "Quien prueba el control"], "note": "El responsable responde por el resultado. Auditoría ofrece una evaluación independiente."}, "ja": {"title": "誰が決める？", "prompt": "サービスが許容範囲を超えた。委任された権限の範囲で残存リスクを受容できるのは誰か。", "choices": ["内部監査担当者", "事業のリスク所有者", "統制のテスト担当者"], "note": "結果に責任を持つのはリスク所有者。監査は独立した評価を行う。"}}},get=id=>document.getElementById(id)
+const language=get('lang'),rate=get('rate')
+let answer=-1
+function calculate(){
+ const n=Number(rate.value),v=n*brief.loss/100,s=strings[language.value]
+ get('pct').textContent=n+'%'
+ get('loss').textContent=v
+ get('bar').style.width=n/brief.probability*100+'%'
+ get('bar').style.background=v>brief.limit?'#ff974a':'#6be8c3'
+ get('verdict').textContent=s[v===brief.limit?16:v>brief.limit?15:14]
+ rate.setAttribute('aria-valuetext',n+'%')
+}
+function show(){
+ const lang=language.value,s=strings[lang],q=brief.content[lang]
+ document.documentElement.lang=lang
+ document.title='CRISC | '+s[0]
+ document.querySelectorAll('[data-k]').forEach(n=>n.textContent=s[n.dataset.k])
+ get('prompt').textContent=q.prompt
+ get('independent').textContent=s[23]
+ get('choices').replaceChildren(...q.choices.map((text,i)=>{
+  const b=document.createElement('button')
+  b.textContent=text
+  b.onclick=()=>{answer=i;feedback()}
+  return b
+ }))
+ feedback();calculate()
+}
+function feedback(){
+ const s=strings[language.value],q=brief.content[language.value],ok=answer===brief.correct
+ Array.from(get('choices').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===answer)))
+ get('note').className=ok?'':'retry'
+ get('note').textContent=answer<0?'':ok?s[17]+' · '+q.note:s[18]
+}
+language.onchange=show
+get('reset').onclick=()=>{rate.value=25;answer=-1;feedback();calculate()}
+rate.oninput=calculate
+const initial=navigator.language.slice(0,2)
+language.value=strings[initial]?initial:'en'
+show()
+</script></html>
