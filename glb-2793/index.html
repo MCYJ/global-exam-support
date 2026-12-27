@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>300-440 ENCC | RushLabs</title>
+<meta name="description" content="Compare four cloud link bids. Practice 36 offline cloud design cases for 300-440 ENCC in English and Japanese.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{width:min(1120px,90%);margin:auto;background:radial-gradient(ellipse at top right,#433b87,transparent 70%),#17162b;color:#fbfaff;font:17px/1.54 system-ui,sans-serif}header,nav,footer,.row{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header,footer{padding:26px 0}header{border-bottom:1px solid #277692}img{border-radius:14px}a{color:#85ceff;text-underline-offset:5px}
+button{font:inherit;font-weight:700;color:inherit;border:1px solid #8684cd;background:none;cursor:pointer;border-radius:14px;padding:10px 14px;min-height:48px}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:9vh 0}
+h1{font-size:clamp(2rem,5.5vw,4.4rem);line-height:1.05;letter-spacing:-.04em;margin:22px 0;text-wrap:balance}p{max-width:44ch;color:#c3eee3}strong{color:#aef7c4}h2{font-size:1.35rem;margin:10px 0;text-wrap:balance}
+section{background:#302c50;border:1px solid #66609d;border-radius:28px;padding:clamp(14px,3vw,30px);box-shadow:0 25px 70px #10082288}
+.map{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}
+.map button{display:flex;gap:3px;padding:5px;border:2px solid transparent}
+.track{height:13px;background:#15142a;border-radius:14px;overflow:hidden;margin:7px 0 16px}
+.track i{display:block;height:100%;background:#85ceff;border-radius:14px}
+.track:nth-of-type(4) i{background:#aef7c4}
+.map button{background:#211f3d;justify-content:center}
+.map button[aria-pressed=true]{background:#aef7c4;color:#082134}
+.map button[aria-pressed=true],button:focus-visible{border-color:white;outline-offset:3px}output{display:block;min-height:4em;color:#aef7c4}footer{border-top:1px solid #277692;color:#d2c3ec;font-size:.9rem}
+@media(max-width:820px){main{grid-template-columns:1fr;gap:22px;padding:30px 0}header,nav{gap:12px}section{max-width:540px}h1{font-size:clamp(2rem,10vw,3.6rem)}}
+</style></head>
+<body>
+<header><div class="row"><img width="48" height="48" src="icon.png" alt=""><b>RushLabs</b></div>
+<nav><a href="../support.html?app=glb-2793" data-ja="サポート">Support</a><a href="../privacy.html?app=glb-2793" data-ja="プライバシー">Privacy</a><button id="lang">日本語</button></nav></header>
+<main><article><strong data-ja="オフライン演習 · iPhone と iPad">Offline practice · iPhone and iPad</strong>
+<h1>300-440 ENCC</h1>
+<p data-ja="クラウド接続の回線設計を学びましょう。">Practice cloud link design for Designing and Implementing Secure Cloud Connectivity.</p>
+<p data-ja="全3章36問。ピーク時の余力、予備回線の速度、月間の停止時間を比較。図と式で復習し、7日間の記録を確認できます。">Explore 36 cases across three chapters. Compare peak load, backup capacity and monthly downtime. Review the math with diagrams and track seven days of practice.</p>
+<strong data-ja="英語・日本語対応 · アカウント不要">English and Japanese · No account needed</strong></article>
+<section><strong data-ja="ピーク時の負荷 · 体験問題">Try it · Peak traffic</strong>
+<h2 data-ja="80 Mbps を確保できる最安の案は？">Which bid delivers 80 Mbps at the lowest cost?</h2>
+<p data-ja="月額と空き容量を比較しましょう。">Compare monthly price and spare capacity.</p>
+<div class="line"><b>A · $170</b><b>74 Mbps</b></div><div class="track"><i style="width:74%"></i></div>
+<div class="line"><b>B · $210</b><b>80 Mbps</b></div><div class="track"><i style="width:80%"></i></div>
+<div class="line"><b>C · $190</b><b>73 Mbps</b></div><div class="track"><i style="width:73%"></i></div>
+<div class="line"><b>D · $250</b><b>84 Mbps</b></div><div class="track"><i style="width:84%"></i></div>
+<div class="map"><button>A</button><button>B</button><button>C</button><button>D</button></div>
+<output aria-live="polite"></output></section></main>
+<footer><span>RushLabs · 2026</span><span data-ja="Cisco とは提携していません。">Independent of Cisco.</span></footer>
+
+<script>
+let jp=navigator.language.startsWith('ja'),pick=-1
+const button=document.querySelector('#lang'),pairs=[...document.querySelectorAll('.map button')]
+const words=[...document.querySelectorAll('[data-ja]')].map(el=>[el,el.textContent])
+function render(){
+ document.documentElement.lang=jp?'ja':'en'
+ button.textContent=jp?'English':'日本語'
+ words.forEach(([el,en])=>el.textContent=jp?el.dataset.ja:en)
+ pairs.forEach((p,i)=>{
+  p.setAttribute('aria-pressed',String(pick===i))
+ })
+ const feedback=jp?['74 Mbps では 6 Mbps 不足します。','正解！ B は月額210ドルで必要な速度を確保できます。','73 Mbps では 7 Mbps 不足します。','速度は十分ですが、B より月額40ドル高くなります。']:['A falls short by 6 Mbps.','Correct! B covers demand for $210 per month.','C falls short by 7 Mbps.','D meets demand but costs $40 more than B.']
+ document.querySelector('output').textContent=feedback[pick]||''
+}
+button.onclick=()=>{jp=!jp;render()}
+pairs.forEach((p,i)=>p.onclick=()=>{pick=i;render()})
+render()
+</script></body></html>

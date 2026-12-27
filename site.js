@@ -1903,6 +1903,13 @@
       "en": "Tap a count for a hint. Find the free slots first, then the part of the request that will not fit. For two groups, subtract their overlap once.",
       "ja": "数字をタップするとヒントが出ます。空き枠を求めてから、追加できない数を選びます。2つのグループで重複する人数は1回だけ引きます。"
     }
+  ],
+  "glb-2793": [
+    "300-440 ENCC",
+    {
+      "en": "Tap a bid to inspect its margin. Choose the cheapest qualifying bid and its remaining capacity or time.",
+      "ja": "案をタップして余力を確認します。条件を満たす最安の案と、残りの速度または時間を選びます。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
