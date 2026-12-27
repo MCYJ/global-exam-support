@@ -1696,6 +1696,18 @@
       "en": "Read A from left to right. The solid line represents low B and the dashed line represents high B. Select one number and tap Check value to inspect the calculation.",
       "zh-Hans": "从左到右读取 A 的水平。实线代表 B 的低水平，虚线代表高水平。选择数值后轻点“核对数值”查看计算步骤。"
     }
+  ],
+  "glb-2922": [
+    "Sustainable Investing Cert.",
+    {
+      "en": "Drag the two limits to see which firms qualify. Choose a chapter and select all companies that meet its rule. Check screen compares your choices with the threshold. Retry mistakes keeps missed cases."
+    }
+  ],
+  "glb-2923": [
+    "Investment Foundations Cert.",
+    {
+      "en": "Adjust the price limit to see which levels fill. Pick a chapter, choose an answer and tap Check answer to see the trade at each price. Retry mistakes reopens missed orders."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
