@@ -1803,6 +1803,12 @@
     {
       "en": "Read the recipient’s task and tap a field to send it. Tap again to lock it. Check selection shows missing and extra fields. Open Retry mistakes on Privacy routes to revisit a case."
     }
+  ],
+  "glb-2825": [
+    "ISSEP Requirements Prep",
+    {
+      "en": "Open a chapter in Trace lab and tap Start round. Choose a design and one observation, then tap Check links. Green checks identify the matching choices. Repair links opens cases with a missed connection. Tap a day to see its case count."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
