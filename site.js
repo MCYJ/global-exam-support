@@ -1889,6 +1889,13 @@
       "en": "Tap a pair to read its address range. Subtract four reserved addresses from a primary range. For redundant links, disconnect one before comparing capacity with peak demand.",
       "ja": "ペアをタップして範囲を確認します。プライマリ範囲では予約済みの4個を引きます。回線を1本切断し、残りの容量とピークを比較しましょう。"
     }
+  ],
+  "glb-2844": [
+    "Cloud Security Engineer",
+    {
+      "en": "Tap a project to inspect its folder. Switch between Before and After. A key on either the project or its folder grants access. Count each project only once.",
+      "ja": "プロジェクトをタップして親フォルダを確認し、変更前後を切り替えます。自身か親に鍵があれば閲覧できます。重複は1回だけ数えます。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
