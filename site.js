@@ -1640,11 +1640,47 @@
     {
       "en": "Choose a chapter and write an answer. Review draft keeps your first version. Check the points you addressed, revise your answer and compare both versions. Finish review records your practice."
     }
+  ],
+  "glb-2870": [
+    "PfMP Portfolio Management",
+    {
+      "en": "Pick two projects. Keep cost and risk within their limits and maximize total impact. Check pair explains your mix. Board update opens a follow-up question."
+    }
+  ],
+  "glb-2872": [
+    "Professional Scrum Master I",
+    {
+      "en": "Tap a stage on Sprint map. Choose Accountabilities and start a round. Pick the person responsible and tap Check answer. Use Retry misses to revisit difficult decisions.",
+      "ja": "スプリントマップで各イベントを確認。「責任」から開始し、担当者を選んで「答え合わせ」をタップ。間違えた問題は「復習」から再挑戦できます。",
+      "zh-Hans": "轻点路线图查看事件。选择职责并开始练习，选出负责的人后点核对答案。可以在重练错题中再次作答。"
+    }
+  ],
+  "glb-2873": [
+    "Professional Scrum Master II",
+    {
+      "en": "Select a chapter and open a case. Choose an intervention, then the evidence that best tests it. Case review explains both decisions. The amber marks identify cases you can repeat in Revisit cases.",
+      "zh-Hans": "选择章节并打开案例。先选辅导行动，再选择最能检验效果的证据。案例复盘会解释两次选择。橙色标记的案例可以在重练案例中再次练习。"
+    }
+  ],
+  "glb-2884": [
+    "ASQ CQE Quality Engineer",
+    {
+      "en": "Move the mean or change the spread. See how Cp and Cpk react as the normal curve approaches a specification limit. Review the calculation after each answer, retry mistakes and track daily practice over seven days. Switch among eight languages and work offline.",
+      "de": "Verschiebe den Mittelwert oder ändere die Streuung. Verfolge, wie sich Cp und Cpk verändern, wenn die Normalverteilung eine Spezifikationsgrenze erreicht. Prüfe den Rechenweg nach jeder Antwort, wiederhole Fehler und sieh dir deine letzten sieben Lerntage an. In acht Sprachen offline nutzbar.",
+      "es": "Mueve la media o cambia la dispersión. Observa qué ocurre con Cp y Cpk cuando la curva normal se acerca a un límite de especificación. Revisa los cálculos después de cada respuesta, repite los errores y consulta tu actividad de los últimos siete días. Practica sin conexión en ocho idiomas.",
+      "pl": "Przesuń średnią lub zmień rozrzut i obserwuj, jak zmieniają się Cp i Cpk, gdy krzywa rozkładu normalnego zbliża się do granicy specyfikacji. Sprawdź obliczenia po każdej odpowiedzi. Powtórz błędne zadania i zobacz aktywność z ostatnich siedmiu dni. Ucz się offline w ośmiu językach.",
+      "cs": "Posuňte průměr nebo změňte šířku křivky. Sledujte, jak se mění Cp a Cpk, když se křivka normálního rozdělení blíží k mezi specifikace. Po každé odpovědi si ověřte výpočet, zopakujte chybné úlohy a prohlédněte si aktivitu za posledních sedm dní. Procvičujte offline v osmi jazycích.",
+      "sk": "Posuňte priemer alebo zmeňte šírku krivky. Sledujte, ako sa menia Cp a Cpk, keď sa krivka normálneho rozdelenia blíži k medzi špecifikácie. Po každej odpovedi si overte výpočet, zopakujte chybné úlohy a prezrite si aktivitu za posledných sedem dní. Cvičte offline v ôsmich jazykoch.",
+      "zh-Hans": "调整均值或标准差，观察正态分布曲线接近规格限时 Cp 和 Cpk 如何变化。 每次作答后查看计算步骤，重练错题，回顾最近七天的答题记录。支持八种语言，可离线练习。",
+      "ko": "평균과 표준편차를 움직여 보세요. 정규분포 곡선이 규격 한계에 가까워질 때 Cp와 Cpk가 어떻게 달라지는지 확인할 수 있습니다. 답을 고르면 계산 과정을 볼 수 있습니다. 틀린 문제를 다시 풀고 최근 7일의 풀이 기록을 확인하세요. 8개 언어로 오프라인에서 학습할 수 있습니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
       const [name, tips] = paid[app];
       const labels = {
+        cs: ["Začínáme","Placená verze pro iOS nevyžaduje přihlášení ani další nákupy. Pro opětovné stažení použijte účet Apple, přes který jste aplikaci zakoupili.","Další verze"],
+        pl: ["Pierwsze kroki","Płatna wersja na iOS nie wymaga logowania ani dodatkowych zakupów. Aby pobrać ją ponownie, użyj konta Apple użytego przy zakupie.","Inne wersje"],
         it: ["Come iniziare", "La versione iOS a pagamento non richiede accesso né altri acquisti. Per scaricarla di nuovo usa lo stesso Apple Account.", "Altre versioni"],
         nl: ["Aan de slag", "De betaalde iOS-versie werkt zonder account of extra aankopen. Download opnieuw met het Apple Account van de aankoop.", "Andere versies"],
         el: ["Πρώτα βήματα", "Η έκδοση iOS επί πληρωμή δεν απαιτεί σύνδεση ή επιπλέον αγορές. Για νέα λήψη χρησιμοποιήστε τον λογαριασμό Apple της αγοράς.", "Άλλες εκδόσεις"],
