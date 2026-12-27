@@ -1969,6 +1969,15 @@
       "fr": "A est un forfait, B facture chaque unité, C inclut un quota et D réduit le prix au-delà du seuil. Reprenez les paliers chaque mois. Ajoutez les frais initiaux une seule fois.",
       "pt": "A é fixo, B cobra por unidade, C inclui uma franquia e D reduz o preço acima de um limite. Reinicie as faixas todo mês. Some a taxa de adesão só uma vez."
     }
+  ],
+  "glb-2837": [
+    "Associate Cloud Engineer",
+    {
+      "en": "Use 600 mCPU per vCPU. For requests, tap the two bars and divide the larger average by 60% of the limit. Round each signal up before comparing them.",
+      "ja": "1 vCPU あたり600 mCPUで計算します。棒をタップして平均を比べ、大きい方を上限の60%で割ります。各指標を切り上げてから比較します。",
+      "es": "Usa 600 mCPU por vCPU. Toca las barras y divide la media mayor por el 60 % del límite. Redondea cada señal hacia arriba antes de compararlas.",
+      "pt": "Use 600 mCPU por vCPU. Toque nas barras e divida a maior média por 60% do limite. Arredonde cada sinal para cima antes de comparar."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
