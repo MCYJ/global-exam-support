@@ -1852,6 +1852,12 @@
       "en": "Read the DSCP row in the exercise policy and match its UP to the queue key. Divide payload bits by Mbps to obtain microseconds. Add all client times for Direct and compare with one Group transmission.",
       "ja": "演習の設定表で DSCP に対応する UP を探し、キューを選びます。ビット数を Mbps で割ると送信時間は µs になります。個別送信の合計時間を一斉送信1回の時間と比べましょう。"
     }
+  ],
+  "glb-2834": [
+    "Cloud Fundamentals",
+    {
+      "en": "Choose a chapter and try the preview before tapping Start chapter. Count overlapping outages once and remove maintenance time. Check answer shows the calculation. Reopen a chapter to retry missed cases first."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
