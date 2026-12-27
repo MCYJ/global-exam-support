@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISSAP Access Architecture | RushLabs</title>
+<meta name="description" content="Study ISSAP identity and access architecture through 36 offline role maps. Try a least privilege case.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{background:#fcf4ec;color:#282733;margin:0;font:17px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+header,main,footer{margin:auto;width:min(92%,1120px)}
+header,nav,.logo,footer{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:24px 0;font-size:15px}
+header{border-bottom:1px solid #c8d2bf;font-weight:650}.logo{gap:9px;font-size:17px}img{border-radius:10px;width:40px}
+a{color:#932d17;text-underline-offset:4px}
+h1,h2,p,h3{margin:0}h1,h2,h3{font-family:Georgia,serif;line-height:1.06;letter-spacing:-.032em}
+h1{font-size:clamp(45px,5.6vw,82px);margin:12px 0 24px}h2{font-size:clamp(26px,3vw,39px);margin:8px 0 16px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding:46px 0}
+.lead{font-size:21px;max-width:415px}.label{font:700 14px/1.4 ui-monospace,monospace;letter-spacing:.055em;text-transform:uppercase}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.chips span{padding:7px 12px;border-radius:12px;font-size:14px;font-weight:600;background:#b8f3d9}
+.demo{padding:clamp(17px,3.5vw,38px);border-radius:28px;background:#282733;color:white;box-shadow:0 24px 40px -30px #282733}.demo .label{color:#ffbd81}
+.roles{display:grid;gap:8px;margin:20px 0}
+button{font:inherit;text-align:left;padding:10px;color:#282733;background:white;border:0;border-radius:14px;cursor:pointer;display:flex;align-items:center;gap:12px}
+button b{display:grid;place-items:center;width:32px;height:32px;background:#ffc486;border-radius:50%}
+button:focus-visible{outline:3px solid #ffc89e;outline-offset:2px}button[aria-pressed=true]{background:#b8f3d9}
+button[aria-pressed=true] b{background:#932d17;color:white}button[aria-pressed=true]::after{content:"✓";margin-left:auto}
+.rights{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 12px}
+.rights span{font-size:15px;border:1px solid #898292;border-radius:10px;padding:8px;text-align:center}
+.rights .on{color:#252433;background:#b8f3d9;border-color:transparent;font-weight:700}.rights .on::before{content:"✓ "}
+.rights .on.extra{background:#ffc486}
+output{display:block;min-height:3.5em;color:#b8f3d9;font-weight:600}
+@media(max-width:420px){h1{font-size:38px}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cards article{background:white;border-radius:22px;padding:24px}.cards h3{margin:10px 0 12px;font-size:26px}.cards .label{color:#0d6155}
+@media(max-width:770px){.hero,.cards{grid-template-columns:1fr;gap:16px}.hero{padding:26px 0}.lead{font-size:18px}header{gap:8px;font-size:14px}nav{gap:10px}table{font-size:14px}.demo{border-radius:18px}}
+</style></head>
+<body>
+<header><div class="logo"><img src="icon.png" alt="">RushLabs</div><nav><a href="../support.html?app=glb-2824">Support</a><a href="../privacy.html?app=glb-2824">Privacy</a></nav></header>
+<main>
+<section class="hero">
+<div><p class="label">Identity and access</p>
+<h1>ISSAP Access Architecture</h1>
+<p class="lead">Give a person the rights they need. See what each role adds and which duties must stay separate.</p>
+<div class="chips"><span>36 offline role maps</span><span>Daily progress</span><span>No account</span></div></div>
+<section class="demo" aria-labelledby="task">
+<p class="label">Try a case · Travel claims</p>
+<h2 id="task">Can you grant just three rights?</h2>
+<p>Select the fewest roles that give View, Draft and Pay without Approve.</p>
+<div class="roles">
+<button aria-pressed="false"><b>A</b>View</button>
+<button aria-pressed="false"><b>B</b>View · Draft</button>
+<button aria-pressed="false"><b>C</b>View · Approve</button>
+<button aria-pressed="false"><b>D</b>Pay</button>
+</div>
+<p class="label">↓ Combined rights</p>
+<div class="rights"><span>View</span><span>Draft</span><span class="extra">Approve</span><span>Pay</span></div>
+<output aria-live="polite">Select a role to begin.</output>
+</section></section>
+<section class="cards" aria-label="Chapters">
+<article><p class="label">01 · 12 cases</p><h3>Least privilege</h3><p>Grant the exact set of rights a person needs.</p></article>
+<article><p class="label">02 · 12 cases</p><h3>Separate duties</h3><p>Spot roles that combine conflicting duties.</p></article>
+<article><p class="label">03 · 12 cases</p><h3>After revocation</h3><p>Trace the rights that survive a role change.</p></article>
+</section></main>
+<footer><p>Independent practice. Not affiliated with ISC2.</p><a href="https://www.isc2.org/certifications/issap/issap-certification-exam-outline">Official exam outline ↗</a></footer>
+<script>
+const active=new Set()
+const rights=[...document.querySelectorAll('.rights span')]
+const buttons=[...document.querySelectorAll('button')]
+buttons.forEach((button,i)=>button.onclick=()=>{
+ if(active.has(i))active.delete(i)
+ else active.add(i)
+ button.setAttribute('aria-pressed',String(active.has(i)))
+ const grants=new Set([...active].flatMap(k=>buttons[k].lastChild.textContent.split(' · ')))
+ for(const r of rights)r.classList.toggle('on',grants.has(r.textContent))
+ const missing=['View','Draft','Pay'].filter(r=>!grants.has(r))
+ document.querySelector('output').textContent=!active.size?'Select a role to begin.':
+   grants.has('Approve')?'Extra access: C grants Approve. Remove C.':
+   missing.length?'Still needed: '+missing.join(', ')+'.':
+   active.size>2?'All three rights are present. Remove the redundant role.':
+   'Correct. B gives View and Draft. D adds Pay. Neither grants Approve.'
+})
+</script></body></html>

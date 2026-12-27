@@ -1833,6 +1833,12 @@
     {
       "en": "Open a chapter and tap a month to flag it. Tap Start chapter to begin scoring. Select every exception or None, then Check answer. A dash means no entry. Missed cases return first."
     }
+  ],
+  "glb-2824": [
+    "ISSAP Access Architecture",
+    {
+      "en": "Pick a chapter and try the preview. Tap Start chapter to score your answers. Combine roles for an exact match, flag conflicting roles or choose the rights that remain. Tap Check answer to see why."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
