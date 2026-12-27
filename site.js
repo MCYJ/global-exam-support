@@ -1656,7 +1656,7 @@
     }
   ],
   "glb-2873": [
-    "Professional Scrum Master II",
+    "PSM II Coaching Cases",
     {
       "en": "Select a chapter and open a case. Choose an intervention, then the evidence that best tests it. Case review explains both decisions. The amber marks identify cases you can repeat in Revisit cases.",
       "zh-Hans": "选择章节并打开案例。先选辅导行动，再选择最能检验效果的证据。案例复盘会解释两次选择。橙色标记的案例可以在重练案例中再次练习。"
