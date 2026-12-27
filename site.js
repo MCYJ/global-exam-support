@@ -1740,6 +1740,57 @@
       "en": "Slide the inflow amount to test the cap. Choose a chapter and tap Check value to see the calculation. Retry mistakes reopens missed cases.",
       "zh-Hans": "拖动流入量滑块，观察上限的影响。选择章节后点击核对数值，查看计算步骤。点击重练错题可再次作答。"
     }
+  ],
+  "glb-2928": [
+    "SCR Climate Risk",
+    {
+      "en": "Compare Total and Per batch. Pick a chapter to calculate emissions change, intensity, a target cap or the cut needed. Use Check answer to see the calculation and Retry mistakes to return to missed cases."
+    }
+  ],
+  "glb-2929": [
+    "RAI Risk and AI",
+    {
+      "en": "Change the alert cutoff to compare false alerts and missed events. Select a chapter to practise counting errors, measuring precision or comparing penalties. Check answer reveals the calculations. Retry mistakes reopens missed cases."
+    }
+  ],
+  "glb-2919": [
+    "CFA Level I Cash Cycle Prep",
+    {
+      "en": "Move the slider to change supplier credit. Choose a chapter to practise the operating cycle, cash gap, peer comparison or payment terms. Check answer shows the calculation. Retry mistakes returns to missed cases."
+    }
+  ],
+  "glb-2920": [
+    "CFA Level II Equity Prep",
+    {
+      "en": "Adjust the return slider to compare the equity charge with earnings per share. Use one issuer brief for four questions. Check answer reveals the calculation and Retry mistakes restores the facts needed for each missed question."
+    }
+  ],
+  "glb-2921": [
+    "CFA Level III Portfolio Prep",
+    {
+      "en": "Slide the equity weight to test the target band. Choose a policy and a case. Select Buy, Hold or Sell and write a reason. Review all three checks, revise your answer and compare drafts. Finish review records progress on this device."
+    }
+  ],
+  "glb-2877": [
+    "PSPO III Product Owner",
+    {
+      "en": "Tap a chart row to inspect the change. Write your first call and reveal the next fact. Decide whether to keep or change your recommendation, select a review point and update your answer."
+    }
+  ],
+  "glb-2875": [
+    "PSPO I Scrum Product Owner",
+    {
+      "en": "Change the goal in Value lab and tap an idea to compare its estimate. Start a chapter, check your answer and open Retry misses to revisit errors.",
+      "ja": "価値ラボで目標を切り替え、案をタップして効果の予測を比較します。章を選んで解答し、間違えた問題は復習からやり直せます。",
+      "zh-Hans": "在价值实验室中切换目标，轻点方案对比预期效果。选择章节并核对答案，在重练错题中再次挑战。"
+    }
+  ],
+  "glb-2895": [
+    "ASQ CSSGB Six Sigma Green Belt",
+    {
+      "en": "Move a slider to change the yield at one stage. Open a chapter, choose a value and tap Check metric. Retry mistakes keeps the cases you missed.",
+      "zh-Hans": "拖动滑块调整各阶段通过率。选择章节和答案，轻点“核对结果”查看计算过程。在“重练错题”中复习。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
