@@ -1839,6 +1839,12 @@
     {
       "en": "Pick a chapter and try the preview. Tap Start chapter to score your answers. Combine roles for an exact match, flag conflicting roles or choose the rights that remain. Tap Check answer to see why."
     }
+  ],
+  "glb-2779": [
+    "200-201 CCNACBR",
+    {
+      "en": "Choose a chapter and try a row in the preview. Start chapter saves attempts on this device. An alert on a benign event is a false positive. A missed incident is a false negative. Review missed cases first when you reopen a chapter."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {

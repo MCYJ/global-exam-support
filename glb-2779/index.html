@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>200-201 CCNACBR | RushLabs</title>
+<meta name="description" content="Try a CCNACBR alert classification exercise. Practice monitoring and incident analysis with 36 offline cases.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(1120px,92%);background:#eff3ff;color:#0e2140;font:17px/1.45 system-ui,sans-serif}
+header,footer,nav,.brand,.labels,button{display:flex;align-items:center;justify-content:space-between;gap:15px}
+header,footer{padding:23px 0;flex-wrap:wrap}a{color:#253fb0;font-weight:650;text-underline-offset:4px}
+.brand{font-weight:820}.brand img{width:44px;border-radius:13px}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:36px 0}
+h1{font-size:clamp(42px,7vw,86px);line-height:.98;letter-spacing:-.052em;margin:12px 0 22px}
+h2{font-size:clamp(22px,4vw,32px);line-height:1.1;margin:14px 0}
+.kicker,.labels{font:bold 13px/1.4 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase}
+.kicker{color:#253fb0}article{background:#0e2140;color:#fff;border-radius:28px;padding:clamp(16px,3vw,36px);box-shadow:0 18px 42px #142f7921}
+article .kicker,.labels{color:#78efe9}button{width:100%;font:inherit;font-weight:600;text-align:left;background:#22395b;color:white;border:2px solid transparent;min-height:48px;border-radius:12px;margin:7px 0;padding:8px 13px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #ec7f20;outline-offset:2px}
+button[aria-pressed=true]{background:#78efe9;color:#0e2140}
+button b{display:inline-block;width:32px}button[aria-pressed=true] b:before{content:"✓ "}
+#check{background:#ffcd65;color:#0e2140;justify-content:center;margin-top:17px;border-radius:50px}
+#feedback{display:block;min-height:3em;margin-top:15px;font-size:16px}
+ol{padding:0;list-style:none;display:grid;gap:9px;margin-top:32px}
+li{display:flex;align-items:center;gap:12px;background:#fff;padding:14px;border-radius:13px;font-weight:640}
+li b{color:#253fb0}footer{border-top:1px solid #bdccea;font-size:14px}
+@media(max-width:760px){main{grid-template-columns:1fr;gap:16px;padding:18px 0}header{font-size:15px}.brand,nav{gap:10px}ol{margin:15px 0}}
+</style></head>
+<body>
+<header><div class="brand"><img src="icon.png" alt="">RushLabs</div><nav><a href="../support.html?app=glb-2779">Support</a><a href="../privacy.html?app=glb-2779">Privacy</a></nav></header>
+<main>
+<section><div class="kicker">Alert lab · Security monitoring</div>
+<h1>200-201<br>CCNACBR</h1>
+<h2>Would you trust the alert?</h2>
+<p>Compare what the monitor reported with what the reviewer found. Practice 36 cases offline and track your attempts by day.</p>
+<ol><li><b>01</b> Read the signals</li><li><b>02</b> Rebuild the counts</li><li><b>03</b> Compare policies</li></ol>
+<p>Exam guide · 120 minutes · English<br>Practice focus · v1.2, section 4.2</p></section>
+<article aria-labelledby="task">
+<div class="kicker">Try a case · Night shift</div>
+<h2 id="task">Find all false positives.</h2>
+<p>Select every event where an alert fired but the final review found no incident.</p>
+<div class="labels"><span>Event</span><span>Final review</span></div>
+<div id="events">
+<button aria-pressed="false"><span><b>A</b>Quiet</span><span>Benign</span></button>
+<button aria-pressed="false"><span><b>B</b>Alert</span><span>Benign</span></button>
+<button aria-pressed="false"><span><b>C</b>Alert</span><span>Benign</span></button>
+<button aria-pressed="false"><span><b>D</b>Quiet</span><span>Incident</span></button>
+<button aria-pressed="false"><span><b>E</b>Alert</span><span>Incident</span></button>
+<button aria-pressed="false"><span><b>F</b>Alert</span><span>Benign</span></button>
+</div>
+<button id="check">Check answer</button>
+<output id="feedback" aria-live="polite"></output>
+</article>
+</main>
+<footer><span>Independent practice. Not affiliated with Cisco.</span><a href="https://learningcontent.cisco.com/documents/marketing/exam-topics/200-201-CCNACBR-v1.2_02July2025.pdf#page=4">Official exam outline ↗</a></footer>
+<script>
+const selected=new Set()
+const message=document.getElementById('feedback')
+const rows=[...document.querySelectorAll('#events button')]
+rows.forEach((button,i)=>button.onclick=()=>{
+ if(selected.has(i))selected.delete(i)
+ else selected.add(i)
+ button.setAttribute('aria-pressed',String(selected.has(i)))
+ message.textContent=''
+})
+document.getElementById('check').onclick=()=>{
+ const wrong=[0,3,4].find(i=>selected.has(i))
+ if(wrong!==undefined)message.textContent=['A stayed quiet on a benign event. That is a true negative.','','','D missed a real incident. That is a false negative.','E caught a real incident. That is a true positive.'][wrong]
+ else if(selected.size<3)message.textContent='Look again for alerts paired with benign events.'
+ else message.textContent='Correct. B, C and F all raised alerts on benign events.'
+}
+</script></body></html>
