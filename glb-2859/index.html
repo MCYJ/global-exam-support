@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terraform Associate 004 | RushLabs</title>
+<meta name="description" content="Practice Terraform plan summaries and state changes in 36 offline cases.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(1120px,92%);background:#f2f0ff;color:#1c1f38;font:17px/1.45 system-ui,sans-serif}
+header,footer,nav,.brand,.labels,button{display:flex;align-items:center;justify-content:space-between;gap:15px}
+header,footer{padding:23px 0;flex-wrap:wrap}a{color:#4a33ad;font-weight:650;text-underline-offset:4px}
+.brand{font-weight:820}.brand img{width:44px;border-radius:13px}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:36px 0}
+h1{font-size:clamp(28px,5.9vw,66px);line-height:.98;letter-spacing:-.052em;margin:12px 0 22px}
+h2{font-size:clamp(22px,4vw,32px);line-height:1.1;margin:14px 0}
+.kicker,.labels{font:bold 13px/1.4 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase}
+.kicker{color:#4a33ad}article{background:#1c1f38;color:#fff;border-radius:28px;padding:clamp(16px,3vw,36px);box-shadow:0 18px 42px #142f7921}
+article .kicker,.labels{color:#8cf5ca}button{width:100%;font:inherit;font-weight:600;text-align:left;background:#35325b;color:white;border:2px solid transparent;min-height:48px;border-radius:12px;margin:7px 0;padding:8px 13px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #ec7f20;outline-offset:2px}
+button[aria-pressed=true]{background:#8cf5ca;color:#1c1f38}
+#feedback{display:block;min-height:3em;margin-top:15px;font-size:16px}
+ol{padding:0;list-style:none;display:grid;gap:9px;margin-top:32px}
+li{display:flex;align-items:center;gap:12px;background:#fff;padding:14px;border-radius:13px;font-weight:640}
+li b{color:#4a33ad}footer{border-top:1px solid #bdccea;font-size:14px}
+@media(max-width:880px){main{grid-template-columns:1fr;gap:16px;padding:18px 0}header{font-size:15px}.brand,nav{gap:10px}ol{margin:15px 0}}
+</style></head>
+<body>
+<header><div class="brand"><img src="icon.png" alt="">RushLabs</div><nav><a href="../support.html?app=glb-2859">Support</a><a href="../privacy.html?app=glb-2859">Privacy</a></nav></header>
+<main>
+<section><div class="kicker">Change lab · Infrastructure as code</div>
+<h1>Terraform<br>Associate 004</h1>
+<h2>What changes after a move?</h2>
+<p>Read plan summaries, track state changes and locate resource instances in 36 offline cases. Daily practice stays on your device.</p>
+<ol><li><b>01</b> Read a plan</li><li><b>02</b> Track state</li><li><b>03</b> Build an address</li></ol>
+<p>Exam guide · 60 minutes · English<br>Multiple choice · Terraform 1.12</p></section>
+<article aria-labelledby="case">
+<div class="kicker">Try a case · Rename a pool</div>
+<h2 id="case">terraform state mv</h2>
+<p>A pool is renamed in configuration. The team moves its state binding to the new address. Select two outcomes.</p>
+<button aria-pressed="false">A<span>New address tracked</span></button>
+<button aria-pressed="false">B<span>Pool recreated</span></button>
+<button aria-pressed="false">C<span>Same remote ID</span></button>
+<button aria-pressed="false">D<span>Old binding retained</span></button>
+<button id="check" style="justify-content:center;background:#ffcd65;color:#1c1f38;margin-top:18px">Check answer</button>
+<output id="feedback" aria-live="polite"></output>
+</article>
+</main>
+<footer><span>Independent practice. Not affiliated with HashiCorp.</span><a href="https://developer.hashicorp.com/certifications/terraform-associate">Official exam guide ↗</a></footer>
+<script>
+const buttons=document.querySelectorAll('button[aria-pressed]')
+const feedback=document.getElementById('feedback')
+const selected=new Set()
+buttons.forEach((button,i)=>button.onclick=()=>{
+ if(selected.has(i))selected.delete(i)
+ else selected.add(i)
+ button.setAttribute('aria-pressed',String(selected.has(i)))
+ feedback.textContent=''
+})
+document.getElementById('check').onclick=()=>{
+ feedback.textContent=selected.size!==2?'Choose two outcomes.':selected.has(0)&&selected.has(2)?'Correct. The address changes and the remote ID stays the same.':'Check the binding. The move keeps the existing pool and replaces the old address.'
+}
+</script></body></html>

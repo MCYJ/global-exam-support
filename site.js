@@ -1864,6 +1864,18 @@
     {
       "en": "Choose a chapter and try the preview before tapping Start chapter. In the access grid, a check means yes and a dash means no. Select every qualifying row. In Reduce risk, compare likelihood times impact for controls you can afford."
     }
+  ],
+  "glb-2859": [
+    "Terraform Associate 004",
+    {
+      "en": "In Read a plan, tap R for the replacement rule. In Track state, select two outcomes. In Build an address, follow the module key and resource index. Check answer explains each result."
+    }
+  ],
+  "glb-2853": [
+    "KCSA Kubernetes Security",
+    {
+      "en": "Preview a chapter and tap Start chapter when ready. In Map permissions, match each verb to the namespace in its binding. In policy cases, evaluate the direct requests shown. Check answer explains the result."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
