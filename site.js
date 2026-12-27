@@ -1845,6 +1845,13 @@
     {
       "en": "Choose a chapter and try a row in the preview. Start chapter saves attempts on this device. An alert on a benign event is a false positive. A missed incident is a false negative. Review missed cases first when you reopen a chapter."
     }
+  ],
+  "glb-2786": [
+    "300-120 WLSI",
+    {
+      "en": "Read the DSCP row in the exercise policy and match its UP to the queue key. Divide payload bits by Mbps to obtain microseconds. Add all client times for Direct and compare with one Group transmission.",
+      "ja": "演習の設定表で DSCP に対応する UP を探し、キューを選びます。ビット数を Mbps で割ると送信時間は µs になります。個別送信の合計時間を一斉送信1回の時間と比べましょう。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {

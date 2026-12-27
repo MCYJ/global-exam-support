@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>300-120 WLSI | RushLabs</title>
+<meta name="description" content="Compare wireless delivery paths and practice wireless QoS in 36 offline WLSI exercises.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(1100px,90%);background:#0d1a2e;color:#f5fbff;font:17px/1.5 system-ui,sans-serif}
+header,footer,nav,.brand,.row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header,footer{padding:24px 0;flex-wrap:wrap}header{border-bottom:1px solid #30465c}a{color:#60e3ff;text-underline-offset:4px}
+.brand{font-weight:800}.brand img{width:44px;border-radius:12px}main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%;padding:8vh 0}
+h1{font-size:clamp(34px,5vw,65px);letter-spacing:-.04em;line-height:1.08;margin:12px 0 20px;text-wrap:balance}h2{font-size:24px;margin:10px 0}
+section{padding:clamp(18px,3vw,34px);border-radius:28px;background:#182e47;box-shadow:0 25px 70px #030c1b60}
+strong,output{color:#c9fa62}output{display:block;min-height:3em;font-weight:bold}svg{width:100%;display:block;color:#60e3ff}text{font:600 14px system-ui;fill:#fff;text-anchor:middle}
+button{border:1px solid #59819b;background:#0d1a2e;color:#fff;border-radius:14px;min-height:44px;font:inherit;padding:7px 14px;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:#c9fa62;border-color:#c9fa62;color:#0d1a2e}section button{flex:1;font-weight:bold}
+small,footer{color:#bfcee0;font-size:15px}section .row{margin:14px 0;gap:8px}footer{border-top:1px solid #30465c}
+@media(max-width:780px){main{grid-template-columns:1fr;gap:24px;padding:24px 0}nav{font-size:15px}h1{margin:10px 0}}
+</style>
+</head>
+<body>
+<header><div class="brand"><img src="icon.png" alt="">RushLabs</div><nav><a href="../support.html?app=glb-2786" data-ja="サポート">Support</a><a href="../privacy.html?app=glb-2786" data-ja="プライバシー">Privacy</a><button id="lang">日本語</button></nav></header>
+<main>
+<article>
+<strong data-ja="オフライン演習 • 全36問">OFFLINE LAB • 36 PACKETS</strong>
+<h1>300-120 WLSI</h1>
+<h2 data-ja="無線LANのQoSとマルチキャスト">Wireless QoS and multicast</h2>
+<p data-ja="パケットの優先度を調べ、送信経路を切り替えて端末ごとの所要時間を比べましょう。">Follow one packet from its DSCP marking to a wireless queue. Switch delivery paths and see how each listener changes the total airtime.</p>
+<p data-ja="iPhone・iPadで全3章を学習。章内で間違えた問題に再挑戦し、日々の解答数を確認できます。">Three chapters for iPhone and iPad. Retry missed decisions in the same chapter and check daily attempts on your device.</p>
+<small data-ja="v1.2 出題範囲 2.1 と 3.5 に対応">Practice for v1.2 objectives 2.1 and 3.5</small>
+</article>
+<section>
+<strong data-ja="体験問題 13">TRY PACKET 13</strong>
+<h2 data-ja="どちらが短い？">Which path takes less time?</h2>
+<svg viewBox="0 0 360 155" role="img" aria-label="AP 6 Mbps → 12, 48, 48, 48 Mbps">
+<path d="M180 32 V80 M45 80 H315 M45 80 V108 M135 80 V108 M225 80 V108 M315 80 V108" fill="none" stroke="currentColor" stroke-width="3"/>
+<rect x="96" y="1" width="168" height="38" rx="18" fill="#0d1a2e"/><text x="180" y="25">AP • 6 Mbps</text>
+<g fill="#c9fa62"><circle cx="45" cy="108" r="8"/><circle cx="135" cy="108" r="8"/><circle cx="225" cy="108" r="8"/><circle cx="315" cy="108" r="8"/></g>
+<text x="45" y="140">12 Mbps</text><text x="135" y="140">48 Mbps</text><text x="225" y="140">48 Mbps</text><text x="315" y="140">48 Mbps</text>
+</svg>
+<small data-ja="4,320ビットのペイロードのみ。一斉送信1回と端末別の4回を比較します。">4,320 payload bits. Compare one group frame at 6 Mbps with four individual copies. Ignore overhead.</small>
+<div class="row"><button data-ja="一斉" aria-pressed="false">Group</button><button data-ja="個別" aria-pressed="false">Direct</button><button data-ja="同じ" aria-pressed="false">Tie</button></div>
+<output aria-live="polite"></output>
+</section>
+</main>
+<footer><span data-ja="Ciscoとは提携していない独立した教材です。">Independent practice. Not affiliated with Cisco.</span><a href="https://learningcontent.cisco.com/documents/marketing/exam-topics/300-120-WLSI-v1.2.pdf#page=1" data-ja="公式の出題範囲 ↗">Official exam outline ↗</a></footer>
+<script>
+const labels=document.querySelectorAll('[data-ja]'),toggle=document.querySelector('#lang'),buttons=document.querySelectorAll('section button')
+let ja=navigator.language.startsWith('ja'),choice=-1
+labels.forEach(node=>node.dataset.en=node.textContent)
+function update(){
+ document.documentElement.lang=ja?'ja':'en'
+ labels.forEach(node=>node.textContent=node.dataset[ja?'ja':'en'])
+ toggle.textContent=ja?'English':'日本語'
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===choice)))
+ const first=choice===1?(ja?'正解！':'Correct!'):(ja?'個別送信のほうが短くなります。':'Direct is quicker.')
+ document.querySelector('output').textContent=choice<0?'':first+' '+(ja?'個別 360 + 90 × 3 = 630 µs。一斉 4,320 ÷ 6 = 720 µs。':'Direct: 360 + 90 × 3 = 630 µs. Group: 4,320 ÷ 6 = 720 µs.')
+}
+toggle.onclick=()=>{ja=!ja;update()}
+buttons.forEach((b,i)=>b.onclick=()=>{choice=i;update()})
+update()
+</script>
+</body>
+</html>
