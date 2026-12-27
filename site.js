@@ -1910,6 +1910,16 @@
       "en": "Tap a bid to inspect its margin. Choose the cheapest qualifying bid and its remaining capacity or time.",
       "ja": "案をタップして余力を確認します。条件を満たす最安の案と、残りの速度または時間を選びます。"
     }
+  ],
+  "glb-2818": [
+    "CC Certified in Cybersecurity",
+    {
+      "en": "Select the latest start and earliest end. If a room closes, keep the longer uninterrupted interval.",
+      "ja": "最も遅い開始と最も早い終了を選びます。閉室時間を除き、長い方の時間帯を残します。",
+      "de": "Wähle den spätesten Beginn und das früheste Ende. Bei einer Sperrzeit zählt der längere Abschnitt.",
+      "es": "Elige el inicio más tardío y el final más temprano. Si hay un cierre, conserva el tramo más largo.",
+      "zh-Hans": "选择最晚的开始时间和最早的结束时间。如有闭馆时段，请保留较长的连续时段。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
