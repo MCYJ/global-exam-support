@@ -1959,6 +1959,16 @@
       "ko": "취소 건을 빼고 1부터 셉니다. 첫 위치에서 지정한 간격으로 전표를 눌러 보세요. 그룹마다 다시 세고 선택한 전표 중 승인 누락 건수를 확인하세요.",
       "zh-Hans": "跳过作废凭证，从 1 开始计数。从起始位置按指定间隔点选凭证。每批重新计数，统计样本中缺少审批的凭证。"
     }
+  ],
+  "glb-2836": [
+    "Cloud Digital Leader",
+    {
+      "en": "Compare four monthly offers. A is flat, B bills each unit, C includes a quota and D discounts units above a threshold. Reset tiers each month. Add the setup fee once.",
+      "ja": "Aは定額、Bは従量制、Cは基本枠を超えた分に追加料金、Dは一定量を超えると単価が下がります。月ごとに枠をリセットし、初期費用は一度だけ加算します。",
+      "es": "A es fijo y B cobra por unidad. C incluye una cuota de uso y D rebaja el precio por encima de un umbral. Reinicia los tramos cada mes. Suma el coste inicial una vez.",
+      "fr": "A est un forfait, B facture chaque unité, C inclut un quota et D réduit le prix au-delà du seuil. Reprenez les paliers chaque mois. Ajoutez les frais initiaux une seule fois.",
+      "pt": "A é fixo, B cobra por unidade, C inclui uma franquia e D reduz o preço acima de um limite. Reinicie as faixas todo mês. Some a taxa de adesão só uma vez."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
