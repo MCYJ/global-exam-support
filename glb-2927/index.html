@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FRM Part II · Liquidity coverage ratio lab | RushLabs</title>
+<meta name="description" content="Over 30 days, outflows total 80 million. Inflows count up to 75% of that amount. Compare 16 million in liquid assets with net outflows. All values are in millions.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{background:#edf7ff;color:#0d2b4f;font:17px/1.55 system-ui,sans-serif;margin:0;word-break:keep-all}
+:lang(zh-Hans){word-break:normal}
+main,header,footer{width:min(91%,1120px);margin:auto}
+header,footer,nav,label,.identity,.metric{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:22px 0}
+header{border-bottom:1px solid #0d2b4f30}
+.identity{flex-wrap:nowrap;line-height:1.2;font-size:clamp(1rem,2.3vw,1.35rem)}
+img{border-radius:22%;flex-shrink:0}
+a,summary{color:#1254ad;font-weight:650;text-underline-offset:.22em}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:clamp(30px,7vw,90px) 0}
+small{color:#1254ad;font-size:13px;letter-spacing:.08em;font-weight:760;text-transform:uppercase}
+h1{font:700 clamp(2.25rem,5vw,4.5rem)/1.06 Georgia,serif;letter-spacing:-.034em;margin:18px 0;text-wrap:balance}
+section p{max-width:44ch}
+aside{background:#0d2b4f;color:#fff;border-radius:24px;padding:clamp(17px,3vw,36px);box-shadow:0 20px 44px #0d2b4f21}
+.metric{padding-bottom:20px;border-bottom:1px solid #ffffff38;line-height:1.25}
+output{color:#61e8ef;font-weight:730;font-variant-numeric:tabular-nums}
+#result{font-size:clamp(24px,3vw,36px)}
+#plot{display:grid;gap:12px;margin:24px 0;font-variant-numeric:tabular-nums}
+.row{display:grid;align-items:center;grid-template-columns:4.6em 1fr 6em;gap:8px;font-size:clamp(13px,1.45vw,16px)}
+.row span:last-child{text-align:right}
+.track{background:#ffffff21;border-radius:3px;height:14px;overflow:hidden}
+i{height:100%;display:block;background:#ffffff88}
+.active{color:#61e8ef;font-weight:700}
+.active i{background:currentColor}
+input{display:block;width:100%;height:38px;accent-color:#61e8ef;margin:4px 0;cursor:pointer}
+button{font:inherit;background:transparent;border:1px solid #ffffff80;color:white;border-radius:30px;cursor:pointer;padding:7px 20px;min-height:44px}
+button:hover{background:#ffffff16}
+details{border-top:1px solid #0d2b4f30;padding:20px 0}
+summary{cursor:pointer}
+footer{font-size:15px}
+@media(max-width:790px){main{grid-template-columns:100%;gap:22px}h1{font-size:clamp(32px,8vw,50px)}section p{margin-bottom:0}nav{font-size:15px}}
+</style></head><body>
+<header><strong class="identity"><img src="icon.png" width="52" height="52" alt="">FRM Part II</strong>
+<nav><a lang="zh-Hans" href="zh-Hans.html">简体中文</a><a href="../support.html?app=glb-2927">Support</a></nav></header>
+<main><section><small>Liquidity coverage ratio lab</small><h1>When do inflows stop helping?</h1><p>Over 30 days, outflows total 80 million. Inflows count up to 75% of that amount. Compare 16 million in liquid assets with net outflows. All values are in millions.</p>
+<strong>64 offline practice cases in the app</strong></section>
+<aside aria-label="When do inflows stop helping?"><div class="metric">Liquidity coverage ratio <output id="result" for="slider" aria-live="polite"></output></div>
+<div id="plot"></div>
+<label for="slider">Inflows <output id="value" for="slider"></output></label>
+<input id="slider" type="range" min="0" max="100" step="4" value="72">
+<button type="button" id="reset">Reset example</button></aside></main>
+<details style="width:min(91%,1120px);margin:auto"><summary>How to practise in the app</summary><p>Slide the inflow amount to test the cap. Choose a chapter and tap Check value to see the calculation. Retry mistakes reopens missed cases.</p></details>
+<footer>RushLabs · iPhone &amp; iPad<a href="../privacy.html?app=glb-2927">Privacy</a></footer>
+<script>
+const model=function model(q,x,zh){
+   const allowed=Math.min(x,.75*q.outflow),net=q.outflow-allowed
+   const labels=zh?['总流入','可计入','净流出','资产']:['Inflows','Counted','Net out','Assets']
+   return [String(x),Math.round(100*q.assets/net)+'%',[x,allowed,net,q.assets].map((v,i)=>[labels[i],String(v),v/100,i===1||i===3])]
+  }
+const sample={"inflow":72,"outflow":80,"assets":16}
+const el=id=>document.getElementById(id)
+function update(){
+ const [value,result,rows]=model(sample,Number(el('slider').value),false)
+ el('value').textContent=value
+ el('result').textContent=result
+ el('slider').setAttribute('aria-valuetext',value)
+ el('plot').innerHTML=rows.map(([key,v,size,on,left=0])=>
+  '<div class="row'+(on?' active':'')+'"><span>'+(on?'✓ ':'')+key+'</span><div class="track"><i style="margin-left:'+left*100+'%;width:'+size*100+'%"></i></div><span>'+v+'</span></div>'
+ ).join('')
+}
+el('slider').oninput=update
+el('reset').onclick=()=>{el('slider').value=72;update()}
+update()
+</script></body></html>
