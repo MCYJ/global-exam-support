@@ -1760,7 +1760,7 @@
     }
   ],
   "glb-2920": [
-    "CFA Level II Equity Prep",
+    "CFA Level II Prep",
     {
       "en": "Adjust the return slider to compare the equity charge with earnings per share. Use one issuer brief for four questions. Check answer reveals the calculation and Retry mistakes restores the facts needed for each missed question."
     }
