@@ -2048,6 +2048,14 @@
       "zh-Hans": "选择楼层，再点下方的章节按钮。在通知期限案例中调整等待天数，检查答案后返回现场看板复习错题。",
       "zh-Hant": "選擇樓層，再點下方的章節按鈕。在通知期限案例中調整等待天數，核對答案後返回工地看板複習錯題。"
     }
+  ],
+  "glb-2829": [
+    "CRISC",
+    {
+      "en": "Choose a response and tap Check. On the chart, drag the slider to the highest probability that keeps expected loss within the limit. For 80 points of impact and a limit of 12, try 15%. Tap Retry to correct a missed step.",
+      "es": "Elige una respuesta y pulsa Comprobar. Mueve el control hasta la mayor probabilidad que no supere el límite de pérdida. Con un impacto de 80 puntos y un límite de 12, prueba el 15 %. Pulsa Reintentar para corregir un error.",
+      "ja": "対応を選び「判定」を押します。予想損失が上限以下になる最大の発生確率にスライダーを合わせます。影響度80、上限12なら15％です。「再挑戦」で間違えた問題を解き直せます。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
