@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es-MX"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vermont Journeyman Electrician · Laboratorio de circuitos | RushLabs</title>
+<link rel="icon" href="icon.png"><link rel="alternate" hreflang="en-US" href="./">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3faf7;color:#0b1b2b;font:17px/1.5 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}main,header,footer{width:min(1110px,91%);margin:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:24px 0;border-bottom:1px solid #bed6cb}a{color:#086451;font-weight:650;text-underline-offset:4px}img{width:54px;border-radius:14px}strong{font-size:21px}
+main{display:grid;grid-template-columns:1fr 1.16fr;gap:6%;align-items:center;padding:52px 0 60px}
+h1{font-size:clamp(32px,5vw,64px);letter-spacing:-.04em;line-height:1.04;margin:14px 0 28px;text-wrap:balance}
+h2{font-size:24px;line-height:1.25;margin:0 0 18px}p{margin:10px 0}small{color:#106d57;font-weight:bold;letter-spacing:.06em}
+.panel{background:#0b1b2b;color:white;border-radius:30px;padding:clamp(16px,3vw,34px);box-shadow:0 16px 32px #163d3320}
+.panel p{font-weight:600}button{font:inherit;font-weight:650;color:white;cursor:pointer;border-radius:14px;background:#193448;border:1px solid #496478;min-height:48px;flex:1;padding:8px 4px}
+button[aria-pressed=true]{color:#0b1b2b;background:#8ff3d3}button:hover{border-color:white}button:focus-visible{outline:3px solid #ffca60;outline-offset:2px}
+svg{display:block;width:100%;max-height:205px;margin:8px auto}path{fill:none;stroke:#8ff3d3;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}.resistor{stroke:#ffca60}
+#choices button{background:#fff;color:#0b1b2b}#choices button[aria-pressed=true]{background:#ffca60}output{display:block;color:#ffdf95;min-height:3.2em;margin-top:14px;font-weight:bold}
+footer{border-top:1px solid #bed6cb;border-bottom:0;font-size:14px}.row{gap:8px}.note{border-left:4px solid #edb136;padding-left:14px;margin:22px 0}
+@media(max-width:850px){main{display:block;padding:24px 0}.panel{margin-top:24px}h1{margin:10px 0 16px}header{padding:14px 0}}
+@media(max-width:380px){body{font-size:15px}img{width:42px}.panel{padding:14px}}
+</style></head>
+<body><header><div class="row"><img src="icon.png" alt=""><strong>RushLabs</strong></div><a href="./">English</a></header>
+<main><section><small>ESTUDIO SIN CONEXIÓN</small><h1>Vermont Journeyman Electrician</h1>
+<p>Organiza tu semana en nueve temas. Practica con 18 tarjetas bilingües y repasa las que fallaste.</p>
+<p class="note">Prueba el circuito. Deja ambas resistencias en 6 Ω y cambia de serie a paralelo. ¿Cómo cambia la corriente total?</p>
+<a href="https://provexam.com/wp-content/uploads/2026/01/VT_DFS_CIB-2026.01.27v2.pdf#page=13">Temario del examen ↗</a></section>
+<section class="panel"><h2>Laboratorio de circuitos</h2>
+<div class="row"><button data-mode="0" aria-pressed="true">En serie</button><button data-mode="1" aria-pressed="false">En paralelo</button></div>
+<svg viewBox="0 0 354 175" role="img" aria-label="Dos resistencias iguales">
+<path d="M168 138H28V36M186 138H326V36M168 117V159M186 127V149"/>
+<g id="series"><path d="M28 36H70M132 36H222M284 36H326"/><path class="resistor" d="M70 36l7 -13 12 26 12 -26 12 26 12 -26 7 13"/><path class="resistor" d="M222 36l7 -13 12 26 12 -26 12 26 12 -26 7 13"/></g>
+<g id="parallel" display="none"><path d="M28 36H146M208 36H326M28 91H146M208 91H326"/><path class="resistor" d="M146 36l7 -13 12 26 12 -26 12 26 12 -26 7 13"/><path class="resistor" d="M146 91l7 -13 12 26 12 -26 12 26 12 -26 7 13"/></g>
+<text x="139" y="130" fill="white">+</text><text x="202" y="130" fill="white">−</text></svg>
+<p>Fuente</p><div class="row"><button type="button" data-volts="6" aria-pressed="false">6 V</button><button type="button" data-volts="12" aria-pressed="true">12 V</button><button type="button" data-volts="24" aria-pressed="false">24 V</button></div>
+<p>Cada resistencia</p><div class="row"><button type="button" data-load="3" aria-pressed="false">3 Ω</button><button type="button" data-load="6" aria-pressed="true">6 Ω</button><button type="button" data-load="12" aria-pressed="false">12 Ω</button></div>
+<p>¿Corriente total?</p><div class="row" id="choices"></div><output aria-live="polite" id="answer"></output></section></main>
+<footer>Aplicación independiente, sin afiliación con Vermont ni Prov.<a href="../support.html?app=glb-0032">Ayuda</a><a href="../privacy.html?app=glb-0032">Privacidad</a></footer>
+<script>
+function circuit(volts,load,parallel){
+ const a=[6,12,24].indexOf(volts),b=[3,6,12].indexOf(load)
+ if(a<0||b<0)throw RangeError('Unknown experiment')
+ const r=parallel?load/2:load*2
+ const values=[volts/load/2,volts/load,volts/load*2]
+ return {r,total:volts/r,choices:values.map((_,i)=>values[(i+a+b)%3])}
+}
+const state={volts:12,load:6,mode:0}
+const get=id=>document.getElementById(id)
+const fmt=n=>n.toLocaleString('es-MX')
+function show(){
+ const {r,total,choices}=circuit(state.volts,state.load,state.mode)
+ get('answer').textContent=''
+ get('series').setAttribute('display',state.mode?'none':'inline')
+ get('parallel').setAttribute('display',state.mode?'inline':'none')
+ get('choices').replaceChildren(...choices.map(n=>{
+  const choice=document.createElement('button')
+  choice.textContent=fmt(n)+' A'
+  choice.onclick=()=>{
+   for(const b of get('choices').children)b.setAttribute('aria-pressed',String(b===choice))
+   get('answer').textContent=(n===total?'Correcto · ':'Revisa la resistencia · ')+state.volts+' V ÷ '+fmt(r)+' Ω = '+fmt(total)+' A'
+  }
+  return choice
+ }))
+}
+for(const key of Object.keys(state)){
+ const group=document.querySelectorAll('[data-'+key+']')
+ for(const b of group)b.onclick=()=>{
+  state[key]=Number(b.dataset[key])
+  for(const el of group)el.setAttribute('aria-pressed',String(el===b))
+  show()
+ }
+}
+show()
+</script></body></html>

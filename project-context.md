@@ -117,3 +117,5 @@ CFA Level II Prep 전용 페이지에 첫 사례 Alder의 요구수익률 조절
 - 2026-12-28 GLB-1401 ESB ESOL Reading Entry 2. The York notice uses the approved platform and time choices. Safari checked all nine pairs at five widths, including feedback and retry. Shared support and privacy files are unchanged.
 
 - 2026-12-28 KOR-0332 결산 월별 배분, HRDK-0553 포켓 재단 폭, HRDK-0599 겹꽃 회전 체험 및 한국어 도움말 추가. Safari에서 302개 앱의 도움말 492건과 대조군 3건 검증. 앱 심사 및 판매 상태는 별도 관리.
+
+- 2026-12-28 GLB-0032 버몬트 전기기사 영어·스페인어 회로 체험과 도움말 추가. Safari 회로 180건, 앱 303개 도움말 494건 및 대조군 3건 검증.

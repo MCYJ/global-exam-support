@@ -2085,6 +2085,13 @@
     {
       "ko": "화첩에서 단원을 선택하고 실습 시작을 누르세요. 꽃띠와 겹꽃은 더하기와 빼기로 바꾸고, 대칭과 배색은 점이나 색을 누르세요. 도면 확인을 누르면 풀이가 나옵니다."
     }
+  ],
+  "glb-0032": [
+    "Vermont Journeyman Electrician",
+    {
+      "en": "In Circuit lab, keep the voltage and resistance fixed and switch from series to parallel. Choose the total current to see the calculation. To continue a saved card round, tap Resume practice on the study plan.",
+      "es": "En Laboratorio de circuitos, mantén el voltaje y la resistencia y cambia de serie a paralelo. Elige la corriente total para ver el cálculo. Para retomar una ronda guardada, toca Continuar práctica en el plan de estudio."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
