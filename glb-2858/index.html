@@ -19,14 +19,18 @@ output{display:block;color:#aff5e9;min-height:3.5em;padding-top:8px}
 footer{font-weight:400;font-size:14px}footer p{max-width:530px}
 .track{flex-wrap:wrap;gap:8px;margin-top:24px}.track span{font-size:14px;font-weight:650;background:#dfe0fa;border-radius:12px;padding:7px 12px}
 @media(max-width:780px){.hero,.chapters{grid-template-columns:1fr;gap:20px}.hero{padding:24px 0}.demo{border-radius:20px}header{font-size:15px;gap:9px}nav{gap:10px}.intro{font-size:18px}}
+label{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-weight:600}
+select{min-width:0;flex:1;min-height:44px;font:inherit;color:#161b38;background:white;border-radius:9px;padding:6px}
+button:focus-visible,select:focus-visible{outline:3px solid #ffbe51;outline-offset:3px}
+@media(max-width:400px){h1{font-size:32px}button{font-size:15px}label{font-size:15px}}
 </style></head>
 <body>
 <header><div><img src="icon.png" alt="">RushLabs</div><nav><a href="../support.html?app=glb-2858">Support</a><a href="../privacy.html?app=glb-2858">Privacy</a></nav></header>
 <main><section class="hero"><div><p class="tag">Fabric 2.5 · Ledger practice</p><h1>HFCP Hyperledger Fabric</h1>
 <p class="intro">Read a transaction log one row at a time. Trace a key, compare channels and spot outdated reads.</p>
 <div class="track"><span>36 offline exercises</span><span>Daily progress</span><span>No account</span></div></div>
-<section class="demo" aria-labelledby="exercise"><p class="tag">Try a log · Cedar</p>
-<h2 id="exercise">Which row last wrote key A?</h2>
+<section class="demo" aria-labelledby="exercise"><label>Log<select><option>1 · Cedar</option><option>2 · Willow</option><option>3 · Hazel</option></select></label>
+<h2 id="exercise"></h2>
 <button type="button" aria-pressed="false"><span>01</span> A → Port <b>VALID</b></button>
 <button type="button" aria-pressed="false"><span>02</span> A → Depot <b>VALID</b></button>
 <button type="button" aria-pressed="false"><span>03</span> A → Shop <b>INVALID</b></button>
@@ -40,10 +44,29 @@ footer{font-weight:400;font-size:14px}footer p{max-width:530px}
 </section></main>
 <footer><p>Independent practice. Not affiliated with the Linux Foundation.</p><a href="https://training.linuxfoundation.org/certification/hyperledger-fabric-certified-practitioner-hfcp/">Official exam outline ↗</a></footer>
 <script>
-const feedback=['A later valid write replaces Port. Try again.','Correct. Key A remains at Depot. Row 3 is invalid and row 4 writes to B.','Invalid entries stay in the log but do not change world state.','This write updates B. Follow key A instead.']
-const choices=document.querySelectorAll('button')
-choices.forEach((button,i)=>button.onclick=()=>{
- choices.forEach(b=>b.setAttribute('aria-pressed',String(b===button)))
- document.querySelector('output').textContent=feedback[i]
-})
-</script></body></html>
+const cases=[["Cedar", "A", "A:Port A:Depot !A:Shop B:Mill"], ["Willow", "B", "B:Yard A:Gate B:Dock !B:Drop"], ["Hazel", "A", "A:West !A:East B:East !A:Clear"]]
+const picker=document.querySelector('select')
+const buttons=Array.from(document.querySelectorAll('button'))
+const result=document.querySelector('output')
+const promptText=document.querySelector('#exercise')
+function show(){
+ const [name,key,log,goal]=cases[picker.selectedIndex]
+ buttons.forEach(b=>b.setAttribute('aria-pressed','false'))
+ const rows=log.split(' ').map(t=>t.match(/^(!?)([AB]):(\w+)$/))
+ const correct=rows.findLastIndex(([,invalid,k])=>!invalid&&k===key)
+ promptText.textContent='Which row last wrote key '+key+'?'
+ result.textContent='Read from top to bottom. Pick the last valid write.'
+ rows.forEach(([,invalid,k,value],i)=>{
+  const b=buttons[i]
+  b.childNodes[1].textContent=' '+k+' → '+value+' '
+  b.querySelector('b').textContent=invalid?'INVALID':'VALID'
+  b.onclick=()=>{
+   buttons.forEach((other,j)=>other.setAttribute('aria-pressed',String(j===i)))
+   result.textContent=i===correct?'Correct. Key '+key+' remains at '+value+'.':invalid?'Invalid entries stay in the log and leave the value unchanged.':k!==key?'This row writes to '+k+'. Follow key '+key+'.':'A later valid write replaces '+value+'. Try again.'
+  }
+ })
+}
+picker.onchange=show
+show()
+</script>
+</body></html>

@@ -28,6 +28,10 @@ article{background:white;padding:22px;border-radius:20px}article b{display:block
 article p,footer{font-size:15px}footer{border-top:1px solid #bfcec8;margin-top:20px}footer p{margin:0}
 @media(max-width:790px){.hero,.cards{grid-template-columns:1fr}.hero{margin-top:0}header,main,footer{padding-block:16px}article b{font-size:1.5em}}
 @media(prefers-reduced-motion:reduce){button span{transition:none}}
+label{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-weight:600}
+select{min-width:0;flex:1;min-height:44px;font:inherit;color:#161b38;background:white;border-radius:9px;padding:6px}
+button:focus-visible,select:focus-visible{outline:3px solid #ffbe51;outline-offset:3px}
+@media(max-width:400px){h1{font-size:32px}button{font-size:15px}label{font-size:15px}}
 </style>
 <header><div><img src="icon.png" alt="">RushLabs</div><nav><a href="../support.html?app=glb-2892">Support</a><a href="../privacy.html?app=glb-2892">Privacy</a></nav></header>
 <main>
@@ -38,9 +42,9 @@ article p,footer{font-size:15px}footer{border-top:1px solid #bfcec8;margin-top:2
 <p>Practise selected quality tools in 40 offline cases for iPhone and iPad. Return to missed cases and track daily attempts on your device.</p>
 <strong>In development</strong></div>
 <aside aria-labelledby="exercise">
-<p class="kicker">Try a case · Pareto cutoffs</p>
-<h2 id="exercise">Which categories cover 70%?</h2>
-<p>Choose the fewest categories that cover at least 70 of 100 index errors. Tap a bar to include it and every bar to its left.</p>
+<label>Case<select><option>1 · Index errors</option><option>2 · Training files</option><option>3 · Invoice fixes</option></select></label>
+<h2 id="exercise"></h2>
+<p>Choose the fewest categories that meet the target. Tap a bar to include every bar to its left.</p>
 <div class="bars">
 <button type="button" aria-pressed="false"><b>46</b><span style="--v:46"></span><small>Wrong tab</small></button>
 <button type="button" aria-pressed="false"><b>28</b><span style="--v:28"></span><small>No date</small></button>
@@ -57,11 +61,31 @@ article p,footer{font-size:15px}footer{border-top:1px solid #bfcec8;margin-top:2
 </main>
 <footer><p>Independent practice by RushLabs. No affiliation with ASQ.</p><a href="https://www.asq.org/cert/biomedical-auditor">Official exam information</a></footer>
 <script>
-const bars=Array.from(document.querySelectorAll('button'))
-bars.forEach((button,n)=>button.onclick=()=>{
- bars.forEach((el,i)=>el.setAttribute('aria-pressed',String(i<=n)))
- const sum=bars.slice(0,n+1).reduce((acc,el)=>acc+Number(el.querySelector('b').textContent),0)
- document.querySelector('output').textContent=sum+' of 100. '+(n===1?'Correct! 46 + 28 = 74. One category alone covers only 46%.':n===0?'Below the target. Include the next category.':'Target reached. Can you do it with fewer categories?')
-})
+const cases=[["Index errors", "Wrong tab|No date|Bad link|Other", [46, 28, 18, 8], 70], ["Training files", "No ID|Expired|No sign|Other", [35, 31, 20, 14], 80], ["Invoice fixes", "Price|Tax|Count|Other", [22, 13, 10, 5], 40]]
+const picker=document.querySelector('select')
+const buttons=Array.from(document.querySelectorAll('button'))
+const result=document.querySelector('output')
+const promptText=document.querySelector('#exercise')
+function show(){
+ const [name,key,log,goal]=cases[picker.selectedIndex]
+ buttons.forEach(b=>b.setAttribute('aria-pressed','false'))
+ const total=log.reduce((a,b)=>a+b)
+ const labels=key.split('|')
+ promptText.textContent='Which categories cover at least '+goal+'%?'
+ result.textContent='0 of '+total+' selected. Start with the tallest bar.'
+ buttons.forEach((b,i)=>{
+  b.querySelector('b').textContent=log[i]
+  b.querySelector('small').textContent=labels[i]
+  b.querySelector('span').style.setProperty('--v',log[i])
+  b.onclick=()=>{
+   buttons.forEach((other,j)=>other.setAttribute('aria-pressed',String(j<=i)))
+   const sum=log.slice(0,i+1).reduce((a,b)=>a+b)
+   const hint=sum*100<goal*total?'Include the next category.':(sum-log[i])*100>=goal*total?'Try fewer categories.':'Correct. This is the smallest group that meets the target.'
+   result.textContent=sum+' of '+total+' ('+Math.round(100*sum/total)+'%). '+hint
+  }
+ })
+}
+picker.onchange=show
+show()
 </script>
 </html>
