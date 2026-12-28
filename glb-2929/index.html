@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RAI Risk and AI · Model errors and alert costs | RushLabs</title>
+<meta name="description" content="Flag every score at or above the cutoff. A false alert costs one point. Missing an event costs three. Find the lowest total.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{background:#f3efff;color:#21163c;font:17px/1.55 system-ui,sans-serif;margin:0;word-break:keep-all}
+:lang(zh-Hans){word-break:normal}
+main,header,footer{width:min(91%,1120px);margin:auto}
+header,footer,nav,label,.identity,.metric{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:22px 0}
+header{border-bottom:1px solid #21163c30}
+.identity{flex-wrap:nowrap;line-height:1.2;font-size:clamp(1rem,2.3vw,1.35rem)}
+img{border-radius:22%;flex-shrink:0}
+a,summary{color:#6640ac;font-weight:650;text-underline-offset:.22em}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:clamp(30px,7vw,90px) 0}
+small{color:#6640ac;font-size:13px;letter-spacing:.08em;font-weight:760;text-transform:uppercase}
+h1{font:700 clamp(2.25rem,5vw,4.5rem)/1.06 Georgia,serif;letter-spacing:-.034em;margin:18px 0;text-wrap:balance}
+section p{max-width:44ch}
+aside{background:#21163c;color:#fff;border-radius:24px;padding:clamp(17px,3vw,36px);box-shadow:0 20px 44px #21163c21}
+.metric{padding-bottom:20px;border-bottom:1px solid #ffffff38;line-height:1.25}
+output{color:#52e1c0;font-weight:730;font-variant-numeric:tabular-nums}
+#result{font-size:clamp(24px,3vw,36px)}
+#plot{display:grid;gap:12px;margin:24px 0;font-variant-numeric:tabular-nums}
+.row{display:grid;align-items:center;grid-template-columns:4.6em 1fr 6em;gap:8px;font-size:clamp(13px,1.45vw,16px)}
+.row span:last-child{text-align:right}
+.track{background:#ffffff21;border-radius:3px;height:14px;overflow:hidden}
+i{height:100%;display:block;background:#ffffff88}
+.active{color:#52e1c0;font-weight:700}
+.active i{background:currentColor}
+input{display:block;width:100%;height:38px;accent-color:#52e1c0;margin:4px 0;cursor:pointer}
+button{font:inherit;background:transparent;border:1px solid #ffffff80;color:white;border-radius:30px;cursor:pointer;padding:7px 20px;min-height:44px}
+button:hover{background:#ffffff16}
+details{border-top:1px solid #21163c30;padding:20px 0}
+summary{cursor:pointer}
+footer{font-size:15px}
+@media(max-width:790px){main{grid-template-columns:100%;gap:22px}h1{font-size:clamp(32px,8vw,50px)}section p{margin-bottom:0}nav{font-size:15px}}
+</style></head><body>
+<header><strong class="identity"><img src="icon.png" width="52" height="52" alt="">RAI Risk and AI</strong>
+<nav><a href="../support.html?app=glb-2929">Support</a></nav></header>
+<main><section><small>Model errors and alert costs</small><h1>Which cutoff costs less?</h1><p>Flag every score at or above the cutoff. A false alert costs one point. Missing an event costs three. Find the lowest total.</p>
+<strong>64 offline practice cases in the app</strong></section>
+<aside aria-label="Which cutoff costs less?"><div class="metric">Penalty <output id="result" for="slider" aria-live="polite"></output></div>
+<div id="plot"></div>
+<label for="slider">Alert cutoff <output id="value" for="slider"></output></label>
+<input id="slider" type="range" min="1" max="5" step="1" value="3">
+<button type="button" id="reset">Reset example</button></aside></main>
+<details style="width:min(91%,1120px);margin:auto"><summary>How to practise in the app</summary><p>Change the alert cutoff to compare false alerts and missed events. Select a chapter to practise counting errors, measuring precision or comparing penalties. Check answer reveals the calculations. Retry mistakes reopens missed cases.</p></details>
+<footer>RushLabs · iPhone &amp; iPad<a href="../privacy.html?app=glb-2929">Privacy</a></footer>
+<script>
+const model=function model(q,x){
+   const sum=a=>a.reduce((n,v)=>n+v,0)
+   const missed=sum(q.values.slice(0,x-1)),falseAlerts=sum(q.values.slice(x+4))
+   return [String(x),String(missed*q.penalty+falseAlerts),[['False alerts',falseAlerts,falseAlerts/34,false],['Missed',missed,missed/34,false]]]
+  }
+const sample={"values":[1,2,5,9,12,14,10,6,3,1],"threshold":3,"penalty":3}
+const el=id=>document.getElementById(id)
+function update(){
+ const [value,result,rows]=model(sample,Number(el('slider').value),false)
+ el('value').textContent=value
+ el('result').textContent=result
+ el('slider').setAttribute('aria-valuetext',value)
+ el('plot').innerHTML=rows.map(([key,v,size,on,left=0])=>
+  '<div class="row'+(on?' active':'')+'"><span>'+(on?'✓ ':'')+key+'</span><div class="track"><i style="margin-left:'+left*100+'%;width:'+size*100+'%"></i></div><span>'+v+'</span></div>'
+ ).join('')
+}
+el('slider').oninput=update
+el('reset').onclick=()=>{el('slider').value=3;update()}
+update()
+</script></body></html>
