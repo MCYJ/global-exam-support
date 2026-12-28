@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CGEIT | RushLabs</title>
+<meta name="description" content="Make 48 offline IT governance decisions across 12 projects. Try a weighted vote.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{width:min(1120px,90%);margin:auto;background:radial-gradient(ellipse at top right,#0e6060,transparent 70%),#07252d;color:#fbfaff;font:17px/1.54 system-ui,sans-serif}header,nav,footer,.row{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header,footer{padding:26px 0}header{border-bottom:1px solid #277692}img{border-radius:14px}a{color:#7befda;text-underline-offset:5px}
+button{font:inherit;font-weight:700;color:inherit;border:1px solid #7befda;background:none;cursor:pointer;border-radius:14px;padding:10px 14px;min-height:48px}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:9vh 0}
+h1{font-size:clamp(2rem,5.5vw,4.4rem);line-height:1.05;letter-spacing:-.04em;margin:22px 0;text-wrap:balance}p{max-width:44ch;color:#c3eee3}strong{color:#ffcc57}h2{font-size:1.35rem;margin:10px 0;text-wrap:balance}
+section{background:#0e3c41;border:1px solid #3b7098;border-radius:28px;padding:clamp(14px,3vw,30px);box-shadow:0 25px 70px #10082288}
+.map{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}
+.map button{display:flex;gap:3px;padding:5px;border:2px solid transparent}
+.map button{background:#07252d;justify-content:center}
+.map button[aria-pressed=true]{background:#ffcc57;color:#082134}
+.map button[aria-pressed=true],button:focus-visible{border-color:white;outline-offset:3px}output{display:block;min-height:4em;color:#ffcc57}footer{border-top:1px solid #277692;color:#d2c3ec;font-size:.9rem}
+@media(max-width:820px){main{grid-template-columns:1fr;gap:22px;padding:30px 0}header,nav{gap:12px}section{max-width:540px}h1{font-size:clamp(2rem,10vw,3.6rem)}}
+select{font:inherit;padding:9px;border-radius:12px;background:#07252d;color:white;border:1px solid #7befda}
+nav,header{flex-wrap:wrap}.map button{align-items:center;text-align:center;font-variant-numeric:tabular-nums}
+.line{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}.track i{background:#7befda}
+@media(max-width:520px){nav{font-size:15px}h1{font-size:clamp(1.65rem,8vw,2.1rem)}}
+.map button{font-size:1.22rem}h2{line-height:1.17;overflow-wrap:anywhere}p{overflow-wrap:anywhere}
+main>*{min-width:0}input{accent-color:#ffcc57;width:100%}.map{grid-template-columns:1fr}
+.map button{display:grid;text-align:left;justify-content:stretch;padding:12px}
+.meter{display:block;height:7px;border-radius:6px;background:#547478;overflow:hidden}
+.meter i{display:block;height:100%;background:#7befda}
+[aria-pressed=true] i{background:#092521}output{min-height:5em}
+@media(max-width:520px){nav{width:100%;font-size:15px}h1{font-size:2.8rem}}
+
+main>*{min-width:0}h1{overflow-wrap:break-word}nav{max-width:100%}nav select{max-width:100%}.practice-help{margin-block:0 28px;border-top:1px solid currentColor;padding-block-start:16px}.practice-help>div{display:none}.practice-help summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700}.practice-help p{margin:4px 0 18px;max-width:65ch}.practice-help small{display:block;font-size:0.89rem;font-weight:600}
+html[lang="en"] .practice-help>div[lang="en"]{display:block}
+html[lang="zh-Hans"] .practice-help>div[lang="zh-Hans"]{display:block}
+</style></head><body>
+<header><div class="row"><img width="48" height="48" src="icon.png" alt=""><b>RushLabs</b></div>
+<nav><a href="../support.html?app=glb-2830" data-i="0">Support</a><a href="../privacy.html?app=glb-2830" data-i="1">Privacy</a>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="zh-Hans">简体中文</option></select></nav></header>
+<main><article><strong data-i="2"></strong><h1>CGEIT</h1>
+<p data-i="3"></p><strong>EN · 简体中文</strong><p><a href="https://www.isaca.org/credentialing/cgeit/cgeit-exam-content-outline" data-i="4"></a></p></article>
+<section><strong data-i="5"></strong><h2 data-i="6"></h2>
+<p data-i="7"></p>
+<label for="limit" data-i="8"></label> <b id="threshold"></b>
+<input id="limit" type="range" min="8" max="22" value="16">
+<label for="votes" data-i="16"></label> <b id="count"></b>
+<input id="votes" type="range" min="0" max="9" value="9">
+<div class="map"><button></button><button></button><button></button></div>
+<output aria-live="polite"></output></section></main><aside class="practice-help">
+<div lang="en"><small>App in development</small><details><summary>How to practise</summary><p>Check the limit before ranking impact. A proposal needs enough votes or savings and must stay within staff time or risk tolerance. Open Review missed decisions to try again.</p></details></div>
+<div lang="zh-Hans"><small>应用开发中</small><details><summary>练习方法</summary><p>先检查限制，再比较影响分。票数和节省额要达到下限，人日和剩余风险不能超过上限。在“复习错题”中重新作答。</p></details></div>
+</aside>
+<footer>© RushLabs</footer>
+<script>
+const words={
+ en:['Support','Privacy','Offline practice · 48 decisions','Would you fund the same project after a budget cut? Revisit 12 cases through board votes, staff capacity, net benefits and risk. Track your week and retry missed decisions.','ISACA exam outline','01 / 12 · Rail delays','Which proposal should the board approve?','Each board vote counts twice. Each advisory vote counts once. Choose the highest impact among proposals that reach the threshold.','Minimum votes','Arrival feeds','Gate alerts','Transfer maps','Impact','Correct!','Try again.','highest eligible impact','Board votes for gate alerts'],
+ 'zh-Hans':['支持','隐私','离线练习 · 48 项决策','预算缩减后，你还会选择同一个项目吗？从董事会投票、人力、净收益和风险四个角度重新审视 12 个案例。查看每周进度，重练错题。','ISACA 考试大纲','01 / 12 · 列车晚点','董事会应批准哪个方案？','董事票每票计两分，顾问票每票计一分。从达到门槛的方案中，选择影响力最高的一项。','最低分数','到站信息','检票提醒','换乘地图','影响力','正确！','再试一次。','达标方案中影响力最高','检票提醒的董事票数']
+}
+const $=s=>document.querySelector(s),lang=$('#lang'),limit=$('input'),buttons=document.querySelectorAll('.map button')
+const proposals=[[4,2,85],[9,6,92],[7,8,66]]
+function render(){
+ const t=words[lang.value]
+ document.documentElement.lang=lang.value
+ document.querySelectorAll('[data-i]').forEach(n=>n.textContent=t[n.dataset.i])
+ $('#threshold').textContent=limit.value
+ $('output').textContent=''
+ $('#count').textContent=$('#votes').value
+ proposals[1][0]=Number($('#votes').value)
+ const result=proposals.map(([x,y,v])=>2*x+y>=Number(limit.value)?v:0)
+ const best=result.indexOf(Math.max(...result))
+ buttons.forEach((b,i)=>{
+  const [x,y,v]=proposals[i]
+  b.innerHTML='<span>'+t[i+9]+' · '+t[12]+' '+v+'</span><span>'+x+' × 2 + '+y+'</span><span class="meter"><i style="width:'+v+'%"></i></span>'
+  b.setAttribute('aria-pressed',false)
+  b.onclick=()=>{
+   buttons.forEach((button,j)=>button.setAttribute('aria-pressed',i===j))
+   $('output').textContent=t[i===best?13:14]+' '+(2*x+y)+(result[i]?' ≥ ':' < ')+limit.value+' · '+t[best+9]+' ('+result[best]+') · '+t[15]
+  }
+ })
+}
+lang.onchange=$('#votes').oninput=limit.oninput=render
+render()
+</script></body></html>

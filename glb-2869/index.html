@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PMI-CP | RushLabs</title>
+<meta name="description" content="Explore 20 offline construction cases in 10 languages. Test a five-day contract notice window.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4f8;color:#102946;font:17px/1.55 system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+header,main,footer{width:min(1120px,92%);margin:auto}header,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding:22px 0;justify-content:space-between;border-bottom:1px solid #c4cfde}img{border-radius:14px}nav{font-size:15px}
+a{color:#154eac;text-underline-offset:4px}select,button{font:inherit;color:inherit;min-height:44px;border:1px solid #b1c6e8;border-radius:12px;background:white;padding:8px 12px;cursor:pointer}
+main{display:grid;grid-template-columns:1fr 1.12fr;gap:5%;align-items:center;padding:8vh 0}
+h1{font-size:clamp(3.3rem,8vw,6.2rem);line-height:1.05;letter-spacing:-.055em;margin:18px 0}
+h2{font-size:clamp(1.4rem,3.2vw,2rem);line-height:1.24;margin:14px 0;text-wrap:balance}
+p{max-width:44ch}article strong{color:#164ba2}section{min-width:0;padding:clamp(16px,3.5vw,38px);border-radius:26px;background:linear-gradient(150deg,#1c4582,#0c2144);color:white;box-shadow:0 26px 48px #10366728}
+section strong{color:#ffca75}section p{color:#dfedff}.track{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:16px 0}
+.track span{border-radius:7px;display:grid;place-items:center;background:#ffffff22;min-height:42px;font-weight:bold}
+.track .late{background:#765334}.track .now{background:#ffbb50;color:#102946;outline:2px solid white}
+input{width:100%;min-height:42px;accent-color:#ffbb50;margin:0}
+output{display:block;min-height:4.9em;color:#ffda9e;font-weight:600}
+button{background:transparent}button:focus-visible,input:focus-visible{outline:3px solid #ffbb50}
+footer{padding:18px 0;border-top:1px solid #c4cfde}
+@media(max-width:800px){main{grid-template-columns:1fr;gap:28px;padding:30px 0}header{padding:15px 0}}
+select{max-width:100%}nav{min-width:0}html:not([lang=ko]) body{word-break:normal}h1{direction:ltr}html[dir=rtl] h1{text-align:right}section{min-inline-size:0}
+main>*{min-width:0}h1{overflow-wrap:break-word}nav{max-width:100%}nav select{max-width:100%}.practice-help{margin-block:0 28px;border-top:1px solid currentColor;padding-block-start:16px}.practice-help>div{display:none}.practice-help summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700}.practice-help p{margin:4px 0 18px;max-width:65ch}.practice-help small{display:block;font-size:0.89rem;font-weight:600}
+html[lang="en"] .practice-help>div[lang="en"]{display:block}
+html[lang="ko"] .practice-help>div[lang="ko"]{display:block}
+html[lang="ar"] .practice-help>div[lang="ar"]{display:block}
+html[lang="de"] .practice-help>div[lang="de"]{display:block}
+html[lang="es"] .practice-help>div[lang="es"]{display:block}
+html[lang="fr"] .practice-help>div[lang="fr"]{display:block}
+html[lang="ja"] .practice-help>div[lang="ja"]{display:block}
+html[lang="pt-BR"] .practice-help>div[lang="pt-BR"]{display:block}
+html[lang="zh-Hans"] .practice-help>div[lang="zh-Hans"]{display:block}
+html[lang="zh-Hant"] .practice-help>div[lang="zh-Hant"]{display:block}
+</style></head><body>
+<header><div class="row"><img width="48" height="48" alt="" src="icon.png"><b>RushLabs</b></div>
+<nav><a data-i="0" href="../support.html?app=glb-2869">Support</a><a data-i="1" href="../privacy.html?app=glb-2869">Privacy</a>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option><option value="pt-BR">Português (Brasil)</option><option value="ar">العربية</option></select></nav></header>
+<main><article><strong data-i="2"></strong><h1>PMI-CP</h1><h2 data-i="3"></h2>
+<p data-i="4"></p><a data-i="5" href="https://www.pmi.org/certifications/construction"></a></article>
+<section><strong data-i="6"></strong><h2 data-i="7"></h2>
+<p data-i="8"></p><label for="wait" data-i="9"></label>
+<div class="track" aria-hidden="true"></div><input id="wait" type="range" min="0" max="7" step="1" value="3">
+<output for="wait" aria-live="polite"></output><button type="button" data-i="10"></button></section></main>
+<aside class="practice-help">
+<div lang="en"><small>App in development</small><details><summary>How to practise</summary><p>Choose a floor and tap its chapter button. Use the day counter in Notice window. After checking your answer, return to Site desk to review mistakes.</p></details></div>
+<div lang="ko"><small>앱 출시 준비 중</small><details><summary>학습 방법</summary><p>층을 선택하고 아래 챕터 버튼을 누르세요. 통지 기한 사례에서는 대기 일수를 조절할 수 있습니다. 채점한 뒤 현장 보드에서 오답을 복습하세요.</p></details></div>
+<div lang="ar"><small>التطبيق قيد التطوير</small><details><summary>طريقة التدرّب</summary><p>اختر طابقًا ثم اضغط على زر الفصل أسفله. غيّر مدة الانتظار في حالة مهلة الإخطار. بعد التحقق من الإجابة، عد إلى لوحة الموقع لمراجعة الأخطاء.</p></details></div>
+<div lang="de"><small>App in Entwicklung</small><details><summary>So übst du</summary><p>Wählen Sie eine Etage und tippen Sie auf die Schaltfläche darunter. Ändern Sie im Fall Meldefrist die Wartezeit. Über die Bauübersicht können Sie Fehler wiederholen.</p></details></div>
+<div lang="es"><small>Aplicación en desarrollo</small><details><summary>Cómo practicar</summary><p>Elige una planta y pulsa el botón del capítulo. Ajusta la espera en Plazo de aviso. Una vez comprobada la respuesta, vuelve al panel para repasar los errores.</p></details></div>
+<div lang="fr"><small>Application en développement</small><details><summary>Comment s’entraîner</summary><p>Sélectionnez un étage puis touchez le bouton du chapitre. Modifiez le délai dans le cas Délai de notification. Retrouvez vos erreurs dans le tableau de chantier.</p></details></div>
+<div lang="ja"><small>アプリは開発中です</small><details><summary>学習の進め方</summary><p>階を選び、その下の章ボタンを押します。「通知期限」では待ち日数を調整できます。解答を確認したら現場ボードから間違いを復習できます。</p></details></div>
+<div lang="pt-BR"><small>Aplicativo em desenvolvimento</small><details><summary>Como praticar</summary><p>Escolha um andar e toque no botão do capítulo. Ajuste a espera no caso Prazo de notificação. Confira a resposta e volte ao painel da obra para rever os erros.</p></details></div>
+<div lang="zh-Hans"><small>应用开发中</small><details><summary>练习方法</summary><p>选择楼层，再点下方的章节按钮。在通知期限案例中调整等待天数，检查答案后返回现场看板复习错题。</p></details></div>
+<div lang="zh-Hant"><small>應用程式開發中</small><details><summary>練習方式</summary><p>選擇樓層，再點下方的章節按鈕。在通知期限案例中調整等待天數，核對答案後返回工地看板複習錯題。</p></details></div>
+</aside>
+<footer>© RushLabs</footer>
+<script>
+const copy={
+ "en": [
+  "Support",
+  "Privacy",
+  "Offline · 10 languages",
+  "What would you do on site?",
+  "Practise 20 cases across four domains, from a contract notice to a board decision. Check each explanation, review missed cases and track your week.",
+  "PMI exam overview",
+  "Try a case · Contracts",
+  "Can the notice wait?",
+  "A delay starts on day 0. This contract requires written notice by day 5. The final cost is still unknown.",
+  "Choose when to send the notice",
+  "Send today",
+  "Day",
+  "Days remaining",
+  "Last day to notify",
+  "Late by (days)",
+  "Notify now and calculate the cost separately."
+ ],
+ "ko": [
+  "지원",
+  "개인정보",
+  "오프라인 · 10개 언어",
+  "현장에서 어떤 결정을 내릴까요?",
+  "계약 통지부터 위원회 승인까지 네 영역의 사례 20건을 풀어 보세요. 해설과 오답을 확인하고 일별 학습량을 살펴볼 수 있습니다.",
+  "PMI 시험 안내",
+  "사례 체험 · 계약 관리",
+  "통지를 미뤄도 될까요?",
+  "오늘 지연이 발생했습니다. 계약은 오늘을 0일로 보고 5일까지 서면 통지를 요구합니다. 비용은 아직 미정입니다.",
+  "통지할 날짜를 선택하세요",
+  "오늘 통지하기",
+  "경과 일수",
+  "남은 일수",
+  "오늘이 통지 기한입니다",
+  "기한 초과 일수",
+  "지금 통지하고 비용은 별도로 계산하세요."
+ ],
+ "ja": [
+  "サポート",
+  "プライバシー",
+  "オフライン学習 · 10言語",
+  "現場でどう判断しますか？",
+  "契約上の通知から委員会の承認まで、4分野の20事例に挑戦。解説を読み、間違えた問題を復習し、日々の学習量を確認できます。",
+  "PMIの試験概要",
+  "事例体験 · 契約管理",
+  "通知を先延ばしにできる？",
+  "遅延が発生した日を0日目とします。契約では5日目までに書面での通知が必要です。費用は未確定です。",
+  "通知する日を選択",
+  "今日通知する",
+  "経過日数",
+  "残り日数",
+  "今日が通知期限です",
+  "超過日数",
+  "先に通知し、費用は別途算出します。"
+ ],
+ "zh-Hans": [
+  "支持",
+  "隐私",
+  "离线学习 · 10 种语言",
+  "在施工现场，你会如何决策？",
+  "从合同通知到委员会审批，练习四个领域的 20 个案例。查看解析、复习错题，跟踪每日学习量。",
+  "PMI 考试介绍",
+  "案例体验 · 合同管理",
+  "可以推迟通知吗？",
+  "把发生延误的当天记为第 0 天。合同要求最迟在第 5 天发出书面通知。最终费用尚未确定。",
+  "选择发出通知的日期",
+  "今天通知",
+  "已过天数",
+  "剩余天数",
+  "今天是通知截止日",
+  "逾期天数",
+  "先发出通知，再单独核算费用。"
+ ],
+ "zh-Hant": [
+  "支援",
+  "隱私權",
+  "離線學習 · 10 種語言",
+  "在工地上，你會如何決策？",
+  "從合約通知到委員會核准，練習四個領域的 20 個案例。查看解析、複習錯題，追蹤每日學習量。",
+  "PMI 考試介紹",
+  "案例體驗 · 合約管理",
+  "可以延後通知嗎？",
+  "將發生延誤的當天記為第 0 天。合約要求最遲在第 5 天發出書面通知。最終費用尚未確定。",
+  "選擇發出通知的日期",
+  "今天通知",
+  "經過天數",
+  "剩餘天數",
+  "今天是通知截止日",
+  "逾期天數",
+  "先發出通知，再另行計算費用。"
+ ],
+ "fr": [
+  "Assistance",
+  "Confidentialité",
+  "Hors ligne · 10 langues",
+  "Que feriez-vous sur le chantier ?",
+  "Étudiez 20 cas dans quatre domaines, de la notification au vote du comité. Consultez les explications, revoyez vos erreurs et suivez votre activité quotidienne.",
+  "Présentation de l’examen PMI",
+  "Cas pratique · Contrats",
+  "La notification peut-elle attendre ?",
+  "Un retard survient au jour 0. Le contrat exige une notification écrite au plus tard le jour 5. Le coût final reste inconnu.",
+  "Choisissez le jour d’envoi",
+  "Notifier aujourd’hui",
+  "Jour",
+  "Jours restants",
+  "Dernier jour pour notifier",
+  "Jours de retard",
+  "Envoyez la notification dès maintenant et chiffrez le coût séparément."
+ ],
+ "de": [
+  "Hilfe",
+  "Datenschutz",
+  "Offline · 10 Sprachen",
+  "Wie entscheiden Sie auf der Baustelle?",
+  "Üben Sie mit 20 Fällen aus vier Bereichen, von der Meldung bis zur Freigabe. Lesen Sie die Begründung, wiederholen Sie Fehler und verfolgen Sie Ihren Lernfortschritt.",
+  "Zur PMI-Prüfung",
+  "Praxisfall · Verträge",
+  "Kann die Meldung warten?",
+  "An Tag 0 tritt eine Verzögerung ein. Der Vertrag verlangt eine schriftliche Meldung bis einschließlich Tag 5. Die Kosten stehen noch nicht fest.",
+  "Tag der Meldung wählen",
+  "Heute melden",
+  "Tag",
+  "Verbleibende Tage",
+  "Heute endet die Meldefrist",
+  "Tage nach Fristablauf",
+  "Melden Sie die Verzögerung jetzt und berechnen Sie die Kosten separat."
+ ],
+ "es": [
+  "Ayuda",
+  "Privacidad",
+  "Sin conexión · 10 idiomas",
+  "¿Qué harías en la obra?",
+  "Practica con 20 casos de cuatro áreas, desde la notificación hasta la aprobación del comité. Lee las explicaciones, repasa los errores y consulta tu actividad diaria.",
+  "Examen del PMI",
+  "Caso práctico · Contratos",
+  "¿Puede esperar el aviso?",
+  "Un retraso comienza el día 0. El contrato exige avisar por escrito a más tardar el día 5. Aún no se conoce el coste final.",
+  "Elige el día del aviso",
+  "Avisar hoy",
+  "Día",
+  "Días restantes",
+  "Último día para avisar",
+  "Días de retraso",
+  "Avisa ahora y calcula el coste por separado."
+ ],
+ "pt-BR": [
+  "Suporte",
+  "Privacidade",
+  "Offline · 10 idiomas",
+  "Como você decidiria na obra?",
+  "Pratique com 20 casos em quatro áreas, da notificação à aprovação do comitê. Leia as explicações, revise os erros e acompanhe seu progresso diário.",
+  "Exame do PMI",
+  "Caso prático · Contratos",
+  "A notificação pode esperar?",
+  "Um atraso começa no dia 0. O contrato exige uma notificação por escrito até o dia 5. O custo final ainda é desconhecido.",
+  "Escolha o dia da notificação",
+  "Notificar hoje",
+  "Dia",
+  "Dias restantes",
+  "Último dia para notificar",
+  "Dias de atraso",
+  "Notifique agora e calcule o custo separadamente."
+ ],
+ "ar": [
+  "الدعم",
+  "الخصوصية",
+  "دون اتصال · 10 لغات",
+  "كيف تتخذ قرارك في موقع البناء؟",
+  "تدرّب على 20 حالة في أربعة مجالات، من الإخطار التعاقدي إلى موافقة اللجنة. اقرأ التفسير وراجع أخطاءك وتابع تقدّمك اليومي.",
+  "نبذة عن اختبار PMI",
+  "جرّب حالة · العقود",
+  "هل يمكن تأجيل الإخطار؟",
+  "بدأ التأخير في اليوم صفر. يشترط العقد إرسال إخطار كتابي في موعد أقصاه اليوم الخامس. التكلفة النهائية غير معروفة بعد.",
+  "اختر يوم إرسال الإخطار",
+  "أرسل اليوم",
+  "اليوم",
+  "الأيام المتبقية",
+  "اليوم آخر موعد للإخطار",
+  "أيام التأخير",
+  "أرسل الإخطار الآن واحسب التكلفة بشكل منفصل."
+ ]
+}
+const $=q=>document.querySelector(q),lang=$('#lang'),slider=$('#wait')
+function preferred(locales){
+ for(const loc of locales){
+  const id=loc.toLowerCase().replaceAll('_','-')
+  const base=id.split('-')[0]
+  if(base==='zh')return /-hant(?:-|$)/.test(id)||(!id.includes('-hans')&&/-(tw|hk|mo)(?:-|$)/.test(id))?'zh-Hant':'zh-Hans'
+  if(base==='pt')return 'pt-BR'
+  if(Object.hasOwn(copy,base))return base
+ }
+ return 'en'
+}
+if(typeof navigator!=='undefined')lang.value=preferred(navigator.languages??[navigator.language||'en'])
+function show(){
+ const t=copy[lang.value],n=Number(slider.value)
+ document.documentElement.lang=lang.value
+ document.documentElement.dir=lang.value==='ar'?'rtl':'ltr'
+ document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t[e.dataset.i])
+ $('.track').innerHTML=Array.from({length:8},(_,i)=>'<span class="'+(i===n?'now':i>5?'late':'')+'">'+i+'</span>').join('')
+ const message=n===0?t[15]:n===5?t[13]:(n<5?t[12]:t[14])+' '+Math.abs(n-5)
+ $('output').textContent=t[11]+' '+n+' · '+message
+}
+lang.onchange=slider.oninput=show
+$('button').onclick=()=>{slider.value=0;show()}
+show()
+</script></body></html>

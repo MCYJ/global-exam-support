@@ -96,3 +96,7 @@
 ## 2026-12-27 TOEFL iOS PRO
 
 TOEFL marketing, support and privacy pages disclose optional monthly/yearly StoreKit subscriptions for printing and PDF export. No change to Android billing.
+
+## 2026-12-28 · 자격시험 앱 7종 웹 체험
+
+GLB-2830, 2849, 2850, 2851, 2852, 2857, 2869 전용 경로에 시험별 과제와 아이콘을 추가했다. 26개 언어별 화면에 학습 방법과 개발 중 상태를 표시한다. PMI-CP 20개 사례는 10개 언어로 제공한다. 앱 출시 상태와 공통 지원·개인정보 페이지는 변경하지 않았다.

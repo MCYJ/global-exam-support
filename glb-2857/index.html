@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FinOps Certified Practitioner | RushLabs</title>
+<meta name="description" content="Calculate a shared cost and explore 36 bilingual FinOps cases offline.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{width:min(1120px,90%);margin:auto;background:radial-gradient(ellipse at top right,#165957,transparent 70%),#092326;color:#fbfaff;font:17px/1.54 system-ui,sans-serif}header,nav,footer,.row{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header,footer{padding:26px 0}header{border-bottom:1px solid #277692}img{border-radius:14px}a{color:#77E8E8;text-underline-offset:5px}
+button{font:inherit;font-weight:700;color:inherit;border:1px solid #77E8E8;background:none;cursor:pointer;border-radius:14px;padding:10px 14px;min-height:48px}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:9vh 0}
+h1{font-size:clamp(2rem,5.5vw,4.4rem);line-height:1.05;letter-spacing:-.04em;margin:22px 0;text-wrap:balance}p{max-width:44ch;color:#c3eee3}strong{color:#CCF468}h2{font-size:1.35rem;margin:10px 0;text-wrap:balance}
+section{background:#0D3439;border:1px solid #3b7098;border-radius:28px;padding:clamp(14px,3vw,30px);box-shadow:0 25px 70px #10082288}
+.map{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}
+.map button{display:flex;gap:3px;padding:5px;border:2px solid transparent}
+.track{height:13px;background:#15142a;border-radius:14px;overflow:hidden;margin:7px 0 16px}
+.track i{display:block;height:100%;background:#77E8E8;border-radius:14px}
+.track:nth-of-type(4) i{background:#CCF468}
+.map button{background:#092326;justify-content:center}
+.map button[aria-pressed=true]{background:#CCF468;color:#082134}
+.map button[aria-pressed=true],button:focus-visible{border-color:white;outline-offset:3px}output{display:block;min-height:4em;color:#CCF468}footer{border-top:1px solid #277692;color:#d2c3ec;font-size:.9rem}
+@media(max-width:820px){main{grid-template-columns:1fr;gap:22px;padding:30px 0}header,nav{gap:12px}section{max-width:540px}h1{font-size:clamp(2rem,10vw,3.6rem)}}
+select{font:inherit;padding:9px;border-radius:12px;background:#092326;color:white;border:1px solid #77E8E8}
+nav,header{flex-wrap:wrap}.map button{align-items:center;text-align:center;font-variant-numeric:tabular-nums}
+.line{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}.track i{background:#77E8E8}
+@media(max-width:520px){nav{font-size:15px}h1{font-size:clamp(1.65rem,8vw,2.1rem)}}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:12px 0}
+.strip span{display:grid;place-items:center;background:#092326;color:#c3d4ff;border-radius:6px;min-height:44px;font-variant-numeric:tabular-nums}
+.strip span.first{background:#77E8E8;color:#07162c}.strip span.last{background:#CCF468;color:#07162c}
+.map button{font-size:1.22rem}h2{line-height:1.17;overflow-wrap:anywhere}p{overflow-wrap:anywhere}
+main>*{min-width:0;overflow-wrap:anywhere}.strip{grid-template-columns:repeat(4,minmax(0,1fr))}.strip span{min-width:0;font-size:clamp(13px,4vw,17px)}@media(max-width:520px){nav{width:100%}select{max-width:100%}}.bill{display:grid;grid-template-columns:4em 1fr 2em;gap:8px;align-items:center;margin:7px 0}.bill b{height:.8em;background:#77E8E8;border-radius:1em}.bill b.win{background:#CCF468}.bill span:last-child{text-align:right}.bill b{transition:width .35s}#graph{margin:18px 0}@media(prefers-reduced-motion:reduce){.bill b{transition:none}}@media(max-width:520px){h1{font-size:1.9rem}header{justify-content:flex-start}}input{accent-color:#CCF468;width:100%}.strip{grid-template-columns:repeat(8,minmax(0,1fr))}.map button{align-items:center}input{width:100%;accent-color:#CCF468}output{min-height:5em}.map button{display:grid;padding:12px 6px;gap:6px}.map small{font-size:.78rem;font-weight:600}section{box-shadow:0 20px 56px #0e0c2780}.map span{display:block;height:5px;border-radius:4px;background:currentColor;margin:5px 0}output{min-height:4em}input{margin:1rem 0}main{padding:clamp(2rem,6vh,6rem) 0}.strip{display:flex;gap:4px}.strip span{flex:1;min-height:30px;background:#77E8E8}.map button{font-size:1.2rem}input{accent-color:#CCF468}.strip span{min-height:48px;display:grid;place-items:center;color:#071625;font-weight:700}.strip span.off{background:#092326;color:#bad6ee}.map button{font-size:1rem}input{accent-color:#CCF468}.map button{font-size:clamp(.86rem,3.6vw,1.08rem);overflow-wrap:normal;word-break:keep-all;padding:8px 3px}input{accent-color:#CCF468}#req{min-height:4.2em;display:block}section{min-width:0}@media(max-width:360px){.map{grid-template-columns:1fr}}
+main>*{min-width:0}h1{overflow-wrap:break-word}nav{max-width:100%}nav select{max-width:100%}.practice-help{margin-block:0 28px;border-top:1px solid currentColor;padding-block-start:16px}.practice-help>div{display:none}.practice-help summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700}.practice-help p{margin:4px 0 18px;max-width:65ch}.practice-help small{display:block;font-size:0.89rem;font-weight:600}
+html[lang="en"] .practice-help>div[lang="en"]{display:block}
+html[lang="ja"] .practice-help>div[lang="ja"]{display:block}
+</style></head><body>
+<header><div class="row"><img width="48" height="48" src="icon.png" alt=""><b>RushLabs</b></div>
+<nav><a href="../support.html?app=glb-2857" data-i="0">Support</a><a href="../privacy.html?app=glb-2857" data-i="1">Privacy</a>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="ja">日本語</option></select></nav></header>
+<main><article><strong data-i="2"></strong>
+<h1>FinOps Certified Practitioner</h1>
+<p data-i="3"></p><strong>EN · JA</strong></article>
+<section><strong data-i="4"></strong><h2 data-i="5"></h2>
+<label for="mode" data-i="6"></label>
+<input type="range" id="mode" min="0" max="3" step="1" value="0">
+<b id="req"></b>
+<div class="map"><button>$450</button><button>$525</button><button>$600</button><button>$675</button></div>
+<output aria-live="polite"></output>
+</section></main>
+<aside class="practice-help">
+<div lang="en"><small>App in development</small><details><summary>How to practise</summary><p>Choose an amount and the activity it represents. Check the formula, then retry missed cases from Chapters.</p></details></div>
+<div lang="ja"><small>アプリは開発中です</small><details><summary>学習の進め方</summary><p>金額と関連する業務を選び、答え合わせで計算式を確認。間違えた問題は章内で再挑戦できます。</p></details></div>
+</aside>
+<footer>© RushLabs</footer>
+<script>
+const copy={
+ en:['Support','Privacy','36 offline cases','Allocate shared costs, compare savings and see how much each order costs. Check your formula and revisit tricky cases.','Try a case','What is the amount?','Slide to change the case.','Correct!','Try again'],
+ ja:['サポート','プライバシー','オフライン演習 36問','共通費の配分、削減額の比較、注文あたりの費用を計算。式を確認し、苦手な問題に再挑戦できます。','演習を体験','金額はいくら？','スライダーで問題を変更します。','正解','もう一度']
+}
+const cases=[{"prompt": ["A uses 3 of 8 equal shares of a $1200 pool. Cost for A?", "共通費1200ドルを8口に分け、Aが3口を負担。Aの金額は？"], "term": "$450", "amounts": [450, 525, 600, 675], "detail": "1200 × 3 ÷ 8"}, {"prompt": ["90 orders cost $1620. Cost per order?", "90件の注文に1620ドル。注文1件あたりの費用は？"], "term": "$18", "amounts": [15, 18, 21, 24], "detail": "1620 ÷ 90"}, {"prompt": ["Turn off six idle workers for five days at $18 per worker-day. Savings?", "1台1日18ドルの遊休ワーカー6台を5日間停止。削減額は？"], "term": "$540", "amounts": [540, 648, 756, 864], "detail": "6 × 18 × 5"}, {"prompt": ["A script replaces 12 weekly manual checks at $9 each. Four weeks of labor avoided?", "週12件、1件9ドルの手作業をスクリプト化。4週間で省く作業費は？"], "term": "$432", "amounts": [288, 360, 432, 504], "detail": "12 × 9 × 4"}]
+const $=s=>document.querySelector(s),lang=$('#lang'),slider=$('input'),buttons=[...document.querySelectorAll('.map button')]
+let pick=-1
+function render(){
+ const words=copy[lang.value],n=Number(slider.value),item=cases[n],loc=Object.keys(copy).indexOf(lang.value)
+ document.documentElement.lang=lang.value
+ document.querySelectorAll('[data-i]').forEach(el=>el.textContent=words[el.dataset.i])
+ $('#req').textContent=item.prompt[loc]
+ buttons.forEach((b,i)=>b.textContent='$'+item.amounts[i])
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===pick))
+ $('output').textContent=pick<0?'':(buttons[pick].textContent===item.term?words[7]:words[8])+' · '+item.term+' · '+item.detail
+}
+lang.onchange=slider.oninput=()=>{pick=-1;render()}
+buttons.forEach((b,i)=>b.onclick=()=>{pick=i;render()})
+render()
+</script></body></html>
