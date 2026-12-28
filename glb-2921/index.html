@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CFA Level III Prep · Portfolio rebalancing essays | RushLabs</title>
+<meta name="description" content="A $100,000 portfolio targets 60% equities. Hold at either edge of the 55–65% band. Outside it, trade back to target. Move the marker to test both boundaries.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{background:#eff9f7;color:#0b2436;font:17px/1.55 system-ui,sans-serif;margin:0;word-break:keep-all}
+:lang(zh-Hans){word-break:normal}
+main,header,footer{width:min(91%,1120px);margin:auto}
+header,footer,nav,label,.identity,.metric{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:22px 0}
+header{border-bottom:1px solid #0b243630}
+.identity{flex-wrap:nowrap;line-height:1.2;font-size:clamp(1rem,2.3vw,1.35rem)}
+img{border-radius:22%;flex-shrink:0}
+a,summary{color:#126458;font-weight:650;text-underline-offset:.22em}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:clamp(30px,7vw,90px) 0}
+small{color:#126458;font-size:13px;letter-spacing:.08em;font-weight:760;text-transform:uppercase}
+h1{font:700 clamp(2.25rem,5vw,4.5rem)/1.06 Georgia,serif;letter-spacing:-.034em;margin:18px 0;text-wrap:balance}
+section p{max-width:44ch}
+aside{background:#0b2436;color:#fff;border-radius:24px;padding:clamp(17px,3vw,36px);box-shadow:0 20px 44px #0b243621}
+.metric{padding-bottom:20px;border-bottom:1px solid #ffffff38;line-height:1.25}
+output{color:#8cf0d9;font-weight:730;font-variant-numeric:tabular-nums}
+#result{font-size:clamp(24px,3vw,36px)}
+#plot{display:grid;gap:12px;margin:24px 0;font-variant-numeric:tabular-nums}
+.row{display:grid;align-items:center;grid-template-columns:4.6em 1fr 6em;gap:8px;font-size:clamp(13px,1.45vw,16px)}
+.row span:last-child{text-align:right}
+.track{background:#ffffff21;border-radius:3px;height:14px;overflow:hidden}
+i{height:100%;display:block;background:#ffffff88}
+.active{color:#8cf0d9;font-weight:700}
+.active i{background:currentColor}
+input{display:block;width:100%;height:38px;accent-color:#8cf0d9;margin:4px 0;cursor:pointer}
+button{font:inherit;background:transparent;border:1px solid #ffffff80;color:white;border-radius:30px;cursor:pointer;padding:7px 20px;min-height:44px}
+button:hover{background:#ffffff16}
+details{border-top:1px solid #0b243630;padding:20px 0}
+summary{cursor:pointer}
+footer{font-size:15px}
+@media(max-width:790px){main{grid-template-columns:100%;gap:22px}h1{font-size:clamp(32px,8vw,50px)}section p{margin-bottom:0}nav{font-size:15px}}
+
+:lang(ja){word-break:normal;line-break:strict}
+.group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.group button{flex:1 1 auto;padding-inline:12px}
+button[aria-pressed=true]{background:#8cf0d9;color:#0b2436;font-weight:bold;outline:2px solid #8cf0d9;outline-offset:2px}
+button.idea{border-radius:14px;text-align:left;display:grid;grid-template-columns:1fr auto;gap:8px;padding:12px 16px}
+.idea .track{grid-column:1/-1}
+.idea i{background:currentColor}
+.idea[aria-pressed=true] .track{background:#0002}
+.tiles{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.tiles i{aspect-ratio:1;height:auto;border:1px dashed #fff8;background:none;border-radius:5px}
+.tiles .done{background:#8cf0d9;border:0}
+#answer{border-left:3px solid #8cf0d9;padding-left:14px}
+.axis{height:36px;position:relative;margin-top:32px;background:#fff2;border-radius:7px}
+.band{position:absolute;inset:0 37.5%;background:#8cf0d9}
+#pin{position:absolute;top:-4px;height:44px;border:2px solid #0b2436;width:9px;background:white;transform:translateX(-50%);border-radius:4px}
+.ticks{justify-content:space-between;margin:8px 0 26px;font-size:14px}
+.ticks strong,#feedback{color:#8cf0d9}
+details{width:min(91%,1120px);margin:auto}
+</style></head>
+<body><header><strong class="identity"><img width="52" height="52" src="icon.png" alt="">CFA Level III Prep</strong>
+<nav><a href="../support.html?app=glb-2921">Support</a></nav></header>
+<main><section><small>Portfolio rebalancing essays</small><h1>Does this portfolio need a trade?</h1><p>A $100,000 portfolio targets 60% equities. Hold at either edge of the 55–65% band. Outside it, trade back to target. Move the marker to test both boundaries.</p><strong>24 offline cases in the app</strong></section>
+<aside aria-label="Does this portfolio need a trade?"><div class="metric">Order size <output id="result" aria-live="polite"></output></div>
+ <div class="axis" aria-hidden="true"><div class="band"></div><i id="pin"></i></div>
+ <div class="group ticks"><span>40%</span><strong>60% target</strong><span>80%</span></div>
+ <label for="weight">Equity weight <output for="weight" id="value"></output></label>
+ <input id="weight" type="range" min="40" max="80" value="68" step="1">
+ <p id="reason"></p><button id="reset">Reset example</button></aside></main>
+<details><summary>How to practise in the app</summary><p>Slide the equity weight to test the target band. Choose a policy and a case. Select Buy, Hold or Sell and write a reason. Review all three checks, revise your answer and compare drafts. Finish review records progress on this device.</p></details>
+<footer>RushLabs · iPhone &amp; iPad<a href="../privacy.html?app=glb-2921">Privacy</a></footer>
+<script>
+const el=id=>document.getElementById(id)
+function update(){
+ const w=Number(el('weight').value),delta=w-60,hold=Math.abs(delta)<=5
+ el('value').textContent=w+'%'
+ el('weight').setAttribute('aria-valuetext',w+'%')
+ el('pin').style.left=(w-40)*2.5+'%'
+ el('result').textContent=hold?'Hold':(delta>0?'Sell $':'Buy $')+(Math.abs(delta)*1000).toLocaleString('en-US')
+ el('reason').textContent=hold?'The weight stays within the band.':Math.abs(delta)+'% × $100,000 returns equities to 60%.'
+}
+el('weight').oninput=update
+el('reset').onclick=()=>{el('weight').value=68;update()}
+update()
+</script></body></html>

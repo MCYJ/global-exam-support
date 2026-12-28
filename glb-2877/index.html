@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PSPO III Product Owner · Defend decisions with evidence | RushLabs</title>
+<meta name="description" content="Compare the reported total with the items that meet the Definition of Done. Make your call, then see what the investor asks next.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{background:#edf5ff;color:#0a1a33;font:17px/1.55 system-ui,sans-serif;margin:0;word-break:keep-all}
+:lang(zh-Hans){word-break:normal}
+main,header,footer{width:min(91%,1120px);margin:auto}
+header,footer,nav,label,.identity,.metric{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:22px 0}
+header{border-bottom:1px solid #0a1a3330}
+.identity{flex-wrap:nowrap;line-height:1.2;font-size:clamp(1rem,2.3vw,1.35rem)}
+img{border-radius:22%;flex-shrink:0}
+a,summary{color:#184f89;font-weight:650;text-underline-offset:.22em}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:clamp(30px,7vw,90px) 0}
+small{color:#184f89;font-size:13px;letter-spacing:.08em;font-weight:760;text-transform:uppercase}
+h1{font:700 clamp(2.25rem,5vw,4.5rem)/1.06 Georgia,serif;letter-spacing:-.034em;margin:18px 0;text-wrap:balance}
+section p{max-width:44ch}
+aside{background:#0a1a33;color:#fff;border-radius:24px;padding:clamp(17px,3vw,36px);box-shadow:0 20px 44px #0a1a3321}
+.metric{padding-bottom:20px;border-bottom:1px solid #ffffff38;line-height:1.25}
+output{color:#75dbff;font-weight:730;font-variant-numeric:tabular-nums}
+#result{font-size:clamp(24px,3vw,36px)}
+#plot{display:grid;gap:12px;margin:24px 0;font-variant-numeric:tabular-nums}
+.row{display:grid;align-items:center;grid-template-columns:4.6em 1fr 6em;gap:8px;font-size:clamp(13px,1.45vw,16px)}
+.row span:last-child{text-align:right}
+.track{background:#ffffff21;border-radius:3px;height:14px;overflow:hidden}
+i{height:100%;display:block;background:#ffffff88}
+.active{color:#75dbff;font-weight:700}
+.active i{background:currentColor}
+input{display:block;width:100%;height:38px;accent-color:#75dbff;margin:4px 0;cursor:pointer}
+button{font:inherit;background:transparent;border:1px solid #ffffff80;color:white;border-radius:30px;cursor:pointer;padding:7px 20px;min-height:44px}
+button:hover{background:#ffffff16}
+details{border-top:1px solid #0a1a3330;padding:20px 0}
+summary{cursor:pointer}
+footer{font-size:15px}
+@media(max-width:790px){main{grid-template-columns:100%;gap:22px}h1{font-size:clamp(32px,8vw,50px)}section p{margin-bottom:0}nav{font-size:15px}}
+
+:lang(ja){word-break:normal;line-break:strict}
+.group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.group button{flex:1 1 auto;padding-inline:12px}
+button[aria-pressed=true]{background:#75dbff;color:#0a1a33;font-weight:bold;outline:2px solid #75dbff;outline-offset:2px}
+button.idea{border-radius:14px;text-align:left;display:grid;grid-template-columns:1fr auto;gap:8px;padding:12px 16px}
+.idea .track{grid-column:1/-1}
+.idea i{background:currentColor}
+.idea[aria-pressed=true] .track{background:#0002}
+.tiles{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.tiles i{aspect-ratio:1;height:auto;border:1px dashed #fff8;background:none;border-radius:5px}
+.tiles .done{background:#75dbff;border:0}
+#answer{border-left:3px solid #75dbff;padding-left:14px}
+.axis{height:36px;position:relative;margin-top:32px;background:#fff2;border-radius:7px}
+.band{position:absolute;inset:0 37.5%;background:#75dbff}
+#pin{position:absolute;top:-4px;height:44px;border:2px solid #0a1a33;width:9px;background:white;transform:translateX(-50%);border-radius:4px}
+.ticks{justify-content:space-between;margin:8px 0 26px;font-size:14px}
+.ticks strong,#feedback{color:#75dbff}
+details{width:min(91%,1120px);margin:auto}
+</style></head>
+<body><header><strong class="identity"><img width="52" height="52" src="icon.png" alt="">PSPO III Product Owner</strong>
+<nav><a href="../support.html?app=glb-2877">Support</a></nav></header>
+<main><section><small>Defend decisions with evidence</small><h1>An investor counts work before integration. What should enter your release forecast?</h1><p>Compare the reported total with the items that meet the Definition of Done. Make your call, then see what the investor asks next.</p><strong>24 offline cases in the app</strong></section>
+<aside aria-label="An investor counts work before integration. What should enter your release forecast?"><div class="metric">Reported items <output>14</output></div>
+ <p>Items meeting Done · 9 / 14</p>
+ <div class="tiles" aria-hidden="true"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div>
+ <p>How many would you count as complete?</p>
+ <div class="group"><button id="done">9 items</button><button id="all">All 14</button></div>
+ <div aria-live="polite"><div hidden id="evidence"><p id="feedback"></p><p>Five items still need integration. The investor requests a launch tomorrow.</p>
+ <button id="compare">Compare a response</button><p hidden id="answer">I would count the nine items that meet Done and show the remaining integration risk. I would explore releasing the usable subset and forecast the rest separately.</p>
+ <button id="again">Try again</button></div></div></aside></main>
+<details><summary>How to practise in the app</summary><p>Tap a chart row to inspect the change. Write your first call and reveal the next fact. Decide whether to keep or change your recommendation, select a review point and update your answer.</p></details>
+<footer>RushLabs · iPhone &amp; iPad<a href="../privacy.html?app=glb-2877">Privacy</a></footer>
+<script>
+const el=id=>document.getElementById(id)
+function pick(key){
+ for(const id of ['done','all'])el(id).setAttribute('aria-pressed',String(id===key))
+ el('evidence').hidden=false
+ el('answer').hidden=true
+ el('compare').hidden=false
+ el('feedback').textContent=key==='done'?'Exactly. Only 9 items meet Done.':'Check the remaining 5 items against the quality standard.'
+}
+el('done').onclick=()=>pick('done')
+el('all').onclick=()=>pick('all')
+el('compare').onclick=()=>{el('answer').hidden=false;el('compare').hidden=true}
+el('again').onclick=()=>{
+ el('evidence').hidden=true
+ for(const id of ['done','all'])el(id).setAttribute('aria-pressed','false')
+ el('done').focus()
+}
+</script></body></html>

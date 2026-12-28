@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PSPO I Scrum Product Owner · 価値と優先順位を考える24問 | RushLabs</title>
+<meta name="description" content="目標を選び、同じ費用で実現できる3つの案を比べましょう。棒の長さは、1,000人あたりの購入者の増加予測です。">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{background:#eff7f2;color:#0a3036;font:17px/1.55 system-ui,sans-serif;margin:0;word-break:keep-all}
+:lang(zh-Hans){word-break:normal}
+main,header,footer{width:min(91%,1120px);margin:auto}
+header,footer,nav,label,.identity,.metric{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:22px 0}
+header{border-bottom:1px solid #0a303630}
+.identity{flex-wrap:nowrap;line-height:1.2;font-size:clamp(1rem,2.3vw,1.35rem)}
+img{border-radius:22%;flex-shrink:0}
+a,summary{color:#01615e;font-weight:650;text-underline-offset:.22em}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:clamp(30px,7vw,90px) 0}
+small{color:#01615e;font-size:13px;letter-spacing:.08em;font-weight:760;text-transform:uppercase}
+h1{font:700 clamp(2.25rem,5vw,4.5rem)/1.06 Georgia,serif;letter-spacing:-.034em;margin:18px 0;text-wrap:balance}
+section p{max-width:44ch}
+aside{background:#0a3036;color:#fff;border-radius:24px;padding:clamp(17px,3vw,36px);box-shadow:0 20px 44px #0a303621}
+.metric{padding-bottom:20px;border-bottom:1px solid #ffffff38;line-height:1.25}
+output{color:#ffcf66;font-weight:730;font-variant-numeric:tabular-nums}
+#result{font-size:clamp(24px,3vw,36px)}
+#plot{display:grid;gap:12px;margin:24px 0;font-variant-numeric:tabular-nums}
+.row{display:grid;align-items:center;grid-template-columns:4.6em 1fr 6em;gap:8px;font-size:clamp(13px,1.45vw,16px)}
+.row span:last-child{text-align:right}
+.track{background:#ffffff21;border-radius:3px;height:14px;overflow:hidden}
+i{height:100%;display:block;background:#ffffff88}
+.active{color:#ffcf66;font-weight:700}
+.active i{background:currentColor}
+input{display:block;width:100%;height:38px;accent-color:#ffcf66;margin:4px 0;cursor:pointer}
+button{font:inherit;background:transparent;border:1px solid #ffffff80;color:white;border-radius:30px;cursor:pointer;padding:7px 20px;min-height:44px}
+button:hover{background:#ffffff16}
+details{border-top:1px solid #0a303630;padding:20px 0}
+summary{cursor:pointer}
+footer{font-size:15px}
+@media(max-width:790px){main{grid-template-columns:100%;gap:22px}h1{font-size:clamp(32px,8vw,50px)}section p{margin-bottom:0}nav{font-size:15px}}
+
+:lang(ja){word-break:normal;line-break:strict}
+.group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.group button{flex:1 1 auto;padding-inline:12px}
+button[aria-pressed=true]{background:#ffcf66;color:#0a3036;font-weight:bold;outline:2px solid #ffcf66;outline-offset:2px}
+button.idea{border-radius:14px;text-align:left;display:grid;grid-template-columns:1fr auto;gap:8px;padding:12px 16px}
+.idea .track{grid-column:1/-1}
+.idea i{background:currentColor}
+.idea[aria-pressed=true] .track{background:#0002}
+.tiles{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.tiles i{aspect-ratio:1;height:auto;border:1px dashed #fff8;background:none;border-radius:5px}
+.tiles .done{background:#ffcf66;border:0}
+#answer{border-left:3px solid #ffcf66;padding-left:14px}
+.axis{height:36px;position:relative;margin-top:32px;background:#fff2;border-radius:7px}
+.band{position:absolute;inset:0 37.5%;background:#ffcf66}
+#pin{position:absolute;top:-4px;height:44px;border:2px solid #0a3036;width:9px;background:white;transform:translateX(-50%);border-radius:4px}
+.ticks{justify-content:space-between;margin:8px 0 26px;font-size:14px}
+.ticks strong,#feedback{color:#ffcf66}
+details{width:min(91%,1120px);margin:auto}
+</style></head>
+<body><header><strong class="identity"><img width="52" height="52" src="icon.png" alt="">PSPO I Scrum Product Owner</strong>
+<nav><a lang="en" href="index.html">English</a><a lang="zh-Hans" href="zh-Hans.html">简体中文</a><a href="../support.html?app=glb-2875">サポート</a></nav></header>
+<main><section><small>価値と優先順位を考える24問</small><h1>購入者を増やすには？</h1><p>目標を選び、同じ費用で実現できる3つの案を比べましょう。棒の長さは、1,000人あたりの購入者の増加予測です。</p><strong>アプリで全24問をオフライン学習</strong></section>
+<aside aria-label="購入者を増やすには？"><div role="group" aria-label="目標を選択" class="group"><button id="goal0">初回注文</button><button id="goal1">再注文</button></div>
+  <div id="plot"><button class="idea" id="idea0"><span>簡単登録</span><b id="count0"></b><span class="track"><i id="bar0"></i></span></button><button class="idea" id="idea1"><span>通知</span><b id="count1"></b><span class="track"><i id="bar1"></i></span></button><button class="idea" id="idea2"><span>テンプレート</span><b id="count2"></b><span class="track"><i id="bar2"></i></span></button></div>
+  <div class="metric">最大との差<output id="result" aria-live="polite"></output></div></aside></main>
+<details><summary>アプリでの練習方法</summary><p>価値ラボで目標を切り替え、案をタップして効果の予測を比較します。章を選んで解答し、間違えた問題は復習からやり直せます。</p></details>
+<footer>RushLabs · iPhone &amp; iPad<a href="../privacy.html?app=glb-2875">プライバシー</a></footer>
+<script>
+const el=id=>document.getElementById(id)
+const estimates=[[72,24,46],[18,63,42]]
+let goal=0,idea=0
+function draw(){
+ const amounts=estimates[goal]
+ for(let i=0;i<2;i++)el('goal'+i).setAttribute('aria-pressed',String(goal===i))
+ amounts.forEach((value,i)=>{
+  el('idea'+i).setAttribute('aria-pressed',String(i===idea))
+  el('count'+i).textContent=value
+  el('bar'+i).style.width=(value/80*100)+'%'
+ })
+ el('result').textContent=Math.max(...amounts)-amounts[idea]
+}
+for(let i=0;i<2;i++)el('goal'+i).onclick=()=>{goal=i;draw()}
+for(let i=0;i<3;i++)el('idea'+i).onclick=()=>{idea=i;draw()}
+draw()
+</script></body></html>
