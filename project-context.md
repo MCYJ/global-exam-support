@@ -125,3 +125,7 @@ CFA Level II Prep 전용 페이지에 첫 사례 Alder의 요구수익률 조절
 - 2026-12-29 GLB-1229 BTEC 현금흐름 실습 페이지 추가. 영어·웨일스어 입금과 지급 월 16가지 조합 및 원자료 표를 화면 폭 5종에서 Safari 검증. 실제 앱 첫 사례의 월말 잔액과 대조.
 
 - 2026-12-29 SQLD 집계와 SQLP 실행 계획 페이지 추가. 앱 Session.swift로 집계 24개와 SQLite 조건 8개 추출. Safari 5개 화면 폭에서 160건 대조.
+
+## 2026-12-29 · Exam previews
+
+Added 33 localized exercises for 18 apps, with diagrams, offline study details, app icons and links to support and privacy. Safari passed answer selection, reset and width checks at 320, 390, 768, 1024 and 1440 px. The existing help and privacy pages are unchanged.
