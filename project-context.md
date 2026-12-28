@@ -129,3 +129,7 @@ CFA Level II Prep 전용 페이지에 첫 사례 Alder의 요구수익률 조절
 ## 2026-12-29 · Exam previews
 
 Added 33 localized exercises for 18 apps, with diagrams, offline study details, app icons and links to support and privacy. Safari passed answer selection, reset and width checks at 320, 390, 768, 1024 and 1440 px. The existing help and privacy pages are unchanged.
+
+## 2026-12-29 · Korean accounting exercises
+
+Added slider exercises for KOR-0326, KOR-0331 and KOR-0339 from their first practice records. Safari verified each exercise at five widths, including all 23 slider positions across the three pages. Existing KOR-0326 support route preserved.

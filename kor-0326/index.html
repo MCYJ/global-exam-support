@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>전산세무 2급 · 평균법과 선입선출법으로 푸는 환산량 | RushLabs</title>
+<meta name="description" content="완성도 막대를 움직여 재공품의 가공비 환산량을 계산하세요. 앱에서는 생산 기록 120개로 평균법과 선입선출법을 비교합니다.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#8b3f21"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>전산세무 2급</h1><p class="lead">평균법과 선입선출법으로 푸는 환산량</p><p class="summary">완성도 막대를 움직여 재공품의 가공비 환산량을 계산하세요. 앱에서는 생산 기록 120개로 평균법과 선입선출법을 비교합니다.</p>
+<a class="store" href="https://apps.apple.com/kr/app/id6810877923">App Store에서 보기<span aria-hidden="true">↗</span></a><small>오프라인 학습</small>
+</section><article data-answer="1">
+<div class="row">체험 문제<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 86" aria-hidden="true">
+<text x="30" y="33" fill="white" font-size="16">완성도</text>
+<text id="reading" x="290" y="33" fill="white" font-size="20" font-weight="700" text-anchor="end">60%</text>
+<rect x="30" y="50" width="260" height="12" rx="6" fill="#ffffff44"/>
+<rect id="meter" x="30" y="50" width="156" height="12" rx="6" fill="#ffdc7a"/></svg></div><label for="adjust">완성도 조절</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust"
+min="0" max="8" value="5" aria-valuetext="60%" data-items="[[10, &quot;가공비가 균등하게 발생합니다. 현재 공정은 10% 진행됐습니다.&quot;, [&quot;10개&quot;, &quot;20개&quot;, &quot;200개&quot;], &quot;200개 × 10% = 20개&quot;], [20, &quot;가공비가 균등하게 발생합니다. 현재 공정은 20% 진행됐습니다.&quot;, [&quot;20개&quot;, &quot;40개&quot;, &quot;200개&quot;], &quot;200개 × 20% = 40개&quot;], [30, &quot;가공비가 균등하게 발생합니다. 현재 공정은 30% 진행됐습니다.&quot;, [&quot;30개&quot;, &quot;60개&quot;, &quot;200개&quot;], &quot;200개 × 30% = 60개&quot;], [40, &quot;가공비가 균등하게 발생합니다. 현재 공정은 40% 진행됐습니다.&quot;, [&quot;40개&quot;, &quot;80개&quot;, &quot;200개&quot;], &quot;200개 × 40% = 80개&quot;], [50, &quot;가공비가 균등하게 발생합니다. 현재 공정은 50% 진행됐습니다.&quot;, [&quot;50개&quot;, &quot;100개&quot;, &quot;200개&quot;], &quot;200개 × 50% = 100개&quot;], [60, &quot;가공비가 균등하게 발생합니다. 현재 공정은 60% 진행됐습니다.&quot;, [&quot;60개&quot;, &quot;120개&quot;, &quot;200개&quot;], &quot;200개 × 60% = 120개&quot;], [70, &quot;가공비가 균등하게 발생합니다. 현재 공정은 70% 진행됐습니다.&quot;, [&quot;70개&quot;, &quot;140개&quot;, &quot;200개&quot;], &quot;200개 × 70% = 140개&quot;], [80, &quot;가공비가 균등하게 발생합니다. 현재 공정은 80% 진행됐습니다.&quot;, [&quot;80개&quot;, &quot;160개&quot;, &quot;200개&quot;], &quot;200개 × 80% = 160개&quot;], [90, &quot;가공비가 균등하게 발생합니다. 현재 공정은 90% 진행됐습니다.&quot;, [&quot;90개&quot;, &quot;180개&quot;, &quot;200개&quot;], &quot;200개 × 90% = 180개&quot;]]" data-unit="%" data-maximum="100">
+<script>
+window.addEventListener('DOMContentLoaded',()=>{
+ const el=id=>document.getElementById(id)
+ const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+ function sync(){
+  const [amount,prompt,values,why]=items[Number(slider.value)]
+  const text=amount+slider.dataset.unit
+  slider.setAttribute('aria-valuetext',text)
+  el('reading').textContent=text
+  el('meter').setAttribute('width',Math.round(amount*260/Number(slider.dataset.maximum)))
+  el('setup').textContent=prompt
+  el('result').dataset.why=why
+  document.querySelectorAll('#choices button').forEach((b,i)=>b.lastChild.textContent=values[i])
+  show(-1)
+ }
+ slider.addEventListener('input',sync)
+ el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync()})
+ sync()
+})
+</script><p id="setup">가공비가 균등하게 발생합니다. 현재 공정은 60% 진행됐습니다.</p>
+<h2 id="question">재공품 200개의 가공비 환산량은?</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>60개</button><button type="button" aria-pressed="false"><b>B</b>120개</button><button type="button" aria-pressed="false"><b>C</b>200개</button></div>
+<p id="result" role="status" data-retry="다시 풀어 보세요" data-success="정답입니다" data-why="200개 × 60% = 120개"></p>
+<button type="button" id="reset">처음부터</button></article></main>
+<footer><p>한국세무사회와 무관한 독립 학습 앱입니다.</p><nav><a href="../support.html?app=kor-0326">고객 지원</a><a href="../privacy.html?app=kor-0326">개인정보 보호</a></nav></footer>
+<script src="../study-preview/demo.js"></script></body></html>
