@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>국가유산수리기능자(화공) · RushLabs</title>
+<meta name="description" content="문양을 돌려 겹꽃을 만들고 대칭과 배색을 익혀 보세요. 화공 실기 도면을 읽는 오프라인 연습 20개를 담았어요.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0e3034;color:#fff6df;font:17px/1.65 system-ui,sans-serif;word-break:keep-all}
+main,header,footer{width:min(1120px,91%);margin:auto}
+header,footer,nav,.brand,.line,.dial{display:flex;align-items:center;gap:14px}
+header,footer{justify-content:space-between;flex-wrap:wrap;padding:24px 0;font-size:14px}
+header img{border-radius:13px}a{color:#a9f5d9;text-underline-offset:5px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:4vh 0}
+h1{font:800 clamp(40px,5vw,70px)/1.17 system-ui;letter-spacing:-.05em;margin:18px 0 24px}
+h1 em{color:#ffc354;font-style:normal}h2{font-size:24px;margin:0}p{margin:12px 0}
+strong{color:#a9f5d9}article{min-width:0}
+ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;padding:0;gap:12px 18px;margin-top:28px}
+li{border-top:1px solid #528580;padding-top:12px;font-weight:700}
+li b{font-size:13px;letter-spacing:1px;color:#ffc354;margin-right:8px}
+li small{display:block;color:#c4dad4;font-weight:500}
+section{background:#fff6df;color:#112f34;border-radius:28px;padding:clamp(16px,3vw,34px);box-shadow:0 24px 48px #041b1e80}
+.line{justify-content:space-between}.line img{object-fit:contain}
+svg{display:block;margin:6px auto;width:min(100%,266px);height:auto}
+#inside{transform-origin:0 0;transition:transform .24s ease}
+.dial{justify-content:center;margin:10px auto 16px;gap:24px}
+button{min-width:48px;min-height:48px;padding:6px 12px;font:700 20px system-ui;background:#0d645b;color:white;border:0;border-radius:50%;cursor:pointer}
+button:disabled{opacity:.38;cursor:default}
+button:focus-visible{outline:3px solid #bb371e;outline-offset:3px}
+output{font-size:28px;min-width:72px;text-align:center;font-variant-numeric:tabular-nums;font-weight:800}
+#check{border-radius:16px;width:100%;background:#123339;color:#fff6df;font-size:17px}
+#feedback{font-size:16px;font-weight:650;margin-bottom:0}
+footer{border-top:1px solid #528580;color:#d0e6df}
+@media(max-width:830px){main{display:block;padding:8px 0 32px}section{margin-top:28px}main,header,footer{max-width:540px}}
+@media(max-width:410px){ol{gap:10px}li{font-size:15px}li b{margin-right:4px}h1{font-size:36px}.line img{width:50px}}
+@media(prefers-reduced-motion:reduce){#inside{transition:none}}
+</style></head>
+<body>
+<header><div class="brand"><img src="icon.png" width="44" height="44" alt="">RushLabs</div>
+<nav><a href="../support.html?app=hrdk-0599">지원</a><a href="../privacy.html?app=hrdk-0599">개인정보</a></nav></header>
+<main>
+<article>
+<strong>국가유산수리기능자(화공)</strong>
+<h1>한 잎씩 돌리며<br><em>익히는 단청</em></h1>
+<p>문양을 그리기 전, 폭과 간격을 먼저 살펴보세요. 화첩에는 오프라인으로 풀 수 있는 실습 20개가 담겨 있어요.</p>
+<ol>
+<li><b>01</b>꽃띠 배치<small>여백을 뺀 너비 계산</small></li>
+<li><b>02</b>좌우 대칭<small>중심선 너머 짝 찾기</small></li>
+<li><b>03</b>회전 문양<small>겹꽃의 각도 조절</small></li>
+<li><b>04</b>배색 복원<small>빠진 색 채우기</small></li>
+</ol>
+<p>화첩에서 날짜별 실습 횟수를 확인하고 틀린 문양만 다시 풀어 보세요.</p>
+</article>
+<section aria-labelledby="title">
+<div class="line"><h2 id="title">엇갈린 겹꽃</h2><img id="ori" src="ori3.png" alt="" width="66" height="66"></div>
+<p>겉잎 10장 사이에 주홍빛 속잎을 맞춰 보세요. 속잎이 양쪽 겉잎에서 같은 거리에 오려면 몇 도 돌려야 할까요?</p>
+<svg viewBox="-120 -120 240 240" role="img" aria-label="청록색 겉잎과 회전하는 주홍색 속잎이 열 장씩 겹친 꽃">
+<defs><path id="leaf" d="M0 -10 C-31 -43 -20 -85 0 -110 C20 -85 31 -43 0 -10Z" stroke="#123339" stroke-width="1.8"/></defs>
+<circle r="115" stroke="#56766c" fill="none" stroke-dasharray="3 5"/>
+<g id="outside" fill="#107569"></g>
+<g transform="scale(.72)"><g id="inside" fill="#cd4026"></g></g>
+<circle r="18" fill="#f9b83d" stroke="#123339" stroke-width="2"/>
+</svg>
+<div class="dial">
+<button id="minus" aria-label="각도 줄이기">−</button>
+<output id="angle" aria-label="속잎 각도">10°</output>
+<button id="plus" aria-label="각도 늘리기">+</button>
+</div>
+<button id="check">도면 확인</button>
+<p id="feedback" role="status"></p>
+</section>
+</main>
+<footer>한국산업인력공단과 제휴하지 않은 독립 학습 앱입니다.
+<a href="https://www.q-net.or.kr/cst003.do?artlSeq=5209263&amp;boardId=Q130&amp;gId=43&amp;gSite=L&amp;id=cst00302">큐넷 화공 공개문제 ↗</a></footer>
+<script>
+const el=id=>document.getElementById(id)
+const petals=10,angles=[10,12,15,18,20,24,30]
+let index=0,done=false
+for(const id of ['outside','inside']){
+ for(let n=0;n<petals;n++){
+  const leaf=document.createElementNS('http://www.w3.org/2000/svg','use')
+  leaf.setAttribute('href','#leaf')
+  leaf.setAttribute('transform','rotate('+n*360/petals+')')
+  el(id).append(leaf)
+ }
+}
+function draw(){
+ const value=angles[index]
+ el('inside').style.transform='rotate('+value+'deg)'
+ el('angle').textContent=value+'°'
+ el('minus').disabled=done||index===0
+ el('plus').disabled=done||index===angles.length-1
+ el('feedback').textContent=''
+ el('check').textContent=done?'다시 풀기':'도면 확인'
+ el('ori').src=done?'ori8.png':'ori3.png'
+}
+el('plus').onclick=()=>{if(!done&&index<angles.length-1){index++;draw()}}
+el('minus').onclick=()=>{if(!done&&index>0){index--;draw()}}
+el('check').onclick=()=>{
+ if(done){done=false;index=0;draw();return}
+ const answer=360/petals/2
+ if(angles[index]===answer){
+  done=true
+  draw()
+  el('feedback').textContent='정답이에요! 겉잎 사이의 각도는 360° ÷ 10 = 36°예요. 절반인 18°를 돌리면 가운데에 와요.'
+ }else{
+  el('feedback').textContent='각도를 조금 더 '+(angles[index]<answer?'늘려':'줄여')+' 보세요. 겉잎 사이의 각도를 반으로 나눠요.'
+ }
+}
+draw()
+</script></body></html>

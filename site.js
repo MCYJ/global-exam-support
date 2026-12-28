@@ -2067,6 +2067,24 @@
       "sk": "Porovnaj receptúru s etiketou. Vyber chýbajúci alebo nezvýraznený alergén a skontroluj opravenú etiketu. V kapitolách si zopakuj chyby alebo vyber deň v grafe.",
       "cy": "Cymharwch y rysáit â’r label. Dewiswch yr alergen sydd ar goll neu heb ei amlygu, yna gwiriwch y label wedi’i gywiro. Yn y penodau, adolygwch gamgymeriadau neu dewiswch ddiwrnod ar y siart."
     }
+  ],
+  "kor-0332": [
+    "TAT 2급",
+    {
+      "ko": "당기 비용에서는 올해의 마지막 달을 선택하세요. 상품 문제에서는 기초 상품과 순매입액의 합계를 확인하세요. 만 원 단위로 금액을 입력하고 정답 확인을 누르세요. 결과 화면에서 틀린 단원을 누르면 오답만 다시 풀 수 있어요."
+    }
+  ],
+  "hrdk-0553": [
+    "의류기술사",
+    {
+      "ko": "단원에서 치수를 조절한 뒤 계산 확인을 누르세요. 구술 질문에 먼저 답하고 예시와 비교해 보세요. 결과 화면에서 누적 오답만 다시 풀 수 있어요."
+    }
+  ],
+  "hrdk-0599": [
+    "국가유산수리기능자(화공)",
+    {
+      "ko": "화첩에서 단원을 선택하고 실습 시작을 누르세요. 꽃띠와 겹꽃은 더하기와 빼기로 바꾸고, 대칭과 배색은 점이나 색을 누르세요. 도면 확인을 누르면 풀이가 나옵니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {

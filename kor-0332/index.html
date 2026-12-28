@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TAT 2급 · 선급비용과 상품매출원가 계산 연습 | RushLabs</title>
+<meta name="description" content="달력에서 기간을 나누고 상품의 흐름을 따라가며 결산 계산 24문제를 오프라인으로 연습하세요.">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:dark;--ink:#151a36;--mint:#86f3bc;--peach:#ffb784;--paper:#f4f5ff}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1190px;padding:0 5%;background:var(--ink);color:var(--paper);font:17px/1.6 system-ui,sans-serif;word-break:keep-all}
+header,footer,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header,footer{padding:26px 0;border-bottom:1px solid #41496a}
+header img{border-radius:11px;vertical-align:middle;margin-right:12px}
+a{color:var(--mint);text-underline-offset:5px;font-size:15px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:8vh 0}
+h1{font-size:clamp(36px,4.2vw,56px);letter-spacing:-.055em;line-height:1.22;margin:22px 0}
+h1 span{color:var(--mint)}
+h2{font-size:24px;margin:0;letter-spacing:-.04em}
+aside{color:#c9d0ee}
+aside strong{color:var(--peach)}
+ul{padding:0;list-style:none;margin:26px 0}
+li{display:flex;gap:14px;margin:12px 0;align-items:center}
+li b{min-width:64px;color:var(--mint)}
+section{border-radius:26px;background:var(--paper);padding:clamp(18px,3vw,32px);color:var(--ink);box-shadow:0 25px 70px #050b23}
+section img{width:72px;height:72px;object-fit:contain}
+section p{margin:10px 0}
+button,input{font:inherit;font-weight:700;color:var(--ink);border:0;border-radius:12px}
+button{min-height:46px;background:#dfe3f4;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid #5861b0;outline-offset:2px}
+button[aria-pressed=true]{background:var(--mint)}
+#months{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
+#months.active button[aria-pressed=false]{background:var(--peach)}
+label{display:flex;align-items:center;gap:8px;margin:16px 0}
+input{background:white;border:1px solid #8b94b8;flex:1;min-width:0;width:90px;padding:10px 12px}
+#submit{background:var(--ink);color:white;width:100%}
+#feedback{font-weight:700;color:#165945;min-height:1.6em;margin-bottom:0}
+footer{border-top:1px solid #41496a;border-bottom:0;color:#c9d0ee}
+@media(max-width:810px){main{grid-template-columns:1fr;gap:32px;padding:32px 0}header{padding:16px 0}section img{width:54px;height:54px}h2{font-size:21px}}
+</style>
+</head>
+<body>
+<header><b><img src="icon.png" width="46" height="46" alt="">RushLabs</b>
+<nav><a href="../support.html?app=kor-0332">지원</a><a href="../privacy.html?app=kor-0332">개인정보</a></nav></header>
+<main>
+<article>
+<strong>TAT 2급　·　출시 준비 중</strong>
+<h1>결산 계산을<br><span>그림으로 연습해요</span></h1>
+<aside>올해 비용과 다음 해의 선급비용을 나누고, 팔린 상품과 남은 상품의 원가를 비교해 보세요.</aside>
+<ul>
+<li><b>24문제</b>인터넷 없이 직접 금액 입력</li>
+<li><b>4단원</b>당기 비용 · 선급비용 · 상품매출원가 · 기말 상품</li>
+<li><b>복습</b>일별 기록과 단원별 오답 다시 풀기</li>
+</ul>
+<a href="https://at.kicpa.or.kr/home/info/info01002l.jsp?jm_cd=C">한국공인회계사회 출제 범위 보기 ↗</a>
+</article>
+<section aria-labelledby="demo">
+<div class="line"><h2 id="demo">당기 비용 연습</h2><img id="ori" src="ori3.png" alt=""></div>
+<p>10월 1일에 12개월분 보험료 120만 원을 미리 냈어요. 매월 같은 금액으로 나눌 때 올해 비용은 얼마일까요?</p>
+<p id="hint" aria-live="polite">올해에 포함할 마지막 달을 누르세요.</p>
+<div id="months"></div>
+<form id="exercise">
+<label>당기 비용 <input id="amount" required inputmode="numeric" pattern="[0-9]{1,3}" autocomplete="off" maxlength="3">만 원</label>
+<button id="submit">답 확인</button>
+</form>
+<p id="feedback" role="status"></p>
+</section>
+</main>
+<footer><span>RushLabs · TAT 2급</span><small>독립 학습 앱입니다.</small></footer>
+<script>
+const byId=id=>document.getElementById(id)
+const grid=byId('months'),hint=byId('hint'),amount=byId('amount'),feedback=byId('feedback')
+const start=10,duration=12,paid=120
+const elapsed=13-start,answer=paid/duration*elapsed
+const initial=hint.textContent
+let complete=false
+function split(count){
+ grid.classList.toggle('active',count>0)
+ for(let i=0;i<grid.children.length;i++)grid.children[i].setAttribute('aria-pressed',String(i<count))
+ hint.textContent=count?'올해 '+count+'개월 · 내년 '+(duration-count)+'개월':initial
+}
+for(let i=0;i<duration;i++){
+ const button=document.createElement('button')
+ button.textContent=(start+i-1)%12+1+'월'
+ button.setAttribute('aria-pressed','false')
+ button.onclick=()=>{if(!complete)split(i+1)}
+ grid.appendChild(button)
+}
+byId('exercise').onsubmit=e=>{
+ e.preventDefault()
+ if(complete){
+  complete=false
+  amount.disabled=false
+  amount.value=''
+  feedback.textContent=''
+  byId('ori').src='ori3.png'
+  byId('submit').textContent='답 확인'
+  for(const b of grid.children)b.disabled=false
+  split(0)
+  amount.focus()
+ }else if(!/^[0-9]{1,3}$/.test(amount.value)||Number(amount.value)!==answer){
+  feedback.textContent='10월부터 12월까지 월 보험료를 더해 보세요.'
+  amount.select()
+ }else{
+  complete=true
+  split(elapsed)
+  for(const b of grid.children)b.disabled=true
+  amount.disabled=true
+  byId('ori').src='ori8.png'
+  byId('submit').textContent='다시 풀기'
+  feedback.textContent='정답이에요! 월 10만 원 × 3개월 = 30만 원'
+ }
+}
+</script>
+</body>
+</html>

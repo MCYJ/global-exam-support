@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="의류기술사 계산과 구술 연습. 여유량, 재단 폭, 세탁 수축률, 원단 이용률을 그림으로 확인하세요.">
+<title>의류기술사 · 의복 설계와 생산 품질 관리 | RushLabs</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{--ink:#18263d;--chalk:#84e5d7;--peach:#ffa077;--paper:#fff6e2}
+*{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:0 5%;background:var(--ink);color:var(--paper);font:17px/1.6 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--chalk);text-underline-offset:5px}
+header,footer,nav,label,.line{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+header,footer{padding:24px 0;font-size:15px}
+header img{vertical-align:middle;margin-right:8px;border-radius:10px}
+main{border-block:1px dashed #8396ad;display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:10vh 0}
+h1{font-size:clamp(34px,4vw,54px);line-height:1.25;letter-spacing:-.045em;margin:18px 0}
+strong{color:var(--peach)}h1 span{color:var(--chalk)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;margin:32px 0}dt{color:var(--chalk)}dd{margin:0}
+section{padding:clamp(22px,3vw,40px);color:var(--ink);background:var(--paper);border-radius:22px;outline:1px dashed #64768c;outline-offset:-9px}
+h2{font-size:24px;margin:0}section p{margin:10px 0}
+svg{width:100%;display:block}input,button{min-height:48px;width:100%;accent-color:var(--ink);cursor:pointer}button{background:var(--ink);color:white;font:inherit;font-weight:700;border:0;border-radius:24px}
+output{font-size:22px;font-weight:800}#feedback{min-height:3.2em;font-size:16px}
+@media(max-width:790px){main{grid-template-columns:1fr;gap:32px;padding:38px 0}header,footer{padding:16px 0}}
+</style></head><body>
+<header><b><img src="icon.png" width="44" height="44" alt="">의류기술사</b><nav><a href="../support.html?app=hrdk-0553">지원</a><a href="../privacy.html?app=hrdk-0553">개인정보</a></nav></header>
+<main><article>
+<strong>필기와 구술 · 오프라인 연습</strong>
+<h1>직접 치수를 정하고<br><span>근거를 말해 보세요</span></h1>
+<p>계산 20문제와 구술 질문 20개를 네 단원에 담았습니다. 계산을 마치면 현장에서 내린 판단을 말로 풀어 보고 예시와 비교하세요.</p>
+<dl><dt>설계와 재단</dt><dd>착용 여유량 · 재단 폭과 시접</dd><dt>시험과 생산</dt><dd>세탁 후 수축률 · 원단 이용률</dd><dt>복습</dt><dd>일별 풀이 기록 · 누적 오답</dd></dl>
+<a href="https://www.q-net.or.kr/crf005.do?id=crf00503&amp;jmCd=0561">큐넷 종목 정보 보기 ↗</a></article>
+<section aria-label="시접 계산 체험">
+<div class="line"><h2>포켓 입구 재단하기</h2><img id="ori" src="ori3.png" alt="" width="65" height="65"></div>
+<p>완성 폭은 14cm입니다. 양쪽에 시접을 각각 1cm씩 두려면 몇 cm로 잘라야 할까요?</p>
+<svg viewBox="0 0 280 127" role="img" aria-label="주황색 양끝은 시접, 초록색은 시접을 뺀 폭, 점선은 목표 폭입니다.">
+<rect id="piece" x="56" y="16" width="168" height="84" fill="#ff9e76"/>
+<rect id="inner" x="68" y="16" width="144" height="84" fill="#84e5d7"/>
+<rect x="56" y="10" width="168" height="96" fill="none" stroke="#18263d" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="140" y="62" text-anchor="middle" font-size="13" fill="#18263d">점선 안쪽 14cm</text>
+<path d="M20 117h240" stroke="#18263d" stroke-width="7" stroke-dasharray="1 11"/>
+</svg>
+<label for="width">재단 폭 <output id="amount" for="width">14 cm</output></label>
+<input id="width" type="range" min="12" max="20" step="1" value="14">
+<button id="check" type="button">계산 확인</button>
+<p id="feedback" role="status">주황색 시접을 뺀 폭을 점선에 맞춰 보세요.</p>
+</section></main>
+<footer>RushLabs <small>한국산업인력공단과 제휴하지 않은 독립 학습 앱입니다.</small></footer>
+<script>
+const el=id=>document.getElementById(id)
+const field=el('width')
+function draw(){
+ const w=Number(field.value)
+ el('amount').textContent=w+' cm'
+ for(const [id,cm] of [['piece',w],['inner',w-2]]){
+  el(id).setAttribute('x',140-6*cm)
+  el(id).setAttribute('width',12*cm)
+ }
+ el('ori').src='ori3.png'
+ el('feedback').textContent='주황색 시접을 뺀 폭을 점선에 맞춰 보세요.'
+}
+field.oninput=draw
+el('check').onclick=()=>{
+ const inner=Number(field.value)-2
+ el('ori').src=inner===14?'ori5.png':'ori3.png'
+ el('feedback').textContent=inner===14?'14 + 1 + 1 = 16cm. 시접과 완성 치수를 구분하는 이유를 말해 보세요.':'완성 폭이 '+inner+'cm예요. 재단 폭을 조금 더 '+(inner<14?'늘려':'줄여')+' 보세요.'
+}
+draw()
+</script></body></html>
