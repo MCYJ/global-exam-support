@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESB ESOL Reading Entry 2 · RushLabs</title>
+<meta name="description" content="Read a train notice and choose your platform and departure time. Try an Entry 2 reading activity from the app.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#072f32;color:#f6fff8;font:17px/1.5 system-ui,sans-serif}
+main,header,footer{width:min(1100px,91%);margin:auto}
+header,footer,nav,.line{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:24px 0;font-size:14px}
+header img{border-radius:12px}a{color:#a9fdd9;text-underline-offset:4px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center;padding:5vh 0}
+h1{font-size:clamp(40px,5.4vw,72px);line-height:1.03;letter-spacing:-.05em;margin:16px 0 24px;text-wrap:balance}
+strong{color:#ffce61}h2{font-size:24px;line-height:1.2;margin:0}p{margin:12px 0}
+small{font-weight:750;color:#a9fdd9;letter-spacing:.1em}
+ol{padding:0;list-style:none;margin:32px 0 0;position:relative}
+ol:before{content:'';position:absolute;top:16px;bottom:16px;left:15px;border-left:2px solid #9fffd1}
+li{display:flex;gap:12px;align-items:center;margin:14px 0}
+li b{position:relative;display:grid;place-items:center;background:#9fffd1;color:#072f32;border-radius:50%;flex:0 0 32px;height:32px;font-size:14px}
+form{background:#fafff7;color:#092e31;border-radius:26px;padding:clamp(16px,3vw,36px);box-shadow:0 18px 42px #001a1c66;min-width:0}
+.line{justify-content:space-between;flex-wrap:nowrap}.line img{object-fit:contain}
+.notice{font-size:19px;padding:18px;background:#e2f6ec;border-radius:16px}
+fieldset{border:0;padding:0;min-width:0;margin:18px 0}
+legend{font-size:15px;font-weight:bold;padding:0;margin-bottom:6px}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+label{position:relative;cursor:pointer}input{position:absolute;opacity:0}
+span,button{display:block;border:2px solid #b3cec6;border-radius:12px;font:700 16px/1.3 system-ui;text-align:center;padding:12px 2px}
+input:checked+span{background:#ffce61;border-color:#092e31}
+input:focus-visible+span,button:focus-visible{outline:3px solid #136cca;outline-offset:2px}
+button{width:100%;background:#092e31;color:white;border-color:#092e31;cursor:pointer}
+#feedback{font-size:16px;font-weight:600}
+footer{border-top:1px solid #417173;color:#c2ddd6}
+@media(max-width:820px){main{display:block;padding:12px 0}form{margin-top:28px}main,header,footer{max-width:540px}}
+@media(max-width:420px){span{font-size:14px}.line img{width:52px}.notice{font-size:17px;padding:14px}}
+</style></head><body>
+<header><div class="line"><img src="icon.png" width="42" height="42" alt="">RushLabs</div>
+<nav><a href="../support.html?app=glb-1401">Support</a><a href="../privacy.html?app=glb-1401">Privacy</a></nav></header>
+<main><section>
+<small>ESB ESOL Reading Entry 2</small>
+<h1>Read the sign.<br><strong>Catch the train.</strong></h1>
+<p>Practise with 30 everyday notices offline. Follow three routes of ten stops and revisit the ones you missed.</p>
+<ol><li><b>1</b>Find the place and time in a notice.</li>
+<li><b>2</b>Check your ticket against the clues.</li>
+<li><b>3</b>Track daily practice and try missed stops again.</li></ol>
+<p>Explore four question types in the app. Choose an answer, match pairs, fill a gap or write a short answer.</p>
+</section>
+<form id="ticket">
+<div class="line"><h2>Catch the train to York.</h2><img src="ori3.png" id="ori" alt="" width="72" height="72"></div>
+<p class="notice">The 8:10 train to York is late. It will leave at 8:40 from platform 5, not platform 2.</p>
+<fieldset><legend>Which platform?</legend><div class="choices">
+<label><input type="radio" name="place" required value="Platform 5"><span>Platform 5</span></label>
+<label><input type="radio" name="place" value="Platform 2"><span>Platform 2</span></label>
+<label><input type="radio" name="place" value="Platform 8"><span>Platform 8</span></label>
+</div></fieldset>
+<fieldset><legend>What time?</legend><div class="choices">
+<label><input type="radio" name="time" required value="8:10"><span>8:10</span></label>
+<label><input type="radio" name="time" value="8:05"><span>8:05</span></label>
+<label><input type="radio" name="time" value="8:40"><span>8:40</span></label>
+</div></fieldset>
+<p id="feedback" role="status"></p>
+<button id="check">Check my ticket</button></form></main>
+<footer>Independent practice. No affiliation with English Speaking Board (International) Ltd.
+<a href="https://esbuk.org/index.php/esol-skills-for-life/">Exam information ↗</a></footer>
+<script>
+const form=document.getElementById('ticket'),feedback=document.getElementById('feedback')
+const check=document.getElementById('check'),ori=document.getElementById('ori')
+const groups=form.querySelectorAll('fieldset')
+let done=false
+form.onchange=()=>{feedback.textContent=''}
+form.onsubmit=event=>{
+ event.preventDefault()
+ if(done){
+  for(const group of groups)group.disabled=false
+  form.reset()
+  done=false
+  ori.src='ori3.png'
+  check.textContent='Check my ticket'
+  feedback.textContent=''
+  form.querySelector('input').focus()
+  return
+ }
+ const place=form.elements.place.value==='Platform 5',time=form.elements.time.value==='8:40'
+ if(place&&time){
+  done=true
+  for(const group of groups)group.disabled=true
+  feedback.textContent='Ticket ready! Platform 5 at 8:40. The new time and platform come after “will leave”.'
+  ori.src='ori8.png'
+  check.textContent='Try again'
+ }else{
+  feedback.textContent=place?'Right platform. Look for the new time after “will leave”.':time?'Right time. Look for the platform after “from”.':'Check both details after “will leave”.'
+ }
+}
+</script></body></html>
