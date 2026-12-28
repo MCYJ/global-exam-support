@@ -2018,11 +2018,43 @@
       "ja": "名前空間ごとに動詞とリソースの組を数えます。両方の規則で許可された組は1回だけ集計し、権限マップで比較します。",
       "zh-Hans": "按命名空间统计不同的动词和资源组合。两条规则授予的相同权限只计一次，在权限矩阵中比较三个命名空间。"
     }
+  ],
+  "glb-2852": [
+    "KCNA Kubernetes Cloud Native",
+    {
+      "en": "Choose one term for the scenario and another for the definition. After checking both, tap a term to compare its meaning with the other three.",
+      "ja": "場面と特徴に合う用語を1つずつ選択。答え合わせ後に用語をタップすると、4つの定義を比較できます。",
+      "zh-Hans": "为场景和定义各选一个术语。检查答案后，点击任意术语，对照四个选项的含义。"
+    }
+  ],
+  "glb-2857": [
+    "FinOps Certified Practitioner",
+    {
+      "en": "Choose an amount and the activity it represents. Check the formula, then retry missed cases from Chapters.",
+      "ja": "金額と関連する業務を選び、答え合わせで計算式を確認。間違えた問題は章内で再挑戦できます。"
+    }
+  ],
+  "glb-2869": [
+    "PMI-CP",
+    {
+      "en": "Choose a floor and tap its chapter button. Use the day counter in Notice window. After checking your answer, return to Site desk to review mistakes.",
+      "ko": "층을 선택하고 아래 챕터 버튼을 누르세요. 통지 기한 사례에서는 대기 일수를 조절할 수 있습니다. 채점한 뒤 현장 보드에서 오답을 복습하세요.",
+      "ar": "اختر طابقًا ثم اضغط على زر الفصل أسفله. غيّر مدة الانتظار في حالة مهلة الإخطار. بعد التحقق من الإجابة، عد إلى لوحة الموقع لمراجعة الأخطاء.",
+      "de": "Wählen Sie eine Etage und tippen Sie auf die Schaltfläche darunter. Ändern Sie im Fall Meldefrist die Wartezeit. Über die Bauübersicht können Sie Fehler wiederholen.",
+      "es": "Elige una planta y pulsa el botón del capítulo. Ajusta la espera en Plazo de aviso. Una vez comprobada la respuesta, vuelve al panel para repasar los errores.",
+      "fr": "Sélectionnez un étage puis touchez le bouton du chapitre. Modifiez le délai dans le cas Délai de notification. Retrouvez vos erreurs dans le tableau de chantier.",
+      "ja": "階を選び、その下の章ボタンを押します。「通知期限」では待ち日数を調整できます。解答を確認したら現場ボードから間違いを復習できます。",
+      "pt-BR": "Escolha um andar e toque no botão do capítulo. Ajuste a espera no caso Prazo de notificação. Confira a resposta e volte ao painel da obra para rever os erros.",
+      "zh-Hans": "选择楼层，再点下方的章节按钮。在通知期限案例中调整等待天数，检查答案后返回现场看板复习错题。",
+      "zh-Hant": "選擇樓層，再點下方的章節按鈕。在通知期限案例中調整等待天數，核對答案後返回工地看板複習錯題。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
       const [name, tips] = paid[app];
       const labels = {
+        "pt-BR": ["Primeiros passos","A versão paga para iOS dispensa login e compras adicionais. Para baixar de novo, use a mesma Conta Apple da compra.","Outras versões"],
+        ar: ["البدء","لا يتطلب إصدار iOS المدفوع تسجيل الدخول أو مشتريات إضافية. لإعادة التنزيل، استخدم حساب Apple الذي اشتريت التطبيق به.","الإصدارات الأخرى"],
         cs: ["Začínáme","Placená verze pro iOS nevyžaduje přihlášení ani další nákupy. Pro opětovné stažení použijte účet Apple, přes který jste aplikaci zakoupili.","Další verze"],
         pl: ["Pierwsze kroki","Płatna wersja na iOS nie wymaga logowania ani dodatkowych zakupów. Aby pobrać ją ponownie, użyj konta Apple użytego przy zakupie.","Inne wersje"],
         it: ["Come iniziare", "La versione iOS a pagamento non richiede accesso né altri acquisti. Per scaricarla di nuovo usa lo stesso Apple Account.", "Altre versioni"],
@@ -2069,6 +2101,7 @@
       const render = () => {
         const l = select.value;
         card.lang = summary.lang = l;
+        card.dir = summary.dir = l === "ar" ? "rtl" : "ltr";
         [heading.textContent, access.textContent, summary.textContent] = labels[l];
         tip.textContent = tips[l];
       };
