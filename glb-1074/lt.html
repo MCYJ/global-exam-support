@@ -1,0 +1,48 @@
+<!doctype html><html lang="lt"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Highfield L2 Food Safety · Patikrink etiketę | RushLabs</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1140px;padding:4vw;color:#123e38;background:#f6f5ec;font:17px/1.45 system-ui}nav,footer,header{display:flex;align-items:center;gap:16px;flex-wrap:wrap}nav{justify-content:space-between;border-bottom:1px solid #cbdbd0;padding-bottom:20px}main{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;margin:6vh 0}h1{font-size:clamp(38px,5vw,74px);line-height:1.03;letter-spacing:-.045em;margin:24px 0;text-wrap:balance}h2{font-size:26px;line-height:1.18}img{border-radius:22%}section{background:#113e38;color:#fff;border-radius:28px;padding:clamp(20px,3vw,40px);box-shadow:0 18px 42px #16382a18}small,section p{color:#bfdbcb}small{font-weight:650}span{color:white;font-size:19px}b{color:#dcff86;text-decoration:underline}button,select{font:inherit;cursor:pointer;color:inherit;border-radius:14px;border:1px solid #87aaa1;padding:11px 14px;background:transparent}button{margin:4px 4px 4px 0}button:enabled:hover,.next,button.right{background:#daff83;color:#14352d}button.miss{border-color:#ffb497;text-decoration:line-through}button:disabled{opacity:1;cursor:default}output:not([hidden]){display:block;border-top:1px dashed #7c9e91;margin-top:20px;padding-top:18px}a{color:inherit}footer{font-size:14px}footer a:first-of-type{margin-left:auto}article p{font-size:20px}aside{border-left:4px solid #72ac87;padding-left:14px;margin-top:28px} @media(max-width:820px){main{grid-template-columns:1fr;margin:30px 0}body{padding:6vw}footer a:first-of-type{margin:0}}
+</style>
+<nav><strong>RushLabs</strong><select aria-label="Language" onchange="location.href=this.value"><option value="index.html" >English</option><option value="lt.html" selected>Lietuvių</option><option value="pl.html" >Polski</option><option value="pt-PT.html" >Português</option><option value="sk.html" >Slovenčina</option><option value="cy.html" >Cymraeg</option></select></nav>
+<main><article><header><img src="icon.png" alt="" width="68" height="68">Highfield L2 Food Safety</header>
+<h1>Patikrink etiketę</h1><p>Palygink receptūrą su etiketėje nurodytomis sudedamosiomis dalimis.</p><strong>Pratybos be interneto · 36 užduotys</strong>
+<aside>Skyriai · Pakartoti klaidas · Atsakymai per dieną<br>iPhone &amp; iPad · Kuriama</aside></article>
+<div><section ><small>01 / 03 · Alergenai</small>
+<h2 tabindex="-1">Kuri sudedamoji dalis yra JK alergenų sąraše?</h2>
+<p>Receptūra<br><span>Ryžiai, Cukrus, Pienas, Druska</span></p>
+<p>Etiketė<br><span>Ryžiai, Cukrus, Pienas, Druska</span></p>
+<div><button data-match="false">Ryžiai</button><button data-match="false">Cukrus</button><button data-match="true">Pienas</button><button data-match="false">Druska</button></div>
+<output hidden>Atsakymas · <strong>Pienas</strong><p>Pataisyta etiketė<br><span>Ryžiai, Cukrus, <b>Pienas</b>, Druska</span></p></output>
+<button hidden class="next">Toliau →</button></section><section hidden><small>02 / 03 · Trūkstamos sudedamosios dalys</small>
+<h2 tabindex="-1">Kurio alergeno trūksta etiketėje?</h2>
+<p>Receptūra<br><span>Cukrus, Žemės riešutai, Garstyčios, Druska</span></p>
+<p>Etiketė<br><span>Cukrus, <b>Žemės riešutai</b>, Druska</span></p>
+<div><button data-match="false">Cukrus</button><button data-match="false">Žemės riešutai</button><button data-match="true">Garstyčios</button><button data-match="false">Druska</button></div>
+<output hidden>Atsakymas · <strong>Garstyčios</strong><p>Pataisyta etiketė<br><span>Cukrus, <b>Žemės riešutai</b>, <b>Garstyčios</b>, Druska</span></p></output>
+<button hidden class="next">Toliau →</button></section><section hidden><small>03 / 03 · Paryškinimas</small>
+<h2 tabindex="-1">Kurį alergeną dar reikia paryškinti?</h2>
+<p>Receptūra<br><span>Sojos, Druska, Kviečiai, Bulvės</span></p>
+<p>Etiketė<br><span>Sojos, Druska, <b>Kviečiai</b>, Bulvės</span></p>
+<div><button data-match="true">Sojos</button><button data-match="false">Druska</button><button data-match="false">Kviečiai</button><button data-match="false">Bulvės</button></div>
+<output hidden>Atsakymas · <strong>Sojos</strong><p>Pataisyta etiketė<br><span><b>Sojos</b>, Druska, <b>Kviečiai</b>, Bulvės</span></p></output>
+<button hidden class="next">Iš naujo →</button></section></div></main>
+<footer>Nepriklausoma mokymosi priemonė<a href="../support.html?app=glb-1074">Pagalba</a><a href="../privacy.html?app=glb-1074">Privatumas</a></footer>
+<script>
+const cards=[...document.querySelectorAll('section')]
+cards.forEach((card,i)=>{
+ const choices=card.querySelectorAll('[data-match]'),out=card.querySelector('output'),next=card.querySelector('.next')
+ choices.forEach(btn=>btn.onclick=()=>{
+  choices.forEach(b=>{b.disabled=true;b.className=b.dataset.match==='true'?'right':b===btn?'miss':''})
+  out.hidden=next.hidden=false
+  out.tabIndex=-1
+  out.focus()
+ })
+ next.onclick=()=>{
+  card.hidden=out.hidden=next.hidden=true
+  choices.forEach(b=>{b.disabled=false;b.className=''})
+  const target=cards[(i+1)%cards.length]
+  target.hidden=false
+  target.querySelector('h2').focus()
+ }
+})
+</script></html>

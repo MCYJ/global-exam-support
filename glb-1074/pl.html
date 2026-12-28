@@ -1,0 +1,48 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Highfield L2 Food Safety · Sprawdź etykietę | RushLabs</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1140px;padding:4vw;color:#123e38;background:#f6f5ec;font:17px/1.45 system-ui}nav,footer,header{display:flex;align-items:center;gap:16px;flex-wrap:wrap}nav{justify-content:space-between;border-bottom:1px solid #cbdbd0;padding-bottom:20px}main{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;margin:6vh 0}h1{font-size:clamp(38px,5vw,74px);line-height:1.03;letter-spacing:-.045em;margin:24px 0;text-wrap:balance}h2{font-size:26px;line-height:1.18}img{border-radius:22%}section{background:#113e38;color:#fff;border-radius:28px;padding:clamp(20px,3vw,40px);box-shadow:0 18px 42px #16382a18}small,section p{color:#bfdbcb}small{font-weight:650}span{color:white;font-size:19px}b{color:#dcff86;text-decoration:underline}button,select{font:inherit;cursor:pointer;color:inherit;border-radius:14px;border:1px solid #87aaa1;padding:11px 14px;background:transparent}button{margin:4px 4px 4px 0}button:enabled:hover,.next,button.right{background:#daff83;color:#14352d}button.miss{border-color:#ffb497;text-decoration:line-through}button:disabled{opacity:1;cursor:default}output:not([hidden]){display:block;border-top:1px dashed #7c9e91;margin-top:20px;padding-top:18px}a{color:inherit}footer{font-size:14px}footer a:first-of-type{margin-left:auto}article p{font-size:20px}aside{border-left:4px solid #72ac87;padding-left:14px;margin-top:28px} @media(max-width:820px){main{grid-template-columns:1fr;margin:30px 0}body{padding:6vw}footer a:first-of-type{margin:0}}
+</style>
+<nav><strong>RushLabs</strong><select aria-label="Language" onchange="location.href=this.value"><option value="index.html" >English</option><option value="lt.html" >Lietuvių</option><option value="pl.html" selected>Polski</option><option value="pt-PT.html" >Português</option><option value="sk.html" >Slovenčina</option><option value="cy.html" >Cymraeg</option></select></nav>
+<main><article><header><img src="icon.png" alt="" width="68" height="68">Highfield L2 Food Safety</header>
+<h1>Sprawdź etykietę</h1><p>Porównaj recepturę ze składem na etykiecie.</p><strong>Ćwiczenia offline · 36 zadania</strong>
+<aside>Rozdziały · Popraw błędy · Odpowiedzi dziennie<br>iPhone &amp; iPad · W przygotowaniu</aside></article>
+<div><section ><small>01 / 03 · Alergeny</small>
+<h2 tabindex="-1">Który składnik jest na brytyjskiej liście alergenów?</h2>
+<p>Receptura<br><span>Ryż, Cukier, Mleko, Sól</span></p>
+<p>Etykieta<br><span>Ryż, Cukier, Mleko, Sól</span></p>
+<div><button data-match="false">Ryż</button><button data-match="false">Cukier</button><button data-match="true">Mleko</button><button data-match="false">Sól</button></div>
+<output hidden>Odpowiedź · <strong>Mleko</strong><p>Poprawiona etykieta<br><span>Ryż, Cukier, <b>Mleko</b>, Sól</span></p></output>
+<button hidden class="next">Dalej →</button></section><section hidden><small>02 / 03 · Brakujące składniki</small>
+<h2 tabindex="-1">Którego alergenu brakuje na etykiecie?</h2>
+<p>Receptura<br><span>Cukier, Orzeszki ziemne, Gorczyca, Sól</span></p>
+<p>Etykieta<br><span>Cukier, <b>Orzeszki ziemne</b>, Sól</span></p>
+<div><button data-match="false">Cukier</button><button data-match="false">Orzeszki ziemne</button><button data-match="true">Gorczyca</button><button data-match="false">Sól</button></div>
+<output hidden>Odpowiedź · <strong>Gorczyca</strong><p>Poprawiona etykieta<br><span>Cukier, <b>Orzeszki ziemne</b>, <b>Gorczyca</b>, Sól</span></p></output>
+<button hidden class="next">Dalej →</button></section><section hidden><small>03 / 03 · Wyróżnienie</small>
+<h2 tabindex="-1">Który alergen trzeba jeszcze wyróżnić?</h2>
+<p>Receptura<br><span>Soja, Sól, Pszenica, Ziemniaki</span></p>
+<p>Etykieta<br><span>Soja, Sól, <b>Pszenica</b>, Ziemniaki</span></p>
+<div><button data-match="true">Soja</button><button data-match="false">Sól</button><button data-match="false">Pszenica</button><button data-match="false">Ziemniaki</button></div>
+<output hidden>Odpowiedź · <strong>Soja</strong><p>Poprawiona etykieta<br><span><b>Soja</b>, Sól, <b>Pszenica</b>, Ziemniaki</span></p></output>
+<button hidden class="next">Od początku →</button></section></div></main>
+<footer>Niezależny materiał do nauki<a href="../support.html?app=glb-1074">Pomoc</a><a href="../privacy.html?app=glb-1074">Prywatność</a></footer>
+<script>
+const cards=[...document.querySelectorAll('section')]
+cards.forEach((card,i)=>{
+ const choices=card.querySelectorAll('[data-match]'),out=card.querySelector('output'),next=card.querySelector('.next')
+ choices.forEach(btn=>btn.onclick=()=>{
+  choices.forEach(b=>{b.disabled=true;b.className=b.dataset.match==='true'?'right':b===btn?'miss':''})
+  out.hidden=next.hidden=false
+  out.tabIndex=-1
+  out.focus()
+ })
+ next.onclick=()=>{
+  card.hidden=out.hidden=next.hidden=true
+  choices.forEach(b=>{b.disabled=false;b.className=''})
+  const target=cards[(i+1)%cards.length]
+  target.hidden=false
+  target.querySelector('h2').focus()
+ }
+})
+</script></html>

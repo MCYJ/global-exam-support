@@ -2056,11 +2056,23 @@
       "es": "Elige una respuesta y pulsa Comprobar. Mueve el control hasta la mayor probabilidad que no supere el límite de pérdida. Con un impacto de 80 puntos y un límite de 12, prueba el 15 %. Pulsa Reintentar para corregir un error.",
       "ja": "対応を選び「判定」を押します。予想損失が上限以下になる最大の発生確率にスライダーを合わせます。影響度80、上限12なら15％です。「再挑戦」で間違えた問題を解き直せます。"
     }
+  ],
+  "glb-1074": [
+    "Highfield L2 Food Safety",
+    {
+      "en": "Compare the recipe with the label. Tap the missing or unhighlighted allergen, then compare the original and corrected text. Open Chapters to retry mistakes or select a day on the chart.",
+      "lt": "Palygink receptūrą su etikete. Pasirink trūkstamą arba neišryškintą alergeną ir patikrink pataisytą etiketę. Skyrių lange pakartok klaidas arba pasirink dieną diagramoje.",
+      "pl": "Porównaj recepturę z etykietą. Wskaż pominięty lub niewyróżniony alergen i sprawdź poprawioną etykietę. W widoku rozdziałów wróć do błędów lub wybierz dzień na wykresie.",
+      "pt": "Compare a receita com o rótulo. Toque no alergénio em falta ou sem destaque e confira o rótulo corrigido. Em Capítulos, reveja os erros ou selecione um dia no gráfico.",
+      "sk": "Porovnaj receptúru s etiketou. Vyber chýbajúci alebo nezvýraznený alergén a skontroluj opravenú etiketu. V kapitolách si zopakuj chyby alebo vyber deň v grafe.",
+      "cy": "Cymharwch y rysáit â’r label. Dewiswch yr alergen sydd ar goll neu heb ei amlygu, yna gwiriwch y label wedi’i gywiro. Yn y penodau, adolygwch gamgymeriadau neu dewiswch ddiwrnod ar y siart."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
       const [name, tips] = paid[app];
       const labels = {
+        lt: ["Pradžia","Mokamoje „iOS“ versijoje nereikia prisijungti ar pirkti papildomai. Norėdami atsisiųsti dar kartą, naudokite tą pačią „Apple“ paskyrą, su kuria pirkote programėlę.","Kitos versijos"],
         "pt-BR": ["Primeiros passos","A versão paga para iOS dispensa login e compras adicionais. Para baixar de novo, use a mesma Conta Apple da compra.","Outras versões"],
         ar: ["البدء","لا يتطلب إصدار iOS المدفوع تسجيل الدخول أو مشتريات إضافية. لإعادة التنزيل، استخدم حساب Apple الذي اشتريت التطبيق به.","الإصدارات الأخرى"],
         cs: ["Začínáme","Placená verze pro iOS nevyžaduje přihlášení ani další nákupy. Pro opětovné stažení použijte účet Apple, přes který jste aplikaci zakoupili.","Další verze"],

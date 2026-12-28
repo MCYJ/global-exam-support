@@ -111,3 +111,5 @@ CFA Level II Prep 전용 페이지에 첫 사례 Alder의 요구수익률 조절
 - 2026-12-28 GLB-2890, GLB-2922~2927 전용 페이지 7개 및 FRM 중국어 페이지 2개 추가. 첫 연습 사례의 수치와 각 앱 아이콘을 사용했고 전체 슬라이더 구간 및 초기화 테스트 9건 통과. 공통 지원 및 개인정보 페이지 변경 없음.
 
 - 2026-12-28 GLB-2875 PSPO I 영어·일본어·중국어 목표별 가치 비교, GLB-2877 PSPO III 근거 단계별 공개, GLB-2921 CFA Level III 리밸런싱 시뮬레이션 배포. 22개 테스트 통과, 기존 7개 앱 9개 페이지 동일성 확인. 앱 판매 상태와 별도.
+
+- 2026-12-28 GLB-1074 Highfield L2 Food Safety. Six-language sample label exercises and support. Safari tested all three tasks at mobile width, including retry and feedback.
