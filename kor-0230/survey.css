@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:auto;max-width:1180px;padding:clamp(16px,4vw,48px);background:#fff5eb;color:#2e1e57;font:17px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+:lang(ko){word-break:keep-all}
+header,header strong,nav,main,output,.bar{display:flex;align-items:center;gap:14px}
+header,output,.bar{justify-content:space-between}
+header,nav{flex-wrap:wrap}
+nav{max-width:100%;font-size:.85rem}
+img{border-radius:12px}
+a{color:inherit;text-underline-offset:4px}
+select,button,.app{font:inherit;color:inherit;border:1px solid;border-radius:16px;background:transparent;padding:10px;max-width:100%}
+select{max-width:min(100%,165px)}
+main{gap:clamp(28px,6vw,96px);padding:7vh 0}
+section{flex:4;min-width:0}
+h1{font-size:clamp(3.4rem,9vw,6.7rem);letter-spacing:-.065em;line-height:1;margin:.25em 0;text-align:match-parent}
+p{font-size:1.25rem}
+.app{background:#2e1e57;color:white;text-decoration:none;display:inline-block;padding:14px 24px;font-weight:650}
+article{flex:5;min-width:0;background:white;border:2px solid;border-radius:28px;padding:clamp(16px,3vw,36px);box-shadow:0 7px #2e1e57}
+h2{margin:0;font-size:1.35rem}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 24px}
+.pair div{border-radius:16px;padding:12px;background:#c2f575;font-weight:600}
+.pair div+div{background:#ffbd94}
+bdi{display:block;font-size:2rem;font-weight:750;letter-spacing:-.04em}
+.bar{border-radius:10px;padding:8px 12px;margin-top:8px;background:linear-gradient(to right,#c2f575 var(--split),#ffbd94 var(--split));font-weight:700}
+[dir=rtl] .bar{background:linear-gradient(to left,#c2f575 var(--split),#ffbd94 var(--split))}
+input{margin:0;width:100%;height:44px;accent-color:#2e1e57}
+button,input{cursor:pointer}
+button[aria-pressed=true]{background:#2e1e57;color:white}
+output{font-weight:600;border-top:1px solid #d5cddd;padding-top:15px;flex-wrap:wrap}
+footer{font-size:.9rem}
+@media(max-width:850px){main{display:grid;grid-template-columns:minmax(0,1fr);padding:32px 0}p{font-size:1.1rem}}
+
+h1.exam-name{font-size:clamp(24px,4.8vw,44px);line-height:1.2;letter-spacing:-.04em;word-break:keep-all;overflow-wrap:normal;text-wrap:balance;text-align:match-parent}header strong{flex-wrap:wrap;min-width:0}header bdi{font-size:1rem}

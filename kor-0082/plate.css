@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:auto;width:min(1110px,92%);background:#edf5ff;color:#0d264d;font:17px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+:lang(ko){word-break:keep-all}
+header,nav,strong{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+header,footer{padding:22px 0}
+header{justify-content:space-between}
+img{border-radius:12px}
+a{color:#174c8c;font-weight:650;text-underline-offset:4px}
+select,button{font:inherit;min-height:44px;max-width:100%;min-width:0;cursor:pointer;padding:7px 10px;color:inherit;border:1px solid #88a3c7;background:white;border-radius:10px}
+main{display:grid;grid-template-columns:43% 52%;align-items:center;gap:5%;padding:24px 0 44px}
+article,nav,section{min-width:0}
+section strong{color:#154e91}
+h1{font-size:clamp(38px,8.2vw,90px);line-height:1;letter-spacing:-.055em;margin:14px 0}
+section p{font-size:clamp(19px,2vw,24px);text-wrap:balance}
+.app{display:inline-block;background:#0d264d;color:white;border-radius:14px;padding:13px 22px;text-decoration:none}
+article{background:white;border-radius:24px;padding:clamp(14px,2vw,26px);box-shadow:0 12px 48px #0d264d19}
+h2{font-size:20px;line-height:1.4;margin:0 0 15px}
+#modes{display:flex;flex-wrap:wrap;gap:6px}
+#modes button{flex:1 1 80px;font-weight:650}
+#modes button[aria-pressed=true]{background:#0d264d;color:white}
+.case button,.columns{display:grid;grid-template-columns:24% 38% 38%;align-items:center;width:100%;text-align:center;padding:5px;margin:5px 0;min-height:44px;font-variant-numeric:tabular-nums}
+.columns{font-size:14px}
+.case button[aria-pressed=true]{background:#ffda82;border-color:#b66a00}
+:focus-visible{outline:3px solid #086bd1;outline-offset:2px}
+svg{display:block;width:100%;height:clamp(146px,23vw,232px);background-color:#0d264d;background-image:radial-gradient(#325582 1px,transparent 1px);background-size:15px 15px;border-radius:14px;margin-top:14px}
+text{font:bold 17px system-ui;text-anchor:middle;fill:#fff}
+circle{fill:white;pointer-events:none}
+.rail{stroke:#557aa1;stroke-width:5}
+[data-span]{stroke:#94d7ff;stroke-width:6;cursor:pointer;stroke-linecap:round}
+[data-span].active{stroke:#ffc43d;stroke-width:9}
+output{display:block;min-height:3em;margin-top:14px;font-weight:650}
+footer{border-top:1px solid #aecced;font-size:15px}
+@media(max-width:850px){main{grid-template-columns:1fr;gap:32px;max-width:600px;margin:auto}}
+
+h1.exam-name{font-size:clamp(24px,4.8vw,44px);line-height:1.2;letter-spacing:-.04em;word-break:keep-all;overflow-wrap:normal;text-wrap:balance;text-align:match-parent}header strong{flex-wrap:wrap;min-width:0}header bdi{font-size:1rem}
