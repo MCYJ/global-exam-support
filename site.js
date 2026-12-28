@@ -1978,6 +1978,15 @@
       "es": "Usa 600 mCPU por vCPU. Toca las barras y divide la media mayor por el 60 % del límite. Redondea cada señal hacia arriba antes de compararlas.",
       "pt": "Use 600 mCPU por vCPU. Toque nas barras e divida a maior média por 60% do limite. Arredonde cada sinal para cima antes de comparar."
     }
+  ],
+  "glb-2848": [
+    "LFCS",
+    {
+      "en": "Match complete directories. For a linear volume, divide the increase by the extent size. The last usable IPv4 address is one below broadcast in these subnets.",
+      "ja": "ディレクトリ名全体を比較。リニア LV は増加分をエクステントサイズで割ります。演習の最終ホストはブロードキャストの1つ前です。",
+      "de": "Ganze Verzeichnisnamen vergleichen. Den Zuwachs des linearen LV durch die Extent-Größe teilen. Der letzte Host liegt hier direkt vor der Broadcastadresse.",
+      "zh-Hans": "逐级匹配完整目录名。线性逻辑卷的增量除以区段大小即可得到新增区段数。本练习中的最后一个主机地址是广播地址减一。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LFCS | RushLabs</title>
+<meta name="description" content="Trace mount paths, resize Linux logical volumes and explore IPv4 subnets with 36 offline LFCS exercises.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}body{width:min(1120px,90%);margin:auto;background:radial-gradient(ellipse at top right,#18604a,transparent 70%),#092521;color:#fbfaff;font:17px/1.54 system-ui,sans-serif}header,nav,footer,.row{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header,footer{padding:26px 0}header{border-bottom:1px solid #277692}img{border-radius:14px}a{color:#88f2c6;text-underline-offset:5px}
+button{font:inherit;font-weight:700;color:inherit;border:1px solid #88f2c6;background:none;cursor:pointer;border-radius:14px;padding:10px 14px;min-height:48px}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:9vh 0}
+h1{font-size:clamp(2rem,5.5vw,4.4rem);line-height:1.05;letter-spacing:-.04em;margin:22px 0;text-wrap:balance}p{max-width:44ch;color:#c3eee3}strong{color:#ffcc57}h2{font-size:1.35rem;margin:10px 0;text-wrap:balance}
+section{background:#143d36;border:1px solid #3b7098;border-radius:28px;padding:clamp(14px,3vw,30px);box-shadow:0 25px 70px #10082288}
+.map{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}
+.map button{display:flex;gap:3px;padding:5px;border:2px solid transparent}
+.track{height:13px;background:#15142a;border-radius:14px;overflow:hidden;margin:7px 0 16px}
+.track i{display:block;height:100%;background:#88f2c6;border-radius:14px}
+.track:nth-of-type(4) i{background:#ffcc57}
+.map button{background:#092521;justify-content:center}
+.map button[aria-pressed=true]{background:#ffcc57;color:#082134}
+.map button[aria-pressed=true],button:focus-visible{border-color:white;outline-offset:3px}output{display:block;min-height:4em;color:#ffcc57}footer{border-top:1px solid #277692;color:#d2c3ec;font-size:.9rem}
+@media(max-width:820px){main{grid-template-columns:1fr;gap:22px;padding:30px 0}header,nav{gap:12px}section{max-width:540px}h1{font-size:clamp(2rem,10vw,3.6rem)}}
+select{font:inherit;padding:9px;border-radius:12px;background:#092521;color:white;border:1px solid #88f2c6}
+nav,header{flex-wrap:wrap}.map button{align-items:center;text-align:center;font-variant-numeric:tabular-nums}
+.line{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}.track i{background:#88f2c6}
+@media(max-width:520px){nav{font-size:15px}h1{font-size:clamp(1.65rem,8vw,2.1rem)}}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:12px 0}
+.strip span{display:grid;place-items:center;background:#092521;color:#c3d4ff;border-radius:6px;min-height:44px;font-variant-numeric:tabular-nums}
+.strip span.first{background:#88f2c6;color:#07162c}.strip span.last{background:#ffcc57;color:#07162c}
+.map button{font-size:1.22rem}h2{line-height:1.17;overflow-wrap:anywhere}p{overflow-wrap:anywhere}
+main>*{min-width:0;overflow-wrap:anywhere}.strip{grid-template-columns:repeat(4,minmax(0,1fr))}.strip span{min-width:0;font-size:clamp(13px,4vw,17px)}@media(max-width:520px){nav{width:100%}select{max-width:100%}}.bill{display:grid;grid-template-columns:4em 1fr 2em;gap:8px;align-items:center;margin:7px 0}.bill b{height:.8em;background:#88f2c6;border-radius:1em}.bill b.win{background:#ffcc57}.bill span:last-child{text-align:right}.bill b{transition:width .35s}#graph{margin:18px 0}@media(prefers-reduced-motion:reduce){.bill b{transition:none}}@media(max-width:520px){h1{font-size:1.9rem}header{justify-content:flex-start}}input{accent-color:#ffcc57;width:100%}.strip{grid-template-columns:repeat(8,minmax(0,1fr))}.map button{align-items:center}input{width:100%;accent-color:#ffcc57}output{min-height:5em}
+main>*{min-width:0}h1{overflow-wrap:break-word}nav{max-width:100%}nav select{max-width:100%}.practice-help{margin-block:0 28px;border-top:1px solid currentColor;padding-block-start:16px}.practice-help>div{display:none}.practice-help summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700}.practice-help p{margin:4px 0 18px;max-width:65ch}.practice-help small{display:block;font-size:0.89rem;font-weight:600}
+html[lang="en"] .practice-help>div[lang="en"]{display:block}
+html[lang="ja"] .practice-help>div[lang="ja"]{display:block}
+html[lang="de"] .practice-help>div[lang="de"]{display:block}
+html[lang="zh-Hans"] .practice-help>div[lang="zh-Hans"]{display:block}
+</style></head><body>
+<header><div class="row"><img width="48" height="48" src="icon.png" alt=""><b>RushLabs</b></div>
+<nav><a href="../support.html?app=glb-2848" data-i="0">Support</a><a href="../privacy.html?app=glb-2848" data-i="1">Privacy</a>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="ja">日本語</option><option value="de">Deutsch</option><option value="zh-Hans">简体中文</option></select></nav></header>
+<main><article><strong data-i="2"></strong>
+<h1>LFCS</h1>
+<p data-i="3"></p><strong>EN · JA · DE · 简体中文</strong></article>
+<section><strong data-i="4"></strong><h2 data-i="5"></h2>
+<label for="prefix" data-i="6"></label>
+<div><b id="ip"></b></div>
+<input type="range" id="prefix" min="25" max="29" value="26">
+<div class="strip" aria-hidden="true"></div>
+<div class="map"><button></button><button></button><button></button><button></button></div>
+<output aria-live="polite"></output>
+</section></main>
+<aside class="practice-help">
+<div lang="en"><small>App in development</small><details><summary>How to practise</summary><p>Match complete directories. For a linear volume, divide the increase by the extent size. The last usable IPv4 address is one below broadcast in these subnets.</p></details></div>
+<div lang="ja"><small>アプリは開発中です</small><details><summary>学習の進め方</summary><p>ディレクトリ名全体を比較。リニア LV は増加分をエクステントサイズで割ります。演習の最終ホストはブロードキャストの1つ前です。</p></details></div>
+<div lang="de"><small>App in Entwicklung</small><details><summary>So übst du</summary><p>Ganze Verzeichnisnamen vergleichen. Den Zuwachs des linearen LV durch die Extent-Größe teilen. Der letzte Host liegt hier direkt vor der Broadcastadresse.</p></details></div>
+<div lang="zh-Hans"><small>应用开发中</small><details><summary>练习方法</summary><p>逐级匹配完整目录名。线性逻辑卷的增量除以区段大小即可得到新增区段数。本练习中的最后一个主机地址是广播地址减一。</p></details></div>
+</aside>
+<footer>© RushLabs</footer>
+<script>
+const copy={
+ en:['Support','Privacy','36 offline exercises','Follow a file to its mount point, plan an LVM expansion and read IPv4 boundaries. Retry missed cases and track your week.','Try an IPv4 case','Which host comes last?','Set the prefix and choose the last usable octet.','Correct!','Try again','Broadcast'],
+ ja:['サポート','プライバシー','オフライン演習 36問','マウント先の特定、LVM の拡張、IPv4 の範囲を演習。間違えた問題と7日間の記録を確認できます。','IPv4 を体験','最後のホストは？','プレフィックス長を変えて、最後のホストの末尾を選びます。','正解','もう一度','ブロードキャスト'],
+ de:['Hilfe','Datenschutz','36 Offline-Übungen','Finde den Mount einer Datei, plane die LVM-Erweiterung und bestimme IPv4-Netzgrenzen. Wiederhole Fehler und prüfe deine Lernwoche.','IPv4 ausprobieren','Welcher Host ist der letzte?','Präfixlänge einstellen und letztes nutzbares Oktett wählen.','Richtig!','Noch einmal','Broadcast'],
+ 'zh-Hans':['支持','隐私','36 道离线练习','定位文件的挂载点，规划 LVM 扩容，识别 IPv4 子网边界。重做错题，查看七天学习记录。','试做 IPv4 练习','最后一个可用主机是哪个？','调整前缀长度，选择最后可用主机地址的末段。','正确！','再试一次','广播地址']
+}
+function subnet(prefix){
+ const size=2**(32-prefix),start=Math.floor(58/size)*size
+ const end=start+size-1
+ return {start,end,choices:[start,end-1,start+1,end].map((_,i,a)=>a[(i+prefix)%4])}
+}
+const $=s=>document.querySelector(s),lang=$('#lang'),slider=$('input'),buttons=[...document.querySelectorAll('.map button')]
+let pick=-1
+function render(){
+ const words=copy[lang.value],p=Number(slider.value),{start,end,choices}=subnet(p)
+ document.documentElement.lang=lang.value
+ document.querySelectorAll('[data-i]').forEach(n=>n.textContent=words[n.dataset.i])
+ $('#ip').textContent='192.0.2.58/'+p
+ $('.strip').innerHTML='00111010'.split('').map((b,i)=>'<span class="'+(i<p-24?'first':'last')+'">'+b+'</span>').join('')
+ buttons.forEach((b,i)=>{b.textContent=choices[i];b.setAttribute('aria-pressed',i===pick)})
+ $('output').textContent=pick<0?'':(choices[pick]===end-1?words[7]:words[8])+' · '+words[9]+' '+end+' − 1 = '+(end-1)
+}
+lang.onchange=slider.oninput=()=>{pick=-1;render()}
+buttons.forEach((b,i)=>b.onclick=()=>{pick=i;render()})
+render()
+</script></body></html>
