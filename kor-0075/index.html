@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>컴퓨터응용선반기능사 도면 연습 · 축 도면에서 길이와 단차 계산 | RushLabs</title>
+<meta name="description" content="세 구간의 길이와 지름을 읽고 축의 전체 길이와 단차를 계산하세요.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#8a3c19"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>컴퓨터응용선반기능사 도면 연습</h1><p class="lead">축 도면에서 길이와 단차 계산</p><p class="summary">세 구간의 길이와 지름을 읽고 축의 전체 길이와 단차를 계산하세요.</p>
+<a class="store" href="https://apps.apple.com/kr/app/id6810921564">App Store에서 보기<span aria-hidden="true">↗</span></a><small>오프라인 학습</small>
+</section><article data-answer="2">
+<div class="row">체험 문제<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">가운데 길이</text><text id="reading" x="305" y="21" text-anchor="end">24 mm</text>
+<g id="scene"><path d="M12 64H308" stroke="white" stroke-width="2" fill="none"/><path d="M41.0 52.0h61.199999999999996v24h-61.199999999999996Z" stroke="#ffdc7a" stroke-width="2" fill="none"/><text x="71.6" y="106" fill="white">18</text><path d="M102.19999999999999 44.0h81.6v40h-81.6Z" stroke="#ffdc7a" stroke-width="2" fill="none"/><text x="143.0" y="106" fill="white">24</text><path d="M183.79999999999998 48.0h95.2v32h-95.2Z" stroke="#ffdc7a" stroke-width="2" fill="none"/><text x="231.39999999999998" y="106" fill="white">28</text></g></svg></div><label for="adjust">가운데 길이</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="4" value="2" aria-valuetext="24 mm" data-items="[[16, &quot;왼쪽부터 구간 길이가 18, 16, 28 mm입니다.&quot;, [&quot;62 mm&quot;, &quot;58 mm&quot;, &quot;66 mm&quot;], &quot;18 + 16 + 28 = 62 mm&quot;, 0, &quot;&lt;path d=\&quot;M12 64H308\&quot; stroke=\&quot;white\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;path d=\&quot;M54.60000000000001 52.0h61.199999999999996v24h-61.199999999999996Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;85.2\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;18&lt;/text&gt;&lt;path d=\&quot;M115.80000000000001 44.0h54.4v40h-54.4Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;143.0\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;16&lt;/text&gt;&lt;path d=\&quot;M170.20000000000002 48.0h95.2v32h-95.2Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;217.8\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;28&lt;/text&gt;&quot;], [20, &quot;왼쪽부터 구간 길이가 18, 20, 28 mm입니다.&quot;, [&quot;62 mm&quot;, &quot;66 mm&quot;, &quot;70 mm&quot;], &quot;18 + 20 + 28 = 66 mm&quot;, 1, &quot;&lt;path d=\&quot;M12 64H308\&quot; stroke=\&quot;white\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;path d=\&quot;M47.8 52.0h61.199999999999996v24h-61.199999999999996Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;78.39999999999999\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;18&lt;/text&gt;&lt;path d=\&quot;M109.0 44.0h68.0v40h-68.0Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;143.0\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;20&lt;/text&gt;&lt;path d=\&quot;M177.0 48.0h95.2v32h-95.2Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;224.6\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;28&lt;/text&gt;&quot;], [24, &quot;왼쪽부터 구간 길이가 18, 24, 28 mm입니다.&quot;, [&quot;66 mm&quot;, &quot;74 mm&quot;, &quot;70 mm&quot;], &quot;18 + 24 + 28 = 70 mm&quot;, 2, &quot;&lt;path d=\&quot;M12 64H308\&quot; stroke=\&quot;white\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;path d=\&quot;M41.0 52.0h61.199999999999996v24h-61.199999999999996Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;71.6\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;18&lt;/text&gt;&lt;path d=\&quot;M102.19999999999999 44.0h81.6v40h-81.6Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;143.0\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;24&lt;/text&gt;&lt;path d=\&quot;M183.79999999999998 48.0h95.2v32h-95.2Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;231.39999999999998\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;28&lt;/text&gt;&quot;], [28, &quot;왼쪽부터 구간 길이가 18, 28, 28 mm입니다.&quot;, [&quot;74 mm&quot;, &quot;70 mm&quot;, &quot;78 mm&quot;], &quot;18 + 28 + 28 = 74 mm&quot;, 0, &quot;&lt;path d=\&quot;M12 64H308\&quot; stroke=\&quot;white\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;path d=\&quot;M34.2 52.0h61.199999999999996v24h-61.199999999999996Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;64.8\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;18&lt;/text&gt;&lt;path d=\&quot;M95.4 44.0h95.2v40h-95.2Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;143.0\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;28&lt;/text&gt;&lt;path d=\&quot;M190.60000000000002 48.0h95.2v32h-95.2Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;238.20000000000002\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;28&lt;/text&gt;&quot;], [32, &quot;왼쪽부터 구간 길이가 18, 32, 28 mm입니다.&quot;, [&quot;74 mm&quot;, &quot;78 mm&quot;, &quot;82 mm&quot;], &quot;18 + 32 + 28 = 78 mm&quot;, 1, &quot;&lt;path d=\&quot;M12 64H308\&quot; stroke=\&quot;white\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;path d=\&quot;M27.400000000000006 52.0h61.199999999999996v24h-61.199999999999996Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;58.0\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;18&lt;/text&gt;&lt;path d=\&quot;M88.6 44.0h108.8v40h-108.8Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;143.0\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;32&lt;/text&gt;&lt;path d=\&quot;M197.39999999999998 48.0h95.2v32h-95.2Z\&quot; stroke=\&quot;#ffdc7a\&quot; stroke-width=\&quot;2\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;244.99999999999997\&quot; y=\&quot;106\&quot; fill=\&quot;white\&quot;&gt;28&lt;/text&gt;&quot;]]" data-unit=" mm"><p id="setup">왼쪽부터 구간 길이가 18, 24, 28 mm입니다.</p>
+<h2 id="question">세 구간을 합친 전체 길이는?</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>66 mm</button><button type="button" aria-pressed="false"><b>B</b>74 mm</button><button type="button" aria-pressed="false"><b>C</b>70 mm</button></div>
+<p id="result" role="status" data-retry="다시 풀어 보세요" data-success="정답입니다" data-why="18 + 24 + 28 = 70 mm"></p>
+<button type="button" id="reset">처음부터</button></article></main>
+<footer><p>한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다.</p><nav><a href="../support.html?app=kor-0075">고객 지원</a><a href="../privacy.html?app=kor-0075">개인정보 보호</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
