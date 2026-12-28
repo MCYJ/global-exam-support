@@ -1987,6 +1987,37 @@
       "de": "Ganze Verzeichnisnamen vergleichen. Den Zuwachs des linearen LV durch die Extent-Größe teilen. Der letzte Host liegt hier direkt vor der Broadcastadresse.",
       "zh-Hans": "逐级匹配完整目录名。线性逻辑卷的增量除以区段大小即可得到新增区段数。本练习中的最后一个主机地址是广播地址减一。"
     }
+  ],
+  "glb-2830": [
+    "CGEIT",
+    {
+      "en": "Check the limit before ranking impact. A proposal needs enough votes or savings and must stay within staff time or risk tolerance. Open Review missed decisions to try again.",
+      "zh-Hans": "先检查限制，再比较影响分。票数和节省额要达到下限，人日和剩余风险不能超过上限。在“复习错题”中重新作答。"
+    }
+  ],
+  "glb-2849": [
+    "CKA Kubernetes Administrator",
+    {
+      "en": "Compare the requested CPU and memory with each node’s unreserved amounts. Exclude other zones, then count whole Pods using the smaller resource ratio.",
+      "ja": "各ノードの未予約量と CPU・メモリの要求を比較。対象外のゾーンを除き、両方の資源で収まる Pod 数を求めます。",
+      "zh-Hans": "先匹配区域，再比较节点未预留的 CPU 和内存与 Pod 请求量。分别计算两种资源可容纳的完整 Pod 数，取较小值。"
+    }
+  ],
+  "glb-2850": [
+    "CKAD Kubernetes App Developer",
+    {
+      "en": "Round maxUnavailable down and maxSurge up. Count new Pods that are not yet available against the active limit. Check removals and additions separately.",
+      "ja": "maxUnavailable は切り捨て、maxSurge は切り上げ。利用可能になる前の新版も稼働数に含め、削減と追加を別々に判定します。",
+      "zh-Hans": "maxUnavailable 向下取整，maxSurge 向上取整。尚不可用的新版 Pod 也占用活动副本额度。分别计算移除和新增的上限。"
+    }
+  ],
+  "glb-2851": [
+    "CKS Kubernetes Security",
+    {
+      "en": "Read each binding separately. In each namespace count every verb and resource pair once, even when both bindings grant it. Use Grant map to compare the three totals.",
+      "ja": "名前空間ごとに動詞とリソースの組を数えます。両方の規則で許可された組は1回だけ集計し、権限マップで比較します。",
+      "zh-Hans": "按命名空间统计不同的动词和资源组合。两条规则授予的相同权限只计一次，在权限矩阵中比较三个命名空间。"
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
