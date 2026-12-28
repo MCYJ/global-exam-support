@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BTEC First Business Ext Cert · Forecast monthly cash flow | RushLabs</title>
+<meta name="description" content="Move a receipt and a payment to forecast four monthly balances. Practise offline with 120 forecasts in English and Welsh.">
+<style>
+*{box-sizing:border-box}
+body{background:#f2f7fa;color:#071a33;font:17px/1.48 system-ui;margin:auto;width:min(92%,1120px)}
+header,nav,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:24px 0;font-weight:650}
+a{color:inherit;text-underline-offset:4px}
+select,button{font:inherit;font-weight:650;border:0;border-radius:12px;min-height:44px;cursor:pointer}
+select{padding:6px 12px;background:#dcebf3;color:#071a33}
+main{display:grid;grid-template-columns:1fr 1.16fr;gap:6%;align-items:center;margin:6vh 0}
+h1{font-size:clamp(35px,4.6vw,64px);line-height:1.04;text-wrap:balance;letter-spacing:-.045em;margin:18px 0}
+h2{font-size:22px;margin:0}
+.tag{display:inline-block;background:#d6eefa;color:#124d6b;font-weight:700;padding:7px 13px;border-radius:30px;font-size:14px}
+article{background:#071a33;color:white;border-radius:28px;padding:clamp(15px,2.5vw,30px);box-shadow:0 18px 42px #071a3326}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+button{color:white;background:#193754}
+button[aria-pressed=true]{background:var(--accent);color:#071a33}
+button:focus-visible{outline:3px solid #ffdc78}
+section{margin:14px 0;color:var(--accent)}
+section b{display:block;margin-bottom:6px}
+#chart{margin:17px 0;background:#0e2e4f;padding:12px 6px;border-radius:17px}
+#chart div{text-align:center;min-width:0;font-size:clamp(14px,1.5vw,17px);font-variant-numeric:tabular-nums}
+.track{display:block;height:120px;position:relative;background:linear-gradient(transparent 59.5%,#7093ad 59.5% 60.5%,transparent 60.5%)}
+i{width:52%;position:absolute;left:24%;border-radius:5px;background:#57d1ff}
+i.loss{background:#ff947a}
+output{display:block;min-height:3em;font-weight:600;color:#ffdc78}
+details{margin-top:14px}summary{cursor:pointer}table{width:100%;margin-top:10px;font-size:15px;text-align:right;font-variant-numeric:tabular-nums}th:first-child{text-align:left}
+footer{border-top:1px solid #071a3320;font-size:15px}
+@media(max-width:820px){main{grid-template-columns:1fr;gap:16px;margin:20px 0 34px}header{padding:14px 0;font-size:15px}nav{width:100%}body{font-size:16px}}
+</style>
+</head>
+<body>
+<header><strong>RushLabs</strong><nav><a href="../support.html?app=glb-1229" data-cy="Cymorth">Support</a><select id="lang" aria-label="Language / Iaith"><option value="en">English</option><option value="cy">Cymraeg</option></select></nav></header>
+<main>
+<div>
+<span class="tag">BTEC First Business Ext Cert</span>
+<h1 data-cy="Pryd mae’r arian yn brin?">When does cash run short?</h1>
+<p data-cy="Mae’r balans agoriadol yn £300. Mae cwsmer yn archebu ym mis Chwefror ac yn talu fis yn ddiweddarach. Rydych yn talu cyflenwr ym mis Chwefror.">Start with £300. A customer orders in February and pays one month later. You pay a supplier in February.</p>
+<p data-cy="Dewiswch y mis ar gyfer pob taliad. Sut mae’r dyddiadau’n newid balans diwedd pob mis?">Choose the two payment months. See how timing changes each closing balance.</p>
+<strong data-cy="120 o ragolygon all-lein yn Gymraeg a Saesneg">120 offline forecasts in English and Welsh</strong>
+</div>
+<article>
+<div class="line"><h2 data-cy="Balansau cau">Closing balances</h2><img src="icon.png" alt="" width="56" height="56"></div>
+<div id="chart" class="grid"></div>
+<section style="--accent:#57d1ff" aria-labelledby="in"><b id="in" data-cy="Derbynneb cwsmer · £400">Customer receipt · £400</b><div class="grid" id="receipt"></div></section>
+<section style="--accent:#ff947a" aria-labelledby="out"><b id="out" data-cy="Taliad cyflenwr · £350">Supplier payment · £350</b><div class="grid" id="payment"></div></section>
+<output aria-live="polite"></output>
+<details><summary data-cy="Llif arian cyn y ddau daliad">Cash flow before these two payments</summary>
+<table><thead><tr><th data-cy="Mis">Month</th><th data-cy="Derbyniadau">Receipts</th><th data-cy="Taliadau">Payments</th></tr></thead><tbody></tbody></table>
+</details></article></main>
+<footer>RushLabs · iPhone &amp; iPad<a href="../privacy.html?app=glb-1229" data-cy="Preifatrwydd">Privacy</a></footer>
+<script>
+const forecast={"start":300,"income":[400,300,200,500],"out":[350,400,350,400],"sale":2,"invoice":400,"due":1,"bill":350}
+function balances(receipt,payment){
+ let value=forecast.start
+ return forecast.income.map((amount,i)=>value+=amount-forecast.out[i]+(i===receipt?forecast.invoice:0)-(i===payment?forecast.bill:0))
+}
+const get=id=>document.querySelector(id)
+const lang=get('#lang'),picks=[1,1]
+const texts=[...document.querySelectorAll('[data-cy]')].map(el=>[el,el.textContent])
+const money=n=>(n<0?'−':'')+'£'+Math.abs(n)
+function render(){
+ const cy=lang.value==='cy'
+ document.documentElement.lang=lang.value
+ for(const [el,en] of texts)el.textContent=cy?el.dataset.cy:en
+ const months=cy?['Ion','Chwe','Maw','Ebr']:['Jan','Feb','Mar','Apr']
+ const values=balances(...picks)
+ get('tbody').innerHTML=months.map((month,i)=>'<tr><th>'+month+'</th><td>'+money(forecast.income[i])+'</td><td>'+money(forecast.out[i])+'</td></tr>').join('')
+ get('#chart').innerHTML=values.map((v,i)=>'<div>'+months[i]+'<span class="track"><i class="'+(v<0?'loss':'')+'" style="height:'+Math.abs(v)*.08+'%;top:'+(60-Math.max(0,v)*.08)+'%"></i></span><b>'+money(v)+'</b></div>').join('')
+ ;['#receipt','#payment'].forEach((id,row)=>{
+  const group=get(id)
+  if(!group.children.length)for(const month of months)group.append(document.createElement('button'))
+  Array.from(group.children).forEach((b,i)=>{
+   b.textContent=months[i]
+   b.setAttribute('aria-pressed',String(picks[row]===i))
+   b.onclick=()=>{picks[row]=i;render()}
+  })
+ })
+ const low=Math.min(...values)
+ const hint=picks[0]!==forecast.sale?(cy?'Daw’r arian fis ar ôl yr archeb.':'The receipt comes one month after the order.'):picks[1]!==forecast.due?(cy?'Talwch y cyflenwr ym mis Chwefror.':'Pay the supplier in February.'):(cy?'Cywir!':'Correct!')
+ get('output').textContent=hint+' '+(cy?'Balans isaf':'Lowest balance')+' · '+months[values.indexOf(low)]+' '+money(low)
+}
+lang.value=navigator.language.startsWith('cy')?'cy':'en'
+lang.onchange=render
+render()
+</script></body></html>
