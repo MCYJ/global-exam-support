@@ -2092,6 +2092,12 @@
       "en": "In Circuit lab, keep the voltage and resistance fixed and switch from series to parallel. Choose the total current to see the calculation. To continue a saved card round, tap Resume practice on the study plan.",
       "es": "En Laboratorio de circuitos, mantén el voltaje y la resistencia y cambia de serie a paralelo. Elige la corriente total para ver el cálculo. Para retomar una ronda guardada, toca Continuar práctica en el plan de estudio."
     }
+  ],
+  "kor-0297": [
+    "TOEIC Speaking 연습",
+    {
+      "ko": "연습실에서 과일 가게를 고르고 준비 시작을 누르세요. 바로 답변하기를 누르면 30초 동안 말할 수 있습니다. 녹음하려면 시작 전에 내 답변 녹음을 켜고 마이크 사용을 허용하세요. 답변 끝내기에서 내 답변 듣기로 확인한 뒤 녹음 삭제를 누르세요. 저장하거나 나가도 녹음은 삭제됩니다. 녹음 없이도 모든 문제를 연습할 수 있습니다."
+    }
   ]
 };
     if (Object.prototype.hasOwnProperty.call(paid, app)) {
