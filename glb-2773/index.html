@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MLA-C02 Machine Learning · False alarms vs. misses | RushLabs</title>
+<meta name="description" content="Move the classification threshold and compare false alarms, misses and F1 across 48 offline exercises.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#21143f"><header><strong>RushLabs</strong><nav><a href="index.html" hreflang="en-US" lang="en-US" aria-current="page">English</a><a href="ja.html" hreflang="ja" lang="ja">日本語</a><a href="ko.html" hreflang="ko" lang="ko">한국어</a><a href="zh-Hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>MLA-C02 Machine Learning</h1><p class="lead">False alarms vs. misses</p><p class="summary">Move the classification threshold and compare false alarms, misses and F1 across 48 offline exercises.</p>
+<a class="store" href="https://apps.apple.com/us/app/id6850559527">On the App Store<span aria-hidden="true">↗</span></a><small>Study offline</small>
+</section><article data-answer="1">
+<div class="row">Practice question<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">Cutoff</text><text id="reading" x="305" y="21" text-anchor="end">1 / 4</text>
+<g id="scene"><rect x="24" y="12" width="126" height="40" rx="10" fill="#d0ff59" opacity=".14"/><text x="87" y="36" style="fill:#d0ff59">TP · 16</text><rect x="170" y="12" width="126" height="40" rx="10" fill="#ff85b6" opacity=".14"/><text x="233" y="36" style="fill:#ff85b6">FP · 5</text><rect x="24" y="60" width="126" height="40" rx="10" fill="#ff85b6" opacity=".14"/><text x="87" y="84" style="fill:#ff85b6">FN · 2</text><rect x="170" y="60" width="126" height="40" rx="10" fill="#d0ff59" opacity=".14"/><text x="233" y="84" style="fill:#d0ff59">TN · 7</text></g></svg></div><label for="adjust">Cutoff</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="3" value="0" aria-valuetext="1 / 4" data-items="[[1, &quot;≥ 30 · How many errors?&quot;, [&quot;6&quot;, &quot;7&quot;, &quot;8&quot;], &quot;FP + FN = 5 + 2 = 7&quot;, 1, &quot;&lt;rect x=\&quot;24\&quot; y=\&quot;12\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#d0ff59\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;87\&quot; y=\&quot;36\&quot; style=\&quot;fill:#d0ff59\&quot;&gt;TP · 16&lt;/text&gt;&lt;rect x=\&quot;170\&quot; y=\&quot;12\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#ff85b6\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;233\&quot; y=\&quot;36\&quot; style=\&quot;fill:#ff85b6\&quot;&gt;FP · 5&lt;/text&gt;&lt;rect x=\&quot;24\&quot; y=\&quot;60\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#ff85b6\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;87\&quot; y=\&quot;84\&quot; style=\&quot;fill:#ff85b6\&quot;&gt;FN · 2&lt;/text&gt;&lt;rect x=\&quot;170\&quot; y=\&quot;60\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#d0ff59\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;233\&quot; y=\&quot;84\&quot; style=\&quot;fill:#d0ff59\&quot;&gt;TN · 7&lt;/text&gt;&quot;], [2, &quot;≥ 40 · How many errors?&quot;, [&quot;6&quot;, &quot;5&quot;, &quot;7&quot;], &quot;FP + FN = 3 + 3 = 6&quot;, 0, &quot;&lt;rect x=\&quot;24\&quot; y=\&quot;12\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#d0ff59\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;87\&quot; y=\&quot;36\&quot; style=\&quot;fill:#d0ff59\&quot;&gt;TP · 15&lt;/text&gt;&lt;rect x=\&quot;170\&quot; y=\&quot;12\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#ff85b6\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;233\&quot; y=\&quot;36\&quot; style=\&quot;fill:#ff85b6\&quot;&gt;FP · 3&lt;/text&gt;&lt;rect x=\&quot;24\&quot; y=\&quot;60\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#ff85b6\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;87\&quot; y=\&quot;84\&quot; style=\&quot;fill:#ff85b6\&quot;&gt;FN · 3&lt;/text&gt;&lt;rect x=\&quot;170\&quot; y=\&quot;60\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#d0ff59\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;233\&quot; y=\&quot;84\&quot; style=\&quot;fill:#d0ff59\&quot;&gt;TN · 9&lt;/text&gt;&quot;], [3, &quot;≥ 50 · How many errors?&quot;, [&quot;6&quot;, &quot;8&quot;, &quot;7&quot;], &quot;FP + FN = 2 + 5 = 7&quot;, 2, &quot;&lt;rect x=\&quot;24\&quot; y=\&quot;12\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#d0ff59\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;87\&quot; y=\&quot;36\&quot; style=\&quot;fill:#d0ff59\&quot;&gt;TP · 13&lt;/text&gt;&lt;rect x=\&quot;170\&quot; y=\&quot;12\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#ff85b6\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;233\&quot; y=\&quot;36\&quot; style=\&quot;fill:#ff85b6\&quot;&gt;FP · 2&lt;/text&gt;&lt;rect x=\&quot;24\&quot; y=\&quot;60\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#ff85b6\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;87\&quot; y=\&quot;84\&quot; style=\&quot;fill:#ff85b6\&quot;&gt;FN · 5&lt;/text&gt;&lt;rect x=\&quot;170\&quot; y=\&quot;60\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#d0ff59\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;233\&quot; y=\&quot;84\&quot; style=\&quot;fill:#d0ff59\&quot;&gt;TN · 10&lt;/text&gt;&quot;], [4, &quot;≥ 60 · How many errors?&quot;, [&quot;9&quot;, &quot;10&quot;, &quot;11&quot;], &quot;FP + FN = 2 + 8 = 10&quot;, 1, &quot;&lt;rect x=\&quot;24\&quot; y=\&quot;12\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#d0ff59\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;87\&quot; y=\&quot;36\&quot; style=\&quot;fill:#d0ff59\&quot;&gt;TP · 10&lt;/text&gt;&lt;rect x=\&quot;170\&quot; y=\&quot;12\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#ff85b6\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;233\&quot; y=\&quot;36\&quot; style=\&quot;fill:#ff85b6\&quot;&gt;FP · 2&lt;/text&gt;&lt;rect x=\&quot;24\&quot; y=\&quot;60\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#ff85b6\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;87\&quot; y=\&quot;84\&quot; style=\&quot;fill:#ff85b6\&quot;&gt;FN · 8&lt;/text&gt;&lt;rect x=\&quot;170\&quot; y=\&quot;60\&quot; width=\&quot;126\&quot; height=\&quot;40\&quot; rx=\&quot;10\&quot; fill=\&quot;#d0ff59\&quot; opacity=\&quot;.14\&quot;/&gt;&lt;text x=\&quot;233\&quot; y=\&quot;84\&quot; style=\&quot;fill:#d0ff59\&quot;&gt;TN · 10&lt;/text&gt;&quot;]]" data-unit=" / 4"><p id="setup">≥ 30 · How many errors?</p>
+<h2 id="question">FP + FN</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>6</button><button type="button" aria-pressed="false"><b>B</b>7</button><button type="button" aria-pressed="false"><b>C</b>8</button></div>
+<p id="result" role="status" data-retry="Try again" data-success="Correct" data-why="FP + FN = 5 + 2 = 7"></p>
+<button type="button" id="reset">Reset</button></article></main>
+<footer><p>One paid download includes all exercises offline. No account or subscription. Independent practice for model evaluation, one topic in AWS MLA-C02. This is not a full exam or an official AWS product. No affiliation with AWS.</p><nav><a href="../support.html?app=glb-2773">Support</a><a href="../privacy.html?app=glb-2773">Privacy</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
