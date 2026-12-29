@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>승강기기능사 주행 그래프 · 가속·등속·감속 구간으로 이동 거리 계산 | RushLabs</title>
+<meta name="description" content="속도 그래프의 넓이로 이동 거리를 구하세요. 앱에서 120문제를 오프라인으로 풀 수 있습니다.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#221947"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>승강기기능사 주행 그래프</h1><p class="lead">가속·등속·감속 구간으로 이동 거리 계산</p><p class="summary">속도 그래프의 넓이로 이동 거리를 구하세요. 앱에서 120문제를 오프라인으로 풀 수 있습니다.</p>
+<a class="store" href="https://apps.apple.com/kr/app/id6811386439">App Store에서 보기<span aria-hidden="true">↗</span></a><small>오프라인 학습</small>
+</section><article data-answer="1">
+<div class="row">체험 문제<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">주행</text><text id="reading" x="305" y="21" text-anchor="end">1 / 3</text>
+<g id="scene"><polygon points="40,85 260,85 260,20" fill="#9f8aff"/><text x="150" y="15">2 m/s</text><text x="150" y="105">2초</text></g></svg></div><label for="adjust">주행</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="2" value="0" aria-valuetext="1 / 3" data-items="[[1, &quot;가속 구간의 이동 거리는?&quot;, [&quot;1 m&quot;, &quot;2 m&quot;, &quot;4 m&quot;], &quot;2 × 2 ÷ 2 = 2 m&quot;, 1, &quot;&lt;polygon points=\&quot;40,85 260,85 260,20\&quot; fill=\&quot;#9f8aff\&quot;/&gt;&lt;text x=\&quot;150\&quot; y=\&quot;15\&quot;&gt;2 m/s&lt;/text&gt;&lt;text x=\&quot;150\&quot; y=\&quot;105\&quot;&gt;2초&lt;/text&gt;&quot;], [2, &quot;등속 구간의 이동 거리는?&quot;, [&quot;10 m&quot;, &quot;5 m&quot;, &quot;20 m&quot;], &quot;2 × 5 = 10 m&quot;, 0, &quot;&lt;polygon points=\&quot;40,85 260,85 260,20 40,20\&quot; fill=\&quot;#9f8aff\&quot;/&gt;&lt;text x=\&quot;150\&quot; y=\&quot;15\&quot;&gt;2 m/s&lt;/text&gt;&lt;text x=\&quot;150\&quot; y=\&quot;105\&quot;&gt;5초&lt;/text&gt;&quot;], [3, &quot;감속 구간의 이동 거리는?&quot;, [&quot;2 m&quot;, &quot;8 m&quot;, &quot;4 m&quot;], &quot;2 × 4 ÷ 2 = 4 m&quot;, 2, &quot;&lt;polygon points=\&quot;40,85 260,85 40,20\&quot; fill=\&quot;#9f8aff\&quot;/&gt;&lt;text x=\&quot;150\&quot; y=\&quot;15\&quot;&gt;2 m/s&lt;/text&gt;&lt;text x=\&quot;150\&quot; y=\&quot;105\&quot;&gt;4초&lt;/text&gt;&quot;]]" data-unit=" / 3"><p id="setup">가속 구간의 이동 거리는?</p>
+<h2 id="question">최고 속도와 시간을 이용해 색칠한 부분의 넓이를 구하세요.</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>1 m</button><button type="button" aria-pressed="false"><b>B</b>2 m</button><button type="button" aria-pressed="false"><b>C</b>4 m</button></div>
+<p id="result" role="status" data-retry="다시 풀어 보세요" data-success="정답입니다" data-why="2 × 2 ÷ 2 = 2 m"></p>
+<button type="button" id="reset">처음부터</button></article></main>
+<footer><p>한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다.</p><nav><a href="../support.html?app=kor-0101">고객 지원</a><a href="../privacy.html?app=kor-0101">개인정보 보호</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
