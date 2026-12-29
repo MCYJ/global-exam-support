@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그린전동자동차기사 · 회생 제동과 배터리 잔량 계산 | RushLabs</title>
+<meta name="description" content="감속 에너지와 충전 여유로 실제 저장량을 구하세요. 앱에서 96개 코스의 도착 잔량까지 오프라인으로 계산합니다.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#101242"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>그린전동자동차기사</h1><p class="lead">회생 제동과 배터리 잔량 계산</p><p class="summary">감속 에너지와 충전 여유로 실제 저장량을 구하세요. 앱에서 96개 코스의 도착 잔량까지 오프라인으로 계산합니다.</p>
+<a class="store" href="https://apps.apple.com/kr/app/id6810888684">App Store에서 보기<span aria-hidden="true">↗</span></a><small>오프라인 학습</small>
+</section><article data-answer="1">
+<div class="row">체험 문제<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">코스</text><text id="reading" x="305" y="21" text-anchor="end">1 / 3</text>
+<g id="scene"><text x="160" y="22">감속 에너지 800 Wh</text><rect x="25" y="30" width="20.4" height="12" rx="4" fill="#ffdc26"/><text x="160" y="75">충전 여유 10,600 Wh</text><rect x="25" y="83" width="270.0" height="12" rx="4" fill="#67e1bd"/></g></svg></div><label for="adjust">코스</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="2" value="0" aria-valuetext="1 / 3" data-items="[[1, &quot;회수율 75%일 때 저장되는 에너지는?&quot;, [&quot;800 Wh&quot;, &quot;600 Wh&quot;, &quot;200 Wh&quot;], &quot;800 × 75% = 600 Wh. 충전 여유 10,600 Wh와 비교하면 600 Wh가 저장됩니다.&quot;, 1, &quot;&lt;text x=\&quot;160\&quot; y=\&quot;22\&quot;&gt;감속 에너지 800 Wh&lt;/text&gt;&lt;rect x=\&quot;25\&quot; y=\&quot;30\&quot; width=\&quot;20.4\&quot; height=\&quot;12\&quot; rx=\&quot;4\&quot; fill=\&quot;#ffdc26\&quot;/&gt;&lt;text x=\&quot;160\&quot; y=\&quot;75\&quot;&gt;충전 여유 10,600 Wh&lt;/text&gt;&lt;rect x=\&quot;25\&quot; y=\&quot;83\&quot; width=\&quot;270.0\&quot; height=\&quot;12\&quot; rx=\&quot;4\&quot; fill=\&quot;#67e1bd\&quot;/&gt;&quot;], [2, &quot;회수율 50%일 때 저장되는 에너지는?&quot;, [&quot;300 Wh&quot;, &quot;600 Wh&quot;, &quot;5,500 Wh&quot;], &quot;600 × 50% = 300 Wh. 충전 여유 5,500 Wh와 비교하면 300 Wh가 저장됩니다.&quot;, 0, &quot;&lt;text x=\&quot;160\&quot; y=\&quot;22\&quot;&gt;감속 에너지 600 Wh&lt;/text&gt;&lt;rect x=\&quot;25\&quot; y=\&quot;30\&quot; width=\&quot;29.5\&quot; height=\&quot;12\&quot; rx=\&quot;4\&quot; fill=\&quot;#ffdc26\&quot;/&gt;&lt;text x=\&quot;160\&quot; y=\&quot;75\&quot;&gt;충전 여유 5,500 Wh&lt;/text&gt;&lt;rect x=\&quot;25\&quot; y=\&quot;83\&quot; width=\&quot;270.0\&quot; height=\&quot;12\&quot; rx=\&quot;4\&quot; fill=\&quot;#67e1bd\&quot;/&gt;&quot;], [3, &quot;회수율 60%일 때 저장되는 에너지는?&quot;, [&quot;600 Wh&quot;, &quot;1,000 Wh&quot;, &quot;300 Wh&quot;], &quot;1,000 × 60% = 600 Wh. 충전 여유 300 Wh와 비교하면 300 Wh가 저장됩니다.&quot;, 2, &quot;&lt;text x=\&quot;160\&quot; y=\&quot;22\&quot;&gt;감속 에너지 1,000 Wh&lt;/text&gt;&lt;rect x=\&quot;25\&quot; y=\&quot;30\&quot; width=\&quot;270.0\&quot; height=\&quot;12\&quot; rx=\&quot;4\&quot; fill=\&quot;#ffdc26\&quot;/&gt;&lt;text x=\&quot;160\&quot; y=\&quot;75\&quot;&gt;충전 여유 300 Wh&lt;/text&gt;&lt;rect x=\&quot;25\&quot; y=\&quot;83\&quot; width=\&quot;81.0\&quot; height=\&quot;12\&quot; rx=\&quot;4\&quot; fill=\&quot;#67e1bd\&quot;/&gt;&quot;]]" data-unit=" / 3"><p id="setup">회수율 75%일 때 저장되는 에너지는?</p>
+<h2 id="question">회수 가능한 에너지와 충전 여유 중 작은 값을 고르세요.</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>800 Wh</button><button type="button" aria-pressed="false"><b>B</b>600 Wh</button><button type="button" aria-pressed="false"><b>C</b>200 Wh</button></div>
+<p id="result" role="status" data-retry="다시 풀어 보세요" data-success="정답입니다" data-why="800 × 75% = 600 Wh. 충전 여유 10,600 Wh와 비교하면 600 Wh가 저장됩니다."></p>
+<button type="button" id="reset">처음부터</button></article></main>
+<footer><p>오프라인에서 연습하고 최근 7일의 학습량과 단원별 오답을 확인하세요.
+한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다.</p><nav><a href="../support.html?app=hrdk-0372">고객 지원</a><a href="../privacy.html?app=hrdk-0372">개인정보 보호</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
