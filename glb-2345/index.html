@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MTB Music Grade 5 Practice · Listen, read and tap back | RushLabs</title>
+<meta name="description" content="54 original two-bar phrases to practise offline. Listen to two bars in 4/4. Notice where the knock drops out, then tap the seven notes back."><link rel="icon" href="icon.png">
+<style>:root{--paper:#fff3da;--ink:#073b46;--accent:#ffd063;--border:#e4d6b9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.48 system-ui,sans-serif}
+header,footer,main{margin:auto;width:min(1120px,92%)}
+header,footer,.line,.badge{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:23px 0;border-bottom:1px solid var(--border)}
+footer{font-size:14px;border-top:1px solid var(--border);border-bottom:0}footer p{max-width:640px}
+header img{border-radius:14px}header a,a{color:inherit;font-weight:650;text-underline-offset:4px}
+main{display:grid;grid-template-columns: .88fr 1.12fr;gap:5%;align-items:center;padding:60px 0}
+article,section{min-width:0}h1,h2,p{margin:0;text-wrap:pretty}
+h1{font-size:clamp(38px,4.8vw,64px);letter-spacing:-.055em;line-height:1.03;text-wrap:balance;margin:20px 0}
+h2{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.03em;line-height:1.2}
+small{font-size:13px;text-transform:uppercase;letter-spacing:.12em;font-weight:780}
+section p{font-size:19px;max-width:410px}
+.badge{margin-top:32px;justify-content:start;border-top:1px solid var(--border);padding-top:20px;flex-wrap:nowrap}
+.badge img{object-fit:contain}article{padding:clamp(17px,3vw,35px);background:var(--ink);color:var(--paper);border-radius:28px;box-shadow:0 9px 0 var(--border)}
+article small,output{color:var(--accent)}
+article h2,article p{margin-top:12px}
+button,input{font:inherit;cursor:pointer}button{border:1px solid currentColor;background:none;color:inherit;padding:11px 16px;border-radius:13px;font-weight:650;min-height:48px}
+button[aria-pressed=true],button.primary{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+button:disabled{opacity:.65}output{display:block;margin-top:18px;font-weight:650;min-height:48px}
+svg{display:block;width:100%;margin:12px 0}svg text{fill:currentColor;text-anchor:middle;font-size:16px;font-weight:700}
+.choices,.beats,.flags{display:grid;gap:10px;margin-top:20px}.choices{grid-template-columns:1fr 1fr}.choices button{padding:10px 4px}
+.flags button{display:flex;gap:14px;align-items:center;text-align:left;font-size:16px}
+.flags button:before{content:'+';border:1px solid currentColor;flex:none;border-radius:50%;text-align:center;width:24px;height:24px}
+.flags button[aria-pressed=true]:before{content:'✓'}
+.flags button strong{display:block;font-size:13px;font-weight:500}
+.flags{margin-bottom:16px}.beats{grid-template-columns:repeat(4,1fr);margin:22px 0}
+.beats span{display:grid;place-items:center;min-height:55px;border-radius:12px;background:var(--paper);color:var(--ink);font-weight:750}
+.beats .rest{border:1px dashed var(--accent);background:none;color:var(--accent)}
+.beats .on{background:var(--accent);box-shadow:0 0 0 4px var(--accent)}
+.pad{display:block;width:100%;margin-top:16px;font-size:21px;min-height:70px;touch-action:manipulation}
+.pad:active{transform:scale(.98)}
+input{width:100%;height:44px;accent-color:var(--accent)}
+.parcelark article{border-radius:6px;background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:24px 24px}
+.beatveil .beats span{border-radius:50%;aspect-ratio:1;min-height:0;max-width:64px;justify-self:center;width:100%}
+.fieldquill h1,.parcelark h1{font-family:Georgia,serif;font-weight:500}
+.fieldquill article{border-radius:5px 27px 5px 5px}
+@media(max-width:810px){main{grid-template-columns:1fr;gap:28px;padding:30px 0}section p{max-width:100%}.badge{margin-top:16px;padding-top:10px}header{padding:14px 0}}
+@media(max-width:450px){body{font-size:16px}.badge img{width:50px;height:50px}header img{width:36px;height:36px}header .line{gap:8px}section p{font-size:17px}h1{margin:12px 0}.flags button{padding:10px}.beats{gap:7px}}
+</style></head>
+<body class="tideclave">
+<header><div class="line"><img src="icon.png" width="46" height="46" alt=""><b>Tideclave</b></div><a href="#practice">Try a sample ↓</a></header>
+<main><section><small>MTB Music Grade 5 Practice</small><h1>Hear the gap. Tap it back.</h1><p>Listen to two bars in 4/4. Notice where the knock drops out, then tap the seven notes back.</p>
+<div class="badge"><img src="../study-preview/ori3.png" alt="Orangi" width="76" height="76"><b>54 original two-bar phrases to practise offline</b></div></section>
+<article id="practice"><small>Rhythm reading · 64 BPM</small><h2>Two bars, one rest</h2><div class="beats" aria-label="Rhythm grid"></div>
+<div class="line"><button id="play">Play</button><span>– &nbsp; Silent beat</span></div>
+<button class="primary pad" id="tap">Tap</button>
+<output id="answer" aria-live="polite"></output></article></main>
+<footer><p>RushLabs · Independent practice. Not affiliated with MTB.</p><div class="line"><a href="../support.html?app=glb-2345">Support</a><a href="../privacy.html?app=glb-2345">Privacy</a></div></footer>
+<script>
+const exercise={"id":0,"meter":"4/4","division":4,"groups":[8,0,8,8,8,8,8,8],"tempo":64}
+const answer=document.querySelector('#answer')
+const gap=exercise.beats!==undefined
+const beat=60/exercise.tempo
+const notes=gap?Array.from({length:exercise.beats*(2+exercise.rests)},(_,i)=>i<exercise.beats||i>=exercise.beats*(1+exercise.rests)):exercise.groups.map(n=>n!==0)
+const grid=document.querySelector('.beats')
+const cells=notes.map((hit,i)=>{
+ const el=document.createElement('span')
+ el.textContent=hit?String(i%4+1):'–'
+ if(!hit)el.className='rest'
+ grid.append(el)
+ return el
+})
+let audio,oscillators=[],timers=[],run=0,origin=null,taps=0
+const play=document.querySelector('#play'),pad=document.querySelector('#tap')
+function stop(){
+ run++
+ for(const id of timers)clearTimeout(id)
+ for(const osc of oscillators)osc.stop()
+ timers=[];oscillators=[];origin=null;taps=0
+ cells.forEach(c=>c.classList.remove('on'))
+ play.textContent='Play'
+}
+play.onclick=async()=>{
+ if(origin!==null){stop();answer.textContent='Stopped. Play again when ready.';return}
+ stop()
+ const ticket=run
+ try{
+  audio??=new AudioContext()
+  await audio.resume()
+  if(ticket!==run)return
+  origin=audio.currentTime+.12
+  play.textContent='Stop'
+  answer.textContent=gap?'Tap along. Keep going through the silent bar.':'Listen for a missing beat in the first bar.'
+  notes.forEach((hit,i)=>{
+   const at=origin+i*beat
+   if(hit){
+    const osc=audio.createOscillator(),gain=audio.createGain()
+    osc.frequency.value=i%4===0?540:340
+    gain.gain.setValueAtTime(.001,at)
+    gain.gain.exponentialRampToValueAtTime(.18,at+.004)
+    gain.gain.exponentialRampToValueAtTime(.001,at+.09)
+    osc.connect(gain).connect(audio.destination)
+    osc.start(at);osc.stop(at+.1);oscillators.push(osc)
+   }
+   timers.push(setTimeout(()=>{
+    cells.forEach((c,j)=>c.classList.toggle('on',j===i&&(!gap||hit)))
+   },Math.max(0,(at-audio.currentTime)*1000)))
+  })
+  timers.push(setTimeout(()=>{
+   const count=taps
+   stop()
+   answer.textContent=gap?'You tapped '+count+' times across 12 beats.':'Now tap back the seven notes. Leave beat 2 silent.'
+  },(origin+notes.length*beat-audio.currentTime)*1000))
+ }catch{stop();answer.textContent='Audio unavailable. Follow the pattern above.'}
+}
+pad.onclick=()=>{
+ if(gap){
+  if(origin===null){answer.textContent='Press Play to start the pulse.';return}
+  const elapsed=audio.currentTime-origin
+  const index=Math.round(elapsed/beat)
+  if(index<0||index>=notes.length)return
+  taps++
+  const offset=Math.round((elapsed-index*beat)*1000)
+  answer.textContent=Math.abs(offset)<=30?'On the beat':Math.abs(offset)+' ms '+(offset<0?'early':'late')
+ }else{
+  if(origin!==null){answer.textContent='Listen to both bars first.';return}
+  taps=taps%7+1
+  const hit=cells.filter((_,i)=>notes[i])[taps-1]
+  cells.forEach(c=>c.classList.toggle('on',c===hit))
+  answer.textContent=taps===7?'Seven notes tapped. Play again to compare.':'Note '+taps+' of 7'
+ }
+}
+window.addEventListener('pagehide',stop)
+</script></body></html>
