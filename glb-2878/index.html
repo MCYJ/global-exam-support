@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Professional Scrum Developer · Test inputs and catch defects | RushLabs</title>
+<meta name="description" content="Find inputs where code breaks a rule. Practice 24 testing labs offline.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#222040"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>Professional Scrum Developer</h1><p class="lead">Test inputs and catch defects</p><p class="summary">Find inputs where code breaks a rule. Practice 24 testing labs offline.</p>
+<a class="store" href="https://apps.apple.com/us/app/id6850525029">On the App Store<span aria-hidden="true">↗</span></a><small>Study offline</small>
+</section><article data-answer="1">
+<div class="row">Practice question<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">Lab</text><text id="reading" x="305" y="21" text-anchor="end">1 / 3</text>
+<g id="scene"><rect x="10" y="8" width="300" height="42" rx="10" fill="#443577"/><text x="160" y="35">x &gt; 3 ? 0 : 4</text><text x="55" y="88">x = 0</text><text x="160" y="88">x = 1</text><text x="265" y="88">x = 3</text></g></svg></div><label for="adjust">Lab</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="2" value="0" aria-valuetext="1 / 3" data-items="[[1, &quot;Charge 4 below 3 items. From 3 items, delivery is free. Which is the smallest input that exposes the bug?&quot;, [&quot;0&quot;, &quot;3&quot;, &quot;1&quot;], &quot;Include the threshold. A three-item order already qualifies.&quot;, 1, &quot;&lt;rect x=\&quot;10\&quot; y=\&quot;8\&quot; width=\&quot;300\&quot; height=\&quot;42\&quot; rx=\&quot;10\&quot; fill=\&quot;#443577\&quot;/&gt;&lt;text x=\&quot;160\&quot; y=\&quot;35\&quot;&gt;x &amp;gt; 3 ? 0 : 4&lt;/text&gt;&lt;text x=\&quot;55\&quot; y=\&quot;88\&quot;&gt;x = 0&lt;/text&gt;&lt;text x=\&quot;160\&quot; y=\&quot;88\&quot;&gt;x = 1&lt;/text&gt;&lt;text x=\&quot;265\&quot; y=\&quot;88\&quot;&gt;x = 3&lt;/text&gt;&quot;], [2, &quot;One seat is free. Each extra seat costs 6. Which is the smallest input that exposes the bug?&quot;, [&quot;1&quot;, &quot;0&quot;, &quot;2&quot;], &quot;Deduct the free seat before pricing the rest. Keep the result nonnegative.&quot;, 0, &quot;&lt;rect x=\&quot;10\&quot; y=\&quot;8\&quot; width=\&quot;300\&quot; height=\&quot;42\&quot; rx=\&quot;10\&quot; fill=\&quot;#443577\&quot;/&gt;&lt;text x=\&quot;160\&quot; y=\&quot;35\&quot;&gt;6 × x&lt;/text&gt;&lt;text x=\&quot;55\&quot; y=\&quot;88\&quot;&gt;x = 0&lt;/text&gt;&lt;text x=\&quot;160\&quot; y=\&quot;88\&quot;&gt;x = 1&lt;/text&gt;&lt;text x=\&quot;265\&quot; y=\&quot;88\&quot;&gt;x = 2&lt;/text&gt;&quot;], [3, &quot;Return the number of complete pairs. Ignore leftovers. Which is the smallest input that exposes the bug?&quot;, [&quot;0&quot;, &quot;2&quot;, &quot;1&quot;], &quot;Rounding up invents a pair for every odd ticket count.&quot;, 2, &quot;&lt;rect x=\&quot;10\&quot; y=\&quot;8\&quot; width=\&quot;300\&quot; height=\&quot;42\&quot; rx=\&quot;10\&quot; fill=\&quot;#443577\&quot;/&gt;&lt;text x=\&quot;160\&quot; y=\&quot;35\&quot;&gt;ceil(x / 2)&lt;/text&gt;&lt;text x=\&quot;55\&quot; y=\&quot;88\&quot;&gt;x = 0&lt;/text&gt;&lt;text x=\&quot;160\&quot; y=\&quot;88\&quot;&gt;x = 1&lt;/text&gt;&lt;text x=\&quot;265\&quot; y=\&quot;88\&quot;&gt;x = 2&lt;/text&gt;&quot;]]" data-unit=" / 3"><p id="setup">Charge 4 below 3 items. From 3 items, delivery is free. Which is the smallest input that exposes the bug?</p>
+<h2 id="question">Compare the expected result with the code. A ? B : C returns B when A is true, otherwise C.</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>0</button><button type="button" aria-pressed="false"><b>B</b>3</button><button type="button" aria-pressed="false"><b>C</b>1</button></div>
+<p id="result" role="status" data-retry="Try again" data-success="Correct" data-why="Include the threshold. A three-item order already qualifies."></p>
+<button type="button" id="reset">Reset</button></article></main>
+<footer><p>Independent practice. Not affiliated with Scrum.org.</p><nav><a href="../support.html?app=glb-2878">Support</a><a href="../privacy.html?app=glb-2878">Privacy</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
