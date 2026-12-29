@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>전기공사산업기사 · Y·Δ 결선도에서 전압과 전류 계산 | RushLabs</title>
+<meta name="description" content="결선도에서 √3이 필요한 값을 찾아보세요. 앱에서는 평형 3상 회로 144개를 오프라인으로 연습해요.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#33226b"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>전기공사산업기사</h1><p class="lead">Y·Δ 결선도에서 전압과 전류 계산</p><p class="summary">결선도에서 √3이 필요한 값을 찾아보세요. 앱에서는 평형 3상 회로 144개를 오프라인으로 연습해요.</p>
+<a class="store" href="https://apps.apple.com/kr/app/id6810911186">App Store에서 보기<span aria-hidden="true">↗</span></a><small>오프라인 학습</small>
+</section><article data-answer="1">
+<div class="row">체험 문제<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">결선</text><text id="reading" x="305" y="21" text-anchor="end">1 / 3</text>
+<g id="scene"><path d="M109 84L160 61L160 18M160 61L211 84" fill="none" stroke="#ffcf54" stroke-linejoin="round" stroke-width="5"/><text x="160" y="111">Y결선</text></g></svg></div><label for="adjust">결선</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="2" value="0" aria-valuetext="1 / 3" data-items="[[1, &quot;Y결선의 상전압가 220 V일 때 선간전압는?&quot;, [&quot;127.0 V&quot;, &quot;381.1 V&quot;, &quot;220 V&quot;], &quot;선간전압 = 상전압 × √3 ≈ 381.1 V&quot;, 1, &quot;&lt;path d=\&quot;M109 84L160 61L160 18M160 61L211 84\&quot; fill=\&quot;none\&quot; stroke=\&quot;#ffcf54\&quot; stroke-linejoin=\&quot;round\&quot; stroke-width=\&quot;5\&quot;/&gt;&lt;text x=\&quot;160\&quot; y=\&quot;111\&quot;&gt;Y결선&lt;/text&gt;&quot;], [2, &quot;Δ결선의 상전류가 2 A일 때 선전류는?&quot;, [&quot;3.5 A&quot;, &quot;1.2 A&quot;, &quot;2 A&quot;], &quot;선전류 = 상전류 × √3 ≈ 3.5 A&quot;, 0, &quot;&lt;path d=\&quot;M109 84L160 18L211 84Z\&quot; fill=\&quot;none\&quot; stroke=\&quot;#ffcf54\&quot; stroke-linejoin=\&quot;round\&quot; stroke-width=\&quot;5\&quot;/&gt;&lt;text x=\&quot;160\&quot; y=\&quot;111\&quot;&gt;Δ결선&lt;/text&gt;&quot;], [3, &quot;Y결선의 선간전압가 380 V일 때 상전압는?&quot;, [&quot;658.2 V&quot;, &quot;380 V&quot;, &quot;219.4 V&quot;], &quot;상전압 = 선간전압 ÷ √3 ≈ 219.4 V&quot;, 2, &quot;&lt;path d=\&quot;M109 84L160 61L160 18M160 61L211 84\&quot; fill=\&quot;none\&quot; stroke=\&quot;#ffcf54\&quot; stroke-linejoin=\&quot;round\&quot; stroke-width=\&quot;5\&quot;/&gt;&lt;text x=\&quot;160\&quot; y=\&quot;111\&quot;&gt;Y결선&lt;/text&gt;&quot;]]" data-unit=" / 3"><p id="setup">Y결선의 상전압가 220 V일 때 선간전압는?</p>
+<h2 id="question">평형 3상에서 상의 값을 선의 값으로 바꿀 때는 √3을 곱해요. Y는 전압, Δ는 전류에만 적용해요.</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>127.0 V</button><button type="button" aria-pressed="false"><b>B</b>381.1 V</button><button type="button" aria-pressed="false"><b>C</b>220 V</button></div>
+<p id="result" role="status" data-retry="다시 풀어 보세요" data-success="정답입니다" data-why="선간전압 = 상전압 × √3 ≈ 381.1 V"></p>
+<button type="button" id="reset">처음부터</button></article></main>
+<footer><p>오프라인으로 연습하고 최근 7일의 학습량과 단원별 오답을 확인하세요.
+한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다.</p><nav><a href="../support.html?app=kor-0033">고객 지원</a><a href="../privacy.html?app=kor-0033">개인정보 보호</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
