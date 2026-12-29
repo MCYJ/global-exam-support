@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>호텔관리사 · 예약 배정으로 배우는 점유율과 객실 매출 | RushLabs</title>
+<meta name="description" content="예약 한 건을 받아 금·토·일 매출을 계산해 보세요. 앱에서는 72개 예약표를 오프라인으로 풀 수 있습니다.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#102937"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>호텔관리사</h1><p class="lead">예약 배정으로 배우는 점유율과 객실 매출</p><p class="summary">예약 한 건을 받아 금·토·일 매출을 계산해 보세요. 앱에서는 72개 예약표를 오프라인으로 풀 수 있습니다.</p>
+<a class="store" href="https://apps.apple.com/kr/app/id6810872121">App Store에서 보기<span aria-hidden="true">↗</span></a><small>오프라인 학습</small>
+</section><article data-answer="1">
+<div class="row">체험 문제<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">예약표</text><text id="reading" x="305" y="21" text-anchor="end">1 / 3</text>
+<g id="scene"><text x="58" y="20">금</text><rect x="40" y="28" width="36" height="54" rx="4" fill="#374f6a"/><rect x="40" y="55" width="36" height="27" fill="#8fe0cc"/><rect x="40" y="55" width="36" height="0" fill="#ffc351"/><text x="58" y="103">4/8실</text><text x="158" y="20">토</text><rect x="140" y="28" width="36" height="54" rx="4" fill="#374f6a"/><rect x="140" y="75.25" width="36" height="6.75" fill="#8fe0cc"/><rect x="140" y="75.25" width="36" height="0" fill="#ffc351"/><text x="158" y="103">1/8실</text><text x="258" y="20">일</text><rect x="240" y="28" width="36" height="54" rx="4" fill="#374f6a"/><rect x="240" y="61.75" width="36" height="20.25" fill="#8fe0cc"/><rect x="240" y="48.25" width="36" height="13.5" fill="#ffc351"/><text x="258" y="103">5/8실</text></g></svg></div><label for="adjust">예약표</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="2" value="0" aria-valuetext="1 / 3" data-items="[[1, &quot;기존 매출 144만원에 A팀 2실을 1박 추가했습니다. 1실당 1박 18만원이면 총매출은?&quot;, [&quot;144만원&quot;, &quot;180만원&quot;, &quot;198만원&quot;], &quot;144 + 2 × 1 × 18 = 180만원&quot;, 1, &quot;&lt;text x=\&quot;58\&quot; y=\&quot;20\&quot;&gt;금&lt;/text&gt;&lt;rect x=\&quot;40\&quot; y=\&quot;28\&quot; width=\&quot;36\&quot; height=\&quot;54\&quot; rx=\&quot;4\&quot; fill=\&quot;#374f6a\&quot;/&gt;&lt;rect x=\&quot;40\&quot; y=\&quot;55\&quot; width=\&quot;36\&quot; height=\&quot;27\&quot; fill=\&quot;#8fe0cc\&quot;/&gt;&lt;rect x=\&quot;40\&quot; y=\&quot;55\&quot; width=\&quot;36\&quot; height=\&quot;0\&quot; fill=\&quot;#ffc351\&quot;/&gt;&lt;text x=\&quot;58\&quot; y=\&quot;103\&quot;&gt;4/8실&lt;/text&gt;&lt;text x=\&quot;158\&quot; y=\&quot;20\&quot;&gt;토&lt;/text&gt;&lt;rect x=\&quot;140\&quot; y=\&quot;28\&quot; width=\&quot;36\&quot; height=\&quot;54\&quot; rx=\&quot;4\&quot; fill=\&quot;#374f6a\&quot;/&gt;&lt;rect x=\&quot;140\&quot; y=\&quot;75.25\&quot; width=\&quot;36\&quot; height=\&quot;6.75\&quot; fill=\&quot;#8fe0cc\&quot;/&gt;&lt;rect x=\&quot;140\&quot; y=\&quot;75.25\&quot; width=\&quot;36\&quot; height=\&quot;0\&quot; fill=\&quot;#ffc351\&quot;/&gt;&lt;text x=\&quot;158\&quot; y=\&quot;103\&quot;&gt;1/8실&lt;/text&gt;&lt;text x=\&quot;258\&quot; y=\&quot;20\&quot;&gt;일&lt;/text&gt;&lt;rect x=\&quot;240\&quot; y=\&quot;28\&quot; width=\&quot;36\&quot; height=\&quot;54\&quot; rx=\&quot;4\&quot; fill=\&quot;#374f6a\&quot;/&gt;&lt;rect x=\&quot;240\&quot; y=\&quot;61.75\&quot; width=\&quot;36\&quot; height=\&quot;20.25\&quot; fill=\&quot;#8fe0cc\&quot;/&gt;&lt;rect x=\&quot;240\&quot; y=\&quot;48.25\&quot; width=\&quot;36\&quot; height=\&quot;13.5\&quot; fill=\&quot;#ffc351\&quot;/&gt;&lt;text x=\&quot;258\&quot; y=\&quot;103\&quot;&gt;5/8실&lt;/text&gt;&quot;], [2, &quot;기존 매출 216만원에 A팀 4실을 2박 추가했습니다. 1실당 1박 15만원이면 총매출은?&quot;, [&quot;336만원&quot;, &quot;216만원&quot;, &quot;351만원&quot;], &quot;216 + 4 × 2 × 15 = 336만원&quot;, 0, &quot;&lt;text x=\&quot;58\&quot; y=\&quot;20\&quot;&gt;금&lt;/text&gt;&lt;rect x=\&quot;40\&quot; y=\&quot;28\&quot; width=\&quot;36\&quot; height=\&quot;54\&quot; rx=\&quot;4\&quot; fill=\&quot;#374f6a\&quot;/&gt;&lt;rect x=\&quot;40\&quot; y=\&quot;68.5\&quot; width=\&quot;36\&quot; height=\&quot;13.5\&quot; fill=\&quot;#8fe0cc\&quot;/&gt;&lt;rect x=\&quot;40\&quot; y=\&quot;68.5\&quot; width=\&quot;36\&quot; height=\&quot;0\&quot; fill=\&quot;#ffc351\&quot;/&gt;&lt;text x=\&quot;58\&quot; y=\&quot;103\&quot;&gt;3/12실&lt;/text&gt;&lt;text x=\&quot;158\&quot; y=\&quot;20\&quot;&gt;토&lt;/text&gt;&lt;rect x=\&quot;140\&quot; y=\&quot;28\&quot; width=\&quot;36\&quot; height=\&quot;54\&quot; rx=\&quot;4\&quot; fill=\&quot;#374f6a\&quot;/&gt;&lt;rect x=\&quot;140\&quot; y=\&quot;46\&quot; width=\&quot;36\&quot; height=\&quot;36\&quot; fill=\&quot;#8fe0cc\&quot;/&gt;&lt;rect x=\&quot;140\&quot; y=\&quot;28\&quot; width=\&quot;36\&quot; height=\&quot;18\&quot; fill=\&quot;#ffc351\&quot;/&gt;&lt;text x=\&quot;158\&quot; y=\&quot;103\&quot;&gt;12/12실&lt;/text&gt;&lt;text x=\&quot;258\&quot; y=\&quot;20\&quot;&gt;일&lt;/text&gt;&lt;rect x=\&quot;240\&quot; y=\&quot;28\&quot; width=\&quot;36\&quot; height=\&quot;54\&quot; rx=\&quot;4\&quot; fill=\&quot;#374f6a\&quot;/&gt;&lt;rect x=\&quot;240\&quot; y=\&quot;77.5\&quot; width=\&quot;36\&quot; height=\&quot;4.5\&quot; fill=\&quot;#8fe0cc\&quot;/&gt;&lt;rect x=\&quot;240\&quot; y=\&quot;59.5\&quot; width=\&quot;36\&quot; height=\&quot;18\&quot; fill=\&quot;#ffc351\&quot;/&gt;&lt;text x=\&quot;258\&quot; y=\&quot;103\&quot;&gt;5/12실&lt;/text&gt;&quot;], [3, &quot;기존 매출 195만원에 A팀 6실을 2박 추가했습니다. 1실당 1박 9만원이면 총매출은?&quot;, [&quot;195만원&quot;, &quot;312만원&quot;, &quot;303만원&quot;], &quot;195 + 6 × 2 × 9 = 303만원&quot;, 2, &quot;&lt;text x=\&quot;58\&quot; y=\&quot;20\&quot;&gt;금&lt;/text&gt;&lt;rect x=\&quot;40\&quot; y=\&quot;28\&quot; width=\&quot;36\&quot; height=\&quot;54\&quot; rx=\&quot;4\&quot; fill=\&quot;#374f6a\&quot;/&gt;&lt;rect x=\&quot;40\&quot; y=\&quot;55\&quot; width=\&quot;36\&quot; height=\&quot;27\&quot; fill=\&quot;#8fe0cc\&quot;/&gt;&lt;rect x=\&quot;40\&quot; y=\&quot;34.75\&quot; width=\&quot;36\&quot; height=\&quot;20.25\&quot; fill=\&quot;#ffc351\&quot;/&gt;&lt;text x=\&quot;58\&quot; y=\&quot;103\&quot;&gt;14/16실&lt;/text&gt;&lt;text x=\&quot;158\&quot; y=\&quot;20\&quot;&gt;토&lt;/text&gt;&lt;rect x=\&quot;140\&quot; y=\&quot;28\&quot; width=\&quot;36\&quot; height=\&quot;54\&quot; rx=\&quot;4\&quot; fill=\&quot;#374f6a\&quot;/&gt;&lt;rect x=\&quot;140\&quot; y=\&quot;71.875\&quot; width=\&quot;36\&quot; height=\&quot;10.125\&quot; fill=\&quot;#8fe0cc\&quot;/&gt;&lt;rect x=\&quot;140\&quot; y=\&quot;51.625\&quot; width=\&quot;36\&quot; height=\&quot;20.25\&quot; fill=\&quot;#ffc351\&quot;/&gt;&lt;text x=\&quot;158\&quot; y=\&quot;103\&quot;&gt;9/16실&lt;/text&gt;&lt;text x=\&quot;258\&quot; y=\&quot;20\&quot;&gt;일&lt;/text&gt;&lt;rect x=\&quot;240\&quot; y=\&quot;28\&quot; width=\&quot;36\&quot; height=\&quot;54\&quot; rx=\&quot;4\&quot; fill=\&quot;#374f6a\&quot;/&gt;&lt;rect x=\&quot;240\&quot; y=\&quot;75.25\&quot; width=\&quot;36\&quot; height=\&quot;6.75\&quot; fill=\&quot;#8fe0cc\&quot;/&gt;&lt;rect x=\&quot;240\&quot; y=\&quot;75.25\&quot; width=\&quot;36\&quot; height=\&quot;0\&quot; fill=\&quot;#ffc351\&quot;/&gt;&lt;text x=\&quot;258\&quot; y=\&quot;103\&quot;&gt;2/16실&lt;/text&gt;&quot;]]" data-unit=" / 3"><p id="setup">기존 매출 144만원에 A팀 2실을 1박 추가했습니다. 1실당 1박 18만원이면 총매출은?</p>
+<h2 id="question">민트색은 기존 예약, 노란색은 A팀의 추가 예약입니다.</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>144만원</button><button type="button" aria-pressed="false"><b>B</b>180만원</button><button type="button" aria-pressed="false"><b>C</b>198만원</button></div>
+<p id="result" role="status" data-retry="다시 풀어 보세요" data-success="정답입니다" data-why="144 + 2 × 1 × 18 = 180만원"></p>
+<button type="button" id="reset">처음부터</button></article></main>
+<footer><p>한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다.</p><nav><a href="../support.html?app=kor-0279">고객 지원</a><a href="../privacy.html?app=kor-0279">개인정보 보호</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
