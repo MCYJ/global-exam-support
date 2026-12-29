@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>350-101 WLCOR · Tune power and compare SNR | RushLabs</title>
+<meta name="description" content="Tune transmit power. Compare signal and noise at 48 sites offline.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#140f30"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>350-101 WLCOR</h1><p class="lead">Tune power and compare SNR</p><p class="summary">Tune transmit power. Compare signal and noise at 48 sites offline.</p>
+<a class="store" href="https://apps.apple.com/us/app/id6850508626">On the App Store<span aria-hidden="true">↗</span></a><small>Study offline</small>
+</section><article data-answer="1">
+<div class="row">Practice question<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">Site</text><text id="reading" x="305" y="21" text-anchor="end">1 / 3</text>
+<g id="scene"><path d="M25 31H292M25 87H292" stroke="#d3ff51" stroke-width="3"/><path d="M46 35V83L40 76M46 83L52 76" stroke="#c3abff" fill="none" stroke-width="3"/><text x="170" y="23">Signal -65 dBm</text><text x="170" y="63">SNR ?</text><text x="170" y="107">Noise -99 dBm</text></g></svg></div><label for="adjust">Site</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="2" value="0" aria-valuetext="1 / 3" data-items="[[1, &quot;What is the signal-to-noise ratio?&quot;, [&quot;37 dB&quot;, &quot;34 dB&quot;, &quot;31 dB&quot;], &quot;-65 − (-99) = 34 dB&quot;, 1, &quot;&lt;path d=\&quot;M25 31H292M25 87H292\&quot; stroke=\&quot;#d3ff51\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M46 35V83L40 76M46 83L52 76\&quot; stroke=\&quot;#c3abff\&quot; fill=\&quot;none\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;text x=\&quot;170\&quot; y=\&quot;23\&quot;&gt;Signal -65 dBm&lt;/text&gt;&lt;text x=\&quot;170\&quot; y=\&quot;63\&quot;&gt;SNR ?&lt;/text&gt;&lt;text x=\&quot;170\&quot; y=\&quot;107\&quot;&gt;Noise -99 dBm&lt;/text&gt;&quot;], [2, &quot;What is the signal-to-noise ratio?&quot;, [&quot;30 dB&quot;, &quot;33 dB&quot;, &quot;27 dB&quot;], &quot;-68 − (-98) = 30 dB&quot;, 0, &quot;&lt;path d=\&quot;M25 31H292M25 87H292\&quot; stroke=\&quot;#d3ff51\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M46 35V83L40 76M46 83L52 76\&quot; stroke=\&quot;#c3abff\&quot; fill=\&quot;none\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;text x=\&quot;170\&quot; y=\&quot;23\&quot;&gt;Signal -68 dBm&lt;/text&gt;&lt;text x=\&quot;170\&quot; y=\&quot;63\&quot;&gt;SNR ?&lt;/text&gt;&lt;text x=\&quot;170\&quot; y=\&quot;107\&quot;&gt;Noise -98 dBm&lt;/text&gt;&quot;], [3, &quot;What is the signal-to-noise ratio?&quot;, [&quot;22 dB&quot;, &quot;16 dB&quot;, &quot;19 dB&quot;], &quot;-78 − (-97) = 19 dB&quot;, 2, &quot;&lt;path d=\&quot;M25 31H292M25 87H292\&quot; stroke=\&quot;#d3ff51\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;path d=\&quot;M46 35V83L40 76M46 83L52 76\&quot; stroke=\&quot;#c3abff\&quot; fill=\&quot;none\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;text x=\&quot;170\&quot; y=\&quot;23\&quot;&gt;Signal -78 dBm&lt;/text&gt;&lt;text x=\&quot;170\&quot; y=\&quot;63\&quot;&gt;SNR ?&lt;/text&gt;&lt;text x=\&quot;170\&quot; y=\&quot;107\&quot;&gt;Noise -97 dBm&lt;/text&gt;&quot;]]" data-unit=" / 3"><p id="setup">What is the signal-to-noise ratio?</p>
+<h2 id="question">Subtract the noise floor from received power.</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>37 dB</button><button type="button" aria-pressed="false"><b>B</b>34 dB</button><button type="button" aria-pressed="false"><b>C</b>31 dB</button></div>
+<p id="result" role="status" data-retry="Try again" data-success="Correct" data-why="-65 − (-99) = 34 dB"></p>
+<button type="button" id="reset">Reset</button></article></main>
+<footer><p>Independent practice. Not affiliated with Cisco.</p><nav><a href="../support.html?app=glb-2800">Support</a><a href="../privacy.html?app=glb-2800">Privacy</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
