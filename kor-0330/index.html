@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAT 2급 | 분개와 장부 잔액 계산 연습</title>
+<meta name="description" content="문구점 전표 6장을 차변과 대변에 기록하고 마감 잔액을 확인하세요.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf6e9;color:#103e3b;font:17px/1.55 system-ui,sans-serif;word-break:keep-all;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(1110px,91%);margin:auto}header,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:24px 0;border-bottom:2px solid}header strong{font-size:24px;letter-spacing:-1px}a{color:inherit;text-underline-offset:4px}
+.hero{display:grid;grid-template-columns:1fr 1.06fr;gap:6%;align-items:center;padding:64px 0}h1,h2,p{margin:0}h1{font-size:clamp(40px,5vw,72px);line-height:1.13;letter-spacing:-.065em;margin:17px 0 24px}h2{font-size:clamp(22px,3vw,32px);letter-spacing:-.04em;line-height:1.26}
+.copy p{max-width:390px;font-size:19px}.eyebrow{color:#8c4115;font-weight:700}.store,button{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border:none;border-radius:14px;background:#103e3b;color:white;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}.store{margin-top:30px}button:focus-visible,a:focus-visible,select:focus-visible{outline:4px solid #ca5700;outline-offset:4px}
+.book{background:#124d47;color:#fffdf6;border-radius:26px;padding:clamp(14px,3vw,32px);box-shadow:0 6px #093c37,0 18px 36px #0b433323}.book strong{color:#ffcf78}.receipt{padding:20px 0;display:grid;grid-template-columns:1fr 80px;gap:8px;align-items:center}.receipt img{width:100%;height:auto}.receipt p{margin-top:9px}.sheet{color:#143b38;background:#fffef8;padding:18px;border-radius:15px}.sheet .line{padding-bottom:9px;border-bottom:1px dashed #8ba398}.sheet b{font-size:23px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+label{min-width:0;font-weight:700}select{margin-top:6px;display:block;padding:12px 4px;background:#f5f7f2;color:inherit;font:inherit;border:1px solid #739791;border-radius:10px;width:100%;min-height:48px}
+#action{width:100%;background:#ffcc73;color:#143735;margin-top:15px}#message{margin-top:12px;min-height:48px;font-size:16px}.progress{display:flex;margin-top:11px;gap:6px}.progress i{height:6px;flex:1;border-radius:6px;background:#56827a}.progress .done{background:#ffd27b}.progress .now{background:white}
+.guide{margin:12px 0 44px;padding:clamp(18px,4vw,40px);border:1px solid #cccebe;border-radius:20px;background:#fffdf7}
+.guide svg{width:100%;display:block;margin:24px 0 12px;height:18px}
+#topics{display:grid;grid-template-columns:3fr 7fr;gap:10px;margin:16px 0}
+#topics button{background:#ebede4;color:#193f3a;padding:14px 6px}#topics button[aria-pressed=true]{background:#124d47;color:white}#explain{min-height:52px}
+footer{padding:26px 0 44px;border-top:1px solid #b9c6b7;color:#405951;font-size:15px}footer nav{display:flex;gap:22px}
+@media(max-width:790px){.hero{grid-template-columns:1fr;gap:32px;padding:36px 0}.copy p{font-size:17px}.book{padding:20px}.copy h1 br{display:none}.store{margin-top:18px}.receipt{grid-template-columns:1fr 60px}}
+@media(max-width:460px){body{font-size:16px}header{font-size:14px}header strong{font-size:21px}.book,.sheet{padding:14px}.fields{grid-template-columns:1fr}.fields label{display:flex;align-items:center;gap:10px}.fields select{margin:0;flex:1;min-width:0}.receipt{grid-template-columns:1fr 51px}#topics{grid-template-columns:1fr 1fr}.guide .line a{font-size:14px}}
+</style>
+</head>
+<body>
+<header><strong>FAT 2급</strong><a href="#guide">시험 구성 보기 ↓</a></header>
+<main>
+<section class="hero">
+<div class="copy">
+<span class="eyebrow">분개와 장부 잔액 계산 연습</span>
+<h1>전표 6장으로<br> 하루를 마감해요</h1>
+<p>문구점에 입금 알림이 왔어요. 어떤 계정이 늘고 줄었을까요? 차변과 대변을 골라 장부를 채워 보세요.</p>
+<a class="store" href="https://apps.apple.com/kr/app/id6810878466">App Store에서 보기 ↗</a>
+</div>
+<section class="book" aria-label="모래 문구 전표 실습">
+<div class="line"><strong>모래 문구 · 1일차</strong><span id="step"></span></div>
+<div class="progress" aria-hidden="true"></div>
+<div class="receipt"><div><h2 id="heading"></h2><p id="story"></p></div><img id="ori" src="ori3.png" alt="오랑이"></div>
+<form id="practice">
+<div class="sheet"><div class="line"><span id="type">거래 금액</span><b id="amount"></b></div>
+<div class="fields"><label>차변<select id="debit"></select></label><label>대변<select id="credit"></select></label></div>
+</div>
+<button id="action" type="submit">분개 확인</button><p role="status" id="message"></p>
+</form></section></section>
+<section class="guide" id="guide">
+<div class="line"><h2>FAT 2급 시험 구성 · 60분</h2><a href="https://at.kicpa.or.kr/home/info/info01002l.jsp?jm_cd=A">출제 기준 ↗</a></div>
+<svg viewBox="0 0 1000 18" preserveAspectRatio="none" role="img" aria-label="실무이론 30%, 실무수행 70%"><rect width="300" height="18" fill="#ffb64f"/><rect x="300" width="700" height="18" fill="#166a61"/></svg>
+<div id="topics"><button aria-pressed="true">실무이론 30%</button><button aria-pressed="false">실무수행 70%</button></div>
+<p id="explain" aria-live="polite">회계 순환과 계정별 처리, 재무제표 작성을 다룹니다. 거래가 자산과 부채에 미치는 영향부터 살펴보세요.</p>
+</section>
+</main>
+<footer><span>RushLabs의 독립 학습 자료로 한국공인회계사회와 제휴 관계가 없습니다.</span><nav><a href="../support.html?app=kor-0330">고객 지원</a><a href="../privacy.html?app=kor-0330">개인정보 처리방침</a></nav></footer>
+<script>
+const day={"id":0,"name":"모래 문구","day":1,"start":[760000,920000,760000,890000],"slips":[{"code":4,"title":"입금 알림","text":"거래처가 외상매출금을 보통예금 계좌로 보내 왔다.","debit":"보통예금","credit":"외상매출금","amount":62000},{"code":5,"title":"지급 확인서","text":"외상으로 산 상품 대금을 현금으로 갚았다.","debit":"외상매입금","credit":"현금","amount":107000},{"code":8,"title":"매입 영수증","text":"매장에서 판매할 상품을 사면서 전액을 현금으로 지급했다.","debit":"상품","credit":"현금","amount":101000},{"code":18,"title":"주문 계약서","text":"다음 달 납품할 상품의 계약금을 현금으로 미리 받았다.","debit":"현금","credit":"선수금","amount":106000},{"code":7,"title":"매입 명세서","text":"재판매할 상품을 매입하고 대금은 다음 달에 주기로 했다.","debit":"상품","credit":"외상매입금","amount":41000},{"code":14,"title":"택배비 영수증","text":"판매한 상품의 배송비를 우리 회사가 현금으로 부담했다.","debit":"운반비","credit":"현금","amount":32000}]}
+const accounts=["현금","보통예금","외상매출금","외상매입금","상품","상품매출","임차료","운반비","급여","선수금","선급금","소모품비"]
+const $=id=>document.getElementById(id)
+const won=n=>n.toLocaleString('ko-KR')+'원'
+let index=0,answered=false
+function draw(){
+ const complete=index===day.slips.length,slip=day.slips[index]
+ $('step').textContent=complete?'마감 완료':(index+1)+' / '+day.slips.length
+ document.querySelector('.progress').innerHTML=day.slips.map((_,i)=>'<i class="'+(i<index?'done':i===index?'now':'')+'"></i>').join('')
+ $('ori').src=complete?'ori8.png':'ori3.png'
+ $('action').textContent=complete?'다시 풀기':'분개 확인'
+ $('message').textContent=''
+ document.querySelector('.fields').style.display=complete?'none':'grid'
+ if(complete){
+  const cash=day.start[0],delta=day.slips.reduce((n,s)=>n+(s.debit==='현금'?s.amount:0)-(s.credit==='현금'?s.amount:0),0)
+  $('heading').textContent='오늘의 현금 잔액'
+  $('story').textContent='시작 잔액 '+won(cash)+'에서 '+won(Math.abs(delta))+(delta<0?' 줄었어요.':' 늘었어요.')
+  $('type').textContent='마감 잔액'
+  $('amount').textContent=won(cash+delta)
+  return
+ }
+ $('heading').textContent=slip.title
+ $('story').textContent=slip.text
+ $('type').textContent='거래 금액'
+ $('amount').textContent=won(slip.amount)
+ for(const id of ['debit','credit']){
+  $(id).disabled=false
+  $(id).innerHTML='<option value="">계정 선택</option>'+accounts.map(x=>'<option>'+x+'</option>').join('')
+ }
+}
+$('practice').onsubmit=e=>{
+ e.preventDefault()
+ if(answered||index===day.slips.length){
+  index=(index+1)%(day.slips.length+1)
+  answered=false
+  draw()
+  return
+ }
+ const slip=day.slips[index]
+ const d=$('debit').value,c=$('credit').value
+ if(!d||!c){$('message').textContent='두 계정을 모두 선택하세요.';return}
+ if(d!==slip.debit||c!==slip.credit){
+  $('message').textContent=d!==slip.debit?'차변을 다시 확인해 보세요. '+slip.debit+' 계정에 기록할 거래예요.':'대변에 '+slip.credit+' 계정을 선택해 보세요.'
+  return
+ }
+ answered=true
+ $('debit').disabled=$('credit').disabled=true
+ $('ori').src='ori8.png'
+ $('message').textContent='정답! 차변 '+d+' · 대변 '+c+'에 각각 '+won(slip.amount)+'을 기록했어요.'
+ $('action').textContent=index===day.slips.length-1?'마감 잔액 확인':'다음 전표'
+}
+const theory=$('explain').textContent
+const topics=document.querySelectorAll('#topics button')
+topics.forEach((btn,i)=>btn.onclick=()=>{
+ topics.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ $('explain').textContent=i?'기초정보 관리, 거래 입력과 수정, 결산과 분석을 다룹니다. 전표를 입력한 뒤 현금 잔액이 맞는지 확인해 보세요.':theory
+})
+draw()
+</script></body></html>
