@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>열처리기능사 · 온도 곡선과 냉각 속력 판독 | RushLabs</title>
+<meta name="description" content="온도 곡선에서 유지 시간과 냉각 속력을 구하세요. 앱에서는 96개 기록을 오프라인으로 연습할 수 있습니다.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#062836"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>열처리기능사</h1><p class="lead">온도 곡선과 냉각 속력 판독</p><p class="summary">온도 곡선에서 유지 시간과 냉각 속력을 구하세요. 앱에서는 96개 기록을 오프라인으로 연습할 수 있습니다.</p>
+<a class="store" href="https://apps.apple.com/kr/app/id6810897135">App Store에서 보기<span aria-hidden="true">↗</span></a><small>오프라인 학습</small>
+</section><article data-answer="1">
+<div class="row">체험 문제<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">온도 기록</text><text id="reading" x="305" y="21" text-anchor="end">1 / 3</text>
+<g id="scene"><polyline points="22,90 98.4706,26 205.529,26 282,47.6949" stroke="#61f1e9" stroke-width="4" fill="none"/><text x="205.529" y="16">610℃</text><text x="278" y="38.6949">410℃</text><text x="22" y="110">0</text><text x="98.4706" y="110">10</text><text x="205.529" y="110">24</text><text x="282" y="110">34분</text></g></svg></div><label for="adjust">온도 기록</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="2" value="0" aria-valuetext="1 / 3" data-items="[[1, &quot;24분부터 34분까지 평균 냉각 속력은?&quot;, [&quot;5℃/분&quot;, &quot;20℃/분&quot;, &quot;40℃/분&quot;], &quot;(610 − 410) ÷ 10 = 20℃/분&quot;, 1, &quot;&lt;polyline points=\&quot;22,90 98.4706,26 205.529,26 282,47.6949\&quot; stroke=\&quot;#61f1e9\&quot; stroke-width=\&quot;4\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;205.529\&quot; y=\&quot;16\&quot;&gt;610℃&lt;/text&gt;&lt;text x=\&quot;278\&quot; y=\&quot;38.6949\&quot;&gt;410℃&lt;/text&gt;&lt;text x=\&quot;22\&quot; y=\&quot;110\&quot;&gt;0&lt;/text&gt;&lt;text x=\&quot;98.4706\&quot; y=\&quot;110\&quot;&gt;10&lt;/text&gt;&lt;text x=\&quot;205.529\&quot; y=\&quot;110\&quot;&gt;24&lt;/text&gt;&lt;text x=\&quot;282\&quot; y=\&quot;110\&quot;&gt;34분&lt;/text&gt;&quot;], [2, &quot;22분부터 30분까지 평균 냉각 속력은?&quot;, [&quot;15℃/분&quot;, &quot;35℃/분&quot;, &quot;5℃/분&quot;], &quot;(605 − 485) ÷ 8 = 15℃/분&quot;, 0, &quot;&lt;polyline points=\&quot;22,90 108.667,26 212.667,26 282,39.1282\&quot; stroke=\&quot;#61f1e9\&quot; stroke-width=\&quot;4\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;212.667\&quot; y=\&quot;16\&quot;&gt;605℃&lt;/text&gt;&lt;text x=\&quot;278\&quot; y=\&quot;30.1282\&quot;&gt;485℃&lt;/text&gt;&lt;text x=\&quot;22\&quot; y=\&quot;110\&quot;&gt;0&lt;/text&gt;&lt;text x=\&quot;108.667\&quot; y=\&quot;110\&quot;&gt;10&lt;/text&gt;&lt;text x=\&quot;212.667\&quot; y=\&quot;110\&quot;&gt;22&lt;/text&gt;&lt;text x=\&quot;282\&quot; y=\&quot;110\&quot;&gt;30분&lt;/text&gt;&quot;], [3, &quot;18분부터 26분까지 평균 냉각 속력은?&quot;, [&quot;40℃/분&quot;, &quot;25℃/분&quot;, &quot;20℃/분&quot;], &quot;(635 − 475) ÷ 8 = 20℃/분&quot;, 2, &quot;&lt;polyline points=\&quot;22,90 122,26 202,26 282,42.6504\&quot; stroke=\&quot;#61f1e9\&quot; stroke-width=\&quot;4\&quot; fill=\&quot;none\&quot;/&gt;&lt;text x=\&quot;202\&quot; y=\&quot;16\&quot;&gt;635℃&lt;/text&gt;&lt;text x=\&quot;278\&quot; y=\&quot;33.6504\&quot;&gt;475℃&lt;/text&gt;&lt;text x=\&quot;22\&quot; y=\&quot;110\&quot;&gt;0&lt;/text&gt;&lt;text x=\&quot;122\&quot; y=\&quot;110\&quot;&gt;10&lt;/text&gt;&lt;text x=\&quot;202\&quot; y=\&quot;110\&quot;&gt;18&lt;/text&gt;&lt;text x=\&quot;282\&quot; y=\&quot;110\&quot;&gt;26분&lt;/text&gt;&quot;]]" data-unit=" / 3"><p id="setup">24분부터 34분까지 평균 냉각 속력은?</p>
+<h2 id="question">평탄부 끝에서 마지막 점까지 내려간 온도를 냉각 시간으로 나누세요.</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>5℃/분</button><button type="button" aria-pressed="false"><b>B</b>20℃/분</button><button type="button" aria-pressed="false"><b>C</b>40℃/분</button></div>
+<p id="result" role="status" data-retry="다시 풀어 보세요" data-success="정답입니다" data-why="(610 − 410) ÷ 10 = 20℃/분"></p>
+<button type="button" id="reset">처음부터</button></article></main>
+<footer><p>한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다.</p><nav><a href="../support.html?app=hrdk-0462">고객 지원</a><a href="../privacy.html?app=hrdk-0462">개인정보 보호</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
