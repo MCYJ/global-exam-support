@@ -133,3 +133,7 @@ Added 33 localized exercises for 18 apps, with diagrams, offline study details, 
 ## 2026-12-29 · Korean accounting exercises
 
 Added slider exercises for KOR-0326, KOR-0331 and KOR-0339 from their first practice records. Safari verified each exercise at five widths, including all 23 slider positions across the three pages. Existing KOR-0326 support route preserved.
+
+## 2026-12-29 · VocaFoFo vocabulary previews
+
+Added 51 app-specific, prerelease vocabulary pages with English and Korean practice, support and privacy. The existing TOEFL site is unchanged. Checked 153 HTML pages in both languages at narrow widths. No store approval or release is implied.
