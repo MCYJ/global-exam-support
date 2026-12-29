@@ -53,6 +53,10 @@ article h2{font-size:21px;letter-spacing:-.02em;margin-bottom:8px}
 article section{border-top:1px solid #d9dfe6;margin-top:22px;padding-top:22px}
 article p{color:#35445c;margin-bottom:12px}
 article>p{margin-top:20px}
+#subscription{max-width:810px;margin:24px auto;padding:20px;background:#fff;border:1px solid var(--tint);border-radius:20px}
+#subscription h2{font-size:19px}
+#subscription p{margin:8px 0;color:#35445c;font-size:16px}
+#subscription nav{margin-top:12px}
 @media(max-width:740px){
  header{padding:14px 0}.hero{display:block;padding:10px 0}
  .intro{padding-right:88px;margin-bottom:22px}

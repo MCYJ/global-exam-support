@@ -137,3 +137,7 @@ Added slider exercises for KOR-0326, KOR-0331 and KOR-0339 from their first prac
 ## 2026-12-29 · VocaFoFo vocabulary previews
 
 Added 51 app-specific, prerelease vocabulary pages with English and Korean practice, support and privacy. The existing TOEFL site is unchanged. Checked 153 HTML pages in both languages at narrow widths. No store approval or release is implied.
+
+## 2026-12-29 · VocaFoFo iOS subscription disclosures
+
+Updated the same 51 non-TOEFL previews. The iOS PRO panel explains free study, printing and PDF export, monthly and annual renewal and cancellation in 50 App Store locales. Prices come from the App Store. The support and privacy pages explain Apple billing and the ad-free iOS model. Local checks covered 357 generated files and 57 locale selection cases. No quiz data, mascots, screenshots or TOEFL pages changed. App release is separate.
