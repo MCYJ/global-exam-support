@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAL L3 Production Arts · Time stage lighting fades | RushLabs</title>
+<meta name="description" content="Two stage lights change together. Where should each fader sit halfway through the cue?">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#161327"><header><strong>RushLabs</strong><nav><a href="index.html" hreflang="en-US" lang="en-US" aria-current="page">English</a><a href="cy.html" hreflang="cy" lang="cy">Cymraeg</a></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>UAL L3 Production Arts</h1><p class="lead">Time stage lighting fades</p><p class="summary">Two stage lights change together. Where should each fader sit halfway through the cue?</p>
+<a class="store" href="https://apps.apple.com/us/app/id6806777914">On the App Store<span aria-hidden="true">↗</span></a><small>Study offline</small>
+</section><article data-answer="1">
+<div class="row">Practice question<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">Cue</text><text id="reading" x="305" y="21" text-anchor="end">1 / 3</text>
+<g id="scene"><path d="M20 12L110 90H8Z" fill="#c42d76"/><path d="M300 12L220 90H312Z" fill="#2a73aa"/><text x="160" y="25">4 s</text><text x="160" y="54">A 20% → 100%</text><text x="160" y="82">B 80% → 20%</text></g></svg></div><label for="adjust">Cue</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="2" value="0" aria-valuetext="1 / 3" data-items="[[1, &quot;Set the lights at 2 s.&quot;, [&quot;A 20% · B 80%&quot;, &quot;A 60% · B 50%&quot;, &quot;A 100% · B 20%&quot;], &quot;2/4 → A 60% · B 50%&quot;, 1, &quot;&lt;path d=\&quot;M20 12L110 90H8Z\&quot; fill=\&quot;#c42d76\&quot;/&gt;&lt;path d=\&quot;M300 12L220 90H312Z\&quot; fill=\&quot;#2a73aa\&quot;/&gt;&lt;text x=\&quot;160\&quot; y=\&quot;25\&quot;&gt;4 s&lt;/text&gt;&lt;text x=\&quot;160\&quot; y=\&quot;54\&quot;&gt;A 20% → 100%&lt;/text&gt;&lt;text x=\&quot;160\&quot; y=\&quot;82\&quot;&gt;B 80% → 20%&lt;/text&gt;&quot;], [2, &quot;Set the lights at 4 s.&quot;, [&quot;A 35% · B 85%&quot;, &quot;A 65% · B 65%&quot;, &quot;A 20% · B 95%&quot;], &quot;4/6 → A 35% · B 85%&quot;, 0, &quot;&lt;path d=\&quot;M20 12L110 90H8Z\&quot; fill=\&quot;#c42d76\&quot;/&gt;&lt;path d=\&quot;M300 12L220 90H312Z\&quot; fill=\&quot;#2a73aa\&quot;/&gt;&lt;text x=\&quot;160\&quot; y=\&quot;25\&quot;&gt;6 s&lt;/text&gt;&lt;text x=\&quot;160\&quot; y=\&quot;54\&quot;&gt;A 65% → 20%&lt;/text&gt;&lt;text x=\&quot;160\&quot; y=\&quot;82\&quot;&gt;B 65% → 95%&lt;/text&gt;&quot;], [3, &quot;Set the lights at 2 s.&quot;, [&quot;A 25% · B 45%&quot;, &quot;A 45% · B 25%&quot;, &quot;A 35% · B 35%&quot;], &quot;2/4 → A 35% · B 35%&quot;, 2, &quot;&lt;path d=\&quot;M20 12L110 90H8Z\&quot; fill=\&quot;#c42d76\&quot;/&gt;&lt;path d=\&quot;M300 12L220 90H312Z\&quot; fill=\&quot;#2a73aa\&quot;/&gt;&lt;text x=\&quot;160\&quot; y=\&quot;25\&quot;&gt;4 s&lt;/text&gt;&lt;text x=\&quot;160\&quot; y=\&quot;54\&quot;&gt;A 25% → 45%&lt;/text&gt;&lt;text x=\&quot;160\&quot; y=\&quot;82\&quot;&gt;B 45% → 25%&lt;/text&gt;&quot;]]" data-unit=" / 3"><p id="setup">Set the lights at 2 s.</p>
+<h2 id="question">Read both channels during a linear fade.</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>A 20% · B 80%</button><button type="button" aria-pressed="false"><b>B</b>A 60% · B 50%</button><button type="button" aria-pressed="false"><b>C</b>A 100% · B 20%</button></div>
+<p id="result" role="status" data-retry="Try again" data-success="Correct" data-why="2/4 → A 60% · B 50%"></p>
+<button type="button" id="reset">Reset</button></article></main>
+<footer><p>Independent practice. Not affiliated with UAL.</p><nav><a href="../support.html?app=glb-1133">Support</a><a href="../privacy.html?app=glb-1133">Privacy</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
