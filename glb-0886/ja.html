@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WSET レベル1 ワイン対策 · ブドウ品種とワインの分類カード | RushLabs</title>
+<meta name="description" content="白ブドウ品種を表すカードはどれでしょう。4つの名前から該当するものを選び、ブドウ品種と非発泡性、発泡性、酒精強化ワインの例を区別しましょう。">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+<style>
+body{--tone:#722347;background:#fcf6ef;color:#36152b}
+header select{min-height:44px;font:inherit;padding:6px 12px;border:1px solid #c398a6;border-radius:12px;background:#fff;color:var(--tone)}
+:lang(ko){word-break:keep-all}
+h1{font-family:Georgia,serif;font-size:clamp(2rem,4vw,3.7rem);letter-spacing:-.025em}
+.visual{background:linear-gradient(115deg,#391631,#80244b);padding:8px 16px;display:flex;align-items:center;gap:10px}
+.visual svg{width:30%;max-width:116px;margin:0;flex:none}
+.visual h2{overflow-wrap:anywhere}
+#choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+#choices button{display:grid;margin:0;gap:6px;align-content:start;overflow-wrap:anywhere;min-height:104px}
+#choices b{width:32px}
+#choices [aria-pressed=true] b,#act{color:white;background:var(--tone)}
+#choices [data-match=true]{border:2px solid #347451;background:#edf8ed}
+#choices [data-match=false][aria-pressed=true]{background:#ffede3;border:2px solid #aa4522}
+#choices small{margin:0;font-weight:500}
+#act{justify-content:center;border:none}
+#act:disabled{background:#e4d7dc;color:#684456;cursor:default}
+#result{color:var(--tone)}
+#track{display:flex;gap:4px;margin:10px 0}
+#track i{height:6px;border-radius:6px;flex:1;background:#e8dfe0}
+#track .done{background:#347451}
+#track .now{background:#a43566}
+@media(max-width:360px){#choices{grid-template-columns:1fr}#choices button{min-height:48px;display:flex;flex-wrap:wrap}}
+</style></head>
+<body><header><strong>RushLabs</strong><select aria-label="言語" onchange="location.href=this.value"><option value="index.html" lang="en-US">English</option><option value="zh-Hant.html" lang="zh-Hant">繁體中文</option><option value="nl-NL.html" lang="nl-NL">Nederlands</option><option value="fr-FR.html" lang="fr-FR">Français</option><option value="de-DE.html" lang="de-DE">Deutsch</option><option value="el.html" lang="el">Ελληνικά</option><option value="it.html" lang="it">Italiano</option><option value="ja.html" lang="ja" selected>日本語</option><option value="ko.html" lang="ko">한국어</option><option value="pt-PT.html" lang="pt-PT">Português</option><option value="es-ES.html" lang="es-ES">Español</option><option value="tr.html" lang="tr">Türkçe</option><option value="ru.html" lang="ru">Русский</option><option value="zh-Hans.html" lang="zh-Hans">简体中文</option></select></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>WSET レベル1 ワイン対策</h1><p class="lead">ブドウ品種とワインの分類カード</p><p class="summary">白ブドウ品種を表すカードはどれでしょう。4つの名前から該当するものを選び、ブドウ品種と非発泡性、発泡性、酒精強化ワインの例を区別しましょう。</p>
+<a class="store" href="https://apps.apple.com/app/id6806754110">App Storeで見る <span aria-hidden="true">↗</span></a>
+<small>オフライン学習</small></section>
+<article data-answer="5"><div class="row">練習問題 <span id="count"></span><img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div id="track" aria-hidden="true"></div>
+<div class="visual"><svg viewBox="0 0 110 110" aria-hidden="true">
+<path d="M53 42Q50 8 84 10Q81 37 53 42M52 36Q26 40 18 15Q44 9 52 36" fill="#aed2a3"/>
+<path d="M53 40Q52 20 63 10" fill="none" stroke="#fff4ce" stroke-width="4"/>
+<g id="grapes" stroke="#54213d" stroke-width="3" fill="#ffdb95">
+<circle cx="34" cy="48" r="15"/><circle cx="76" cy="48" r="15"/><circle cx="54" cy="85" r="15"/>
+<circle cx="42" cy="68" r="15"/><circle cx="66" cy="68" r="15"/><circle cx="55" cy="46" r="15"/></g></svg>
+<h2 id="question"></h2></div><p>該当するカードをすべて選択</p>
+<div role="group" aria-labelledby="question" id="choices"><button aria-pressed="false"><b>A</b><span>Riesling</span></button><button aria-pressed="false"><b>B</b><span>Pinot Noir</span></button><button aria-pressed="false"><b>C</b><span>Chardonnay</span></button><button aria-pressed="false"><b>D</b><span>Merlot</span></button></div>
+<p id="result" role="status"></p><button id="act"></button><button id="reset">最初から</button></article></main>
+<footer><p>WSETとは無関係で、公式問題は含みません。</p><nav><a href="../support.html?app=glb-0886">サポート</a><a href="../privacy.html?app=glb-0886">プライバシー</a></nav></footer>
+<script>
+const {rows,w}={"rows":[{"group":0,"cards":[{"label":"Riesling","group":0},{"label":"Pinot Noir","group":1},{"label":"Chardonnay","group":0},{"label":"Merlot","group":1}],"answer":5},{"group":3,"cards":[{"label":"Syrah / Shiraz","group":1},{"label":"Champagne","group":5},{"label":"Côtes du Rhône rouge","group":3},{"label":"Sauternes","group":2}],"answer":4},{"group":6,"cards":[{"label":"Bourgogne blanc","group":2},{"label":"Châteauneuf-du-Pape rouge","group":3},{"label":"Sherry","group":6},{"label":"Cava","group":5}],"answer":4},{"group":2,"cards":[{"label":"Beaujolais","group":3},{"label":"Chablis","group":2},{"label":"Prosecco","group":5},{"label":"White Zinfandel","group":4}],"answer":2},{"group":5,"cards":[{"label":"Sancerre blanc","group":2},{"label":"Bordeaux rouge","group":3},{"label":"Pinot Grigio","group":0},{"label":"Cava","group":5}],"answer":8},{"group":1,"cards":[{"label":"Sauvignon Blanc","group":0},{"label":"Cabernet Sauvignon","group":1},{"label":"Rioja tinto","group":3},{"label":"Port","group":6}],"answer":2},{"group":4,"cards":[{"label":"White Zinfandel","group":4},{"label":"Bourgogne rouge","group":3},{"label":"Chianti","group":3},{"label":"Champagne","group":5}],"answer":1}],"w":["白ブドウ品種","黒ブドウ品種","非発泡性の白ワイン","非発泡性の赤ワイン","非発泡性のロゼワイン","スパークリングワイン","酒精強化ワイン","該当するカードをすべて選択","答え合わせ","もう一度","次のセット","間違いを復習","最初から","全問正解","分類を比較","言語","ワイン用語"]}
+const el=id=>document.getElementById(id), buttons=[...el('choices').children]
+let n=0,mask=0,checked=false
+function draw(){
+ const {cards,group,answer}=rows[n],win=checked&&answer===mask,last=n===rows.length-1
+ el('question').textContent=w[group]
+ el('count').textContent=(n+1)+' / '+rows.length
+ el('track').replaceChildren(...rows.map((_,i)=>{
+  const part=document.createElement('i')
+  part.className=i<n||i===n&&win?'done':i===n?'now':''
+  return part
+ }))
+ buttons.forEach((b,i)=>{
+  const selected=!!(mask&(1<<i)),match=cards[i].group===group
+  b.setAttribute('aria-pressed',selected)
+  b.disabled=checked
+  b.querySelector('span').textContent=cards[i].label
+  b.querySelector('small')?.remove()
+  if(checked){
+   b.dataset.match=match
+   const note=document.createElement('small')
+   note.textContent=(match?'✓ ':'')+w[cards[i].group]
+   b.append(note)
+  }else delete b.dataset.match
+ })
+ el('ori').src='../study-preview/ori'+(win?'8':'3')+'.png'
+ el('result').textContent=checked?w[win?13:14]:''
+ el('act').textContent=w[!checked?8:!win?9:last?12:10]
+ el('act').disabled=!mask
+}
+function openRound(index){
+ n=index;checked=false;mask=0;draw();buttons[0].focus()
+}
+buttons.forEach((b,i)=>b.onclick=()=>{if(!checked){mask^=1<<i;draw()}})
+el('act').onclick=()=>{
+ if(!checked){checked=true;draw()}
+ else openRound(mask===rows[n].answer?(n+1)%rows.length:n)
+}
+el('reset').onclick=()=>openRound(0)
+draw()
+</script></body></html>
