@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>350-501 SPCOR Prep · Compare BGP paths in order | RushLabs</title>
+<meta name="description" content="Compare 64 BGP route pairs offline. Pick the first deciding attribute and the winning path.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#0b1430"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>350-501 SPCOR Prep</h1><p class="lead">Compare BGP paths in order</p><p class="summary">Compare 64 BGP route pairs offline. Pick the first deciding attribute and the winning path.</p>
+<a class="store" href="https://apps.apple.com/us/app/id6850517444">On the App Store<span aria-hidden="true">↗</span></a><small>Study offline</small>
+</section><article data-answer="1">
+<div class="row">Practice question<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">Pair</text><text id="reading" x="305" y="21" text-anchor="end">1 / 3</text>
+<g id="scene"><text x="155" y="20">Weight</text><text x="254" y="20">Local pref.</text><rect x="16" y="31" width="288" height="32" rx="7" fill="#2848bc"/><text x="63" y="52">Path A</text><text x="155" y="52">200</text><text x="254" y="52">100</text><rect x="16" y="71" width="288" height="32" rx="7" fill="#2848bc"/><text x="63" y="92">Path B</text><text x="155" y="92">100</text><text x="254" y="92">180</text></g></svg></div><label for="adjust">Pair</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="2" value="0" aria-valuetext="1 / 3" data-items="[[1, &quot;Which path wins?&quot;, [&quot;Path B&quot;, &quot;Path A&quot;, &quot;Still tied&quot;], &quot;Higher weight wins. 200 &gt; 100.&quot;, 1, &quot;&lt;text x=\&quot;155\&quot; y=\&quot;20\&quot;&gt;Weight&lt;/text&gt;&lt;text x=\&quot;254\&quot; y=\&quot;20\&quot;&gt;Local pref.&lt;/text&gt;&lt;rect x=\&quot;16\&quot; y=\&quot;31\&quot; width=\&quot;288\&quot; height=\&quot;32\&quot; rx=\&quot;7\&quot; fill=\&quot;#2848bc\&quot;/&gt;&lt;text x=\&quot;63\&quot; y=\&quot;52\&quot;&gt;Path A&lt;/text&gt;&lt;text x=\&quot;155\&quot; y=\&quot;52\&quot;&gt;200&lt;/text&gt;&lt;text x=\&quot;254\&quot; y=\&quot;52\&quot;&gt;100&lt;/text&gt;&lt;rect x=\&quot;16\&quot; y=\&quot;71\&quot; width=\&quot;288\&quot; height=\&quot;32\&quot; rx=\&quot;7\&quot; fill=\&quot;#2848bc\&quot;/&gt;&lt;text x=\&quot;63\&quot; y=\&quot;92\&quot;&gt;Path B&lt;/text&gt;&lt;text x=\&quot;155\&quot; y=\&quot;92\&quot;&gt;100&lt;/text&gt;&lt;text x=\&quot;254\&quot; y=\&quot;92\&quot;&gt;180&lt;/text&gt;&quot;], [2, &quot;Which path wins?&quot;, [&quot;Path A&quot;, &quot;Path B&quot;, &quot;Still tied&quot;], &quot;Higher weight wins. 300 &gt; 250.&quot;, 0, &quot;&lt;text x=\&quot;155\&quot; y=\&quot;20\&quot;&gt;Weight&lt;/text&gt;&lt;text x=\&quot;254\&quot; y=\&quot;20\&quot;&gt;Local pref.&lt;/text&gt;&lt;rect x=\&quot;16\&quot; y=\&quot;31\&quot; width=\&quot;288\&quot; height=\&quot;32\&quot; rx=\&quot;7\&quot; fill=\&quot;#2848bc\&quot;/&gt;&lt;text x=\&quot;63\&quot; y=\&quot;52\&quot;&gt;Path A&lt;/text&gt;&lt;text x=\&quot;155\&quot; y=\&quot;52\&quot;&gt;300&lt;/text&gt;&lt;text x=\&quot;254\&quot; y=\&quot;52\&quot;&gt;140&lt;/text&gt;&lt;rect x=\&quot;16\&quot; y=\&quot;71\&quot; width=\&quot;288\&quot; height=\&quot;32\&quot; rx=\&quot;7\&quot; fill=\&quot;#2848bc\&quot;/&gt;&lt;text x=\&quot;63\&quot; y=\&quot;92\&quot;&gt;Path B&lt;/text&gt;&lt;text x=\&quot;155\&quot; y=\&quot;92\&quot;&gt;250&lt;/text&gt;&lt;text x=\&quot;254\&quot; y=\&quot;92\&quot;&gt;110&lt;/text&gt;&quot;], [3, &quot;Which path wins?&quot;, [&quot;Path A&quot;, &quot;Still tied&quot;, &quot;Path B&quot;], &quot;Weights tie. Higher local preference wins. 160 &gt; 130.&quot;, 2, &quot;&lt;text x=\&quot;155\&quot; y=\&quot;20\&quot;&gt;Weight&lt;/text&gt;&lt;text x=\&quot;254\&quot; y=\&quot;20\&quot;&gt;Local pref.&lt;/text&gt;&lt;rect x=\&quot;16\&quot; y=\&quot;31\&quot; width=\&quot;288\&quot; height=\&quot;32\&quot; rx=\&quot;7\&quot; fill=\&quot;#2848bc\&quot;/&gt;&lt;text x=\&quot;63\&quot; y=\&quot;52\&quot;&gt;Path A&lt;/text&gt;&lt;text x=\&quot;155\&quot; y=\&quot;52\&quot;&gt;75&lt;/text&gt;&lt;text x=\&quot;254\&quot; y=\&quot;52\&quot;&gt;130&lt;/text&gt;&lt;rect x=\&quot;16\&quot; y=\&quot;71\&quot; width=\&quot;288\&quot; height=\&quot;32\&quot; rx=\&quot;7\&quot; fill=\&quot;#2848bc\&quot;/&gt;&lt;text x=\&quot;63\&quot; y=\&quot;92\&quot;&gt;Path B&lt;/text&gt;&lt;text x=\&quot;155\&quot; y=\&quot;92\&quot;&gt;75&lt;/text&gt;&lt;text x=\&quot;254\&quot; y=\&quot;92\&quot;&gt;160&lt;/text&gt;&quot;]]" data-unit=" / 3"><p id="setup">Which path wins?</p>
+<h2 id="question">Compare weight first, then local preference.</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>Path B</button><button type="button" aria-pressed="false"><b>B</b>Path A</button><button type="button" aria-pressed="false"><b>C</b>Still tied</button></div>
+<p id="result" role="status" data-retry="Try again" data-success="Correct" data-why="Higher weight wins. 200 &gt; 100."></p>
+<button type="button" id="reset">Reset</button></article></main>
+<footer><p>Independent practice. Not affiliated with Cisco.</p><nav><a href="../support.html?app=glb-2807">Support</a><a href="../privacy.html?app=glb-2807">Privacy</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
