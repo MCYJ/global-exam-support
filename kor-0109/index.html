@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>토목기사 수준측량 · 표척 눈금으로 기계고와 표고 계산 | RushLabs</title>
+<meta name="description" content="후시와 전시로 다음 점의 표고를 계산하세요. 앱에서 90개 노선을 오프라인으로 측량할 수 있어요.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#0a302b"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>토목기사 수준측량</h1><p class="lead">표척 눈금으로 기계고와 표고 계산</p><p class="summary">후시와 전시로 다음 점의 표고를 계산하세요. 앱에서 90개 노선을 오프라인으로 측량할 수 있어요.</p>
+<a class="store" href="https://apps.apple.com/kr/app/id6810933303">App Store에서 보기<span aria-hidden="true">↗</span></a><small>오프라인 학습</small>
+</section><article data-answer="1">
+<div class="row">체험 문제<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">노선</text><text id="reading" x="305" y="21" text-anchor="end">1 / 3</text>
+<g id="scene"><path d="M12 18H308" stroke="#cefd72" stroke-width="2"/><rect x="74" y="18" width="12" height="50.75" fill="#cefd72"/><text x="80" y="105">후시 1.45 m</text><rect x="234" y="18" width="12" height="36.75" fill="#ffb675"/><text x="240" y="105">전시 1.05 m</text></g></svg></div><label for="adjust">노선</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="2" value="0" aria-valuetext="1 / 3" data-items="[[1, &quot;출발 표고가 100.00 m일 때 다음 점의 표고는?&quot;, [&quot;99.60 m&quot;, &quot;100.40 m&quot;, &quot;101.45 m&quot;], &quot;100.00 m + 1.45 m − 1.05 m = 100.40 m&quot;, 1, &quot;&lt;path d=\&quot;M12 18H308\&quot; stroke=\&quot;#cefd72\&quot; stroke-width=\&quot;2\&quot;/&gt;&lt;rect x=\&quot;74\&quot; y=\&quot;18\&quot; width=\&quot;12\&quot; height=\&quot;50.75\&quot; fill=\&quot;#cefd72\&quot;/&gt;&lt;text x=\&quot;80\&quot; y=\&quot;105\&quot;&gt;후시 1.45 m&lt;/text&gt;&lt;rect x=\&quot;234\&quot; y=\&quot;18\&quot; width=\&quot;12\&quot; height=\&quot;36.75\&quot; fill=\&quot;#ffb675\&quot;/&gt;&lt;text x=\&quot;240\&quot; y=\&quot;105\&quot;&gt;전시 1.05 m&lt;/text&gt;&quot;], [2, &quot;출발 표고가 101.61 m일 때 다음 점의 표고는?&quot;, [&quot;101.02 m&quot;, &quot;102.20 m&quot;, &quot;102.59 m&quot;], &quot;101.61 m + 0.98 m − 1.57 m = 101.02 m&quot;, 0, &quot;&lt;path d=\&quot;M12 18H308\&quot; stroke=\&quot;#cefd72\&quot; stroke-width=\&quot;2\&quot;/&gt;&lt;rect x=\&quot;74\&quot; y=\&quot;18\&quot; width=\&quot;12\&quot; height=\&quot;34.3\&quot; fill=\&quot;#cefd72\&quot;/&gt;&lt;text x=\&quot;80\&quot; y=\&quot;105\&quot;&gt;후시 0.98 m&lt;/text&gt;&lt;rect x=\&quot;234\&quot; y=\&quot;18\&quot; width=\&quot;12\&quot; height=\&quot;54.949999999999996\&quot; fill=\&quot;#ffb675\&quot;/&gt;&lt;text x=\&quot;240\&quot; y=\&quot;105\&quot;&gt;전시 1.57 m&lt;/text&gt;&quot;], [3, &quot;출발 표고가 157.47 m일 때 다음 점의 표고는?&quot;, [&quot;156.65 m&quot;, &quot;159.27 m&quot;, &quot;158.29 m&quot;], &quot;157.47 m + 1.80 m − 0.98 m = 158.29 m&quot;, 2, &quot;&lt;path d=\&quot;M12 18H308\&quot; stroke=\&quot;#cefd72\&quot; stroke-width=\&quot;2\&quot;/&gt;&lt;rect x=\&quot;74\&quot; y=\&quot;18\&quot; width=\&quot;12\&quot; height=\&quot;62.99999999999999\&quot; fill=\&quot;#cefd72\&quot;/&gt;&lt;text x=\&quot;80\&quot; y=\&quot;105\&quot;&gt;후시 1.80 m&lt;/text&gt;&lt;rect x=\&quot;234\&quot; y=\&quot;18\&quot; width=\&quot;12\&quot; height=\&quot;34.3\&quot; fill=\&quot;#ffb675\&quot;/&gt;&lt;text x=\&quot;240\&quot; y=\&quot;105\&quot;&gt;전시 0.98 m&lt;/text&gt;&quot;]]" data-unit=" / 3"><p id="setup">출발 표고가 100.00 m일 때 다음 점의 표고는?</p>
+<h2 id="question">기계고는 출발 표고에 후시를 더한 값입니다. 여기에서 전시를 빼세요.</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>99.60 m</button><button type="button" aria-pressed="false"><b>B</b>100.40 m</button><button type="button" aria-pressed="false"><b>C</b>101.45 m</button></div>
+<p id="result" role="status" data-retry="다시 풀어 보세요" data-success="정답입니다" data-why="100.00 m + 1.45 m − 1.05 m = 100.40 m"></p>
+<button type="button" id="reset">처음부터</button></article></main>
+<footer><p>오프라인에서 연습하고 최근 7일의 학습량과 단원별 오답을 확인하세요.
+한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다.</p><nav><a href="../support.html?app=kor-0109">고객 지원</a><a href="../privacy.html?app=kor-0109">개인정보 보호</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>건설안전기사 · 결함수 분석과 최소 컷셋 찾기 | RushLabs</title>
+<meta name="description" content="결함수의 게이트를 읽고 최소 컷셋을 찾으세요. 앱에서 결함수 44개를 오프라인으로 탐색할 수 있어요.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#17122c"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>건설안전기사</h1><p class="lead">결함수 분석과 최소 컷셋 찾기</p><p class="summary">결함수의 게이트를 읽고 최소 컷셋을 찾으세요. 앱에서 결함수 44개를 오프라인으로 탐색할 수 있어요.</p>
+<a class="store" href="https://apps.apple.com/kr/app/id6810729995">App Store에서 보기<span aria-hidden="true">↗</span></a><small>오프라인 학습</small>
+</section><article data-answer="1">
+<div class="row">체험 문제<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">결함수</text><text id="reading" x="305" y="21" text-anchor="end">1 / 3</text>
+<g id="scene"><path d="M72 97V56H176V97" fill="none" stroke="#87ffd0" stroke-width="3"/><rect x="43" y="82" width="58" height="30" rx="10" fill="#574388"/><text x="72" y="102">A</text><rect x="147" y="82" width="58" height="30" rx="10" fill="#574388"/><text x="176" y="102">B</text><rect x="95" y="41" width="58" height="30" rx="10" fill="#574388"/><text x="124" y="61">AND</text></g></svg></div><label for="adjust">결함수</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="2" value="0" aria-valuetext="1 / 3" data-items="[[1, &quot;최소 컷셋을 모두 나열한 것은?&quot;, [&quot;A 또는 B&quot;, &quot;A + B&quot;, &quot;A + B 또는 C&quot;], &quot;AND는 A와 B가 함께 있어야 켜집니다.&quot;, 1, &quot;&lt;path d=\&quot;M72 97V56H176V97\&quot; fill=\&quot;none\&quot; stroke=\&quot;#87ffd0\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;rect x=\&quot;43\&quot; y=\&quot;82\&quot; width=\&quot;58\&quot; height=\&quot;30\&quot; rx=\&quot;10\&quot; fill=\&quot;#574388\&quot;/&gt;&lt;text x=\&quot;72\&quot; y=\&quot;102\&quot;&gt;A&lt;/text&gt;&lt;rect x=\&quot;147\&quot; y=\&quot;82\&quot; width=\&quot;58\&quot; height=\&quot;30\&quot; rx=\&quot;10\&quot; fill=\&quot;#574388\&quot;/&gt;&lt;text x=\&quot;176\&quot; y=\&quot;102\&quot;&gt;B&lt;/text&gt;&lt;rect x=\&quot;95\&quot; y=\&quot;41\&quot; width=\&quot;58\&quot; height=\&quot;30\&quot; rx=\&quot;10\&quot; fill=\&quot;#574388\&quot;/&gt;&lt;text x=\&quot;124\&quot; y=\&quot;61\&quot;&gt;AND&lt;/text&gt;&quot;], [2, &quot;최소 컷셋을 모두 나열한 것은?&quot;, [&quot;A 또는 B&quot;, &quot;A + B&quot;, &quot;A + B 또는 C&quot;], &quot;OR는 A와 B 중 하나만 켜도 작동합니다.&quot;, 0, &quot;&lt;path d=\&quot;M72 97V56H176V97\&quot; fill=\&quot;none\&quot; stroke=\&quot;#87ffd0\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;rect x=\&quot;43\&quot; y=\&quot;82\&quot; width=\&quot;58\&quot; height=\&quot;30\&quot; rx=\&quot;10\&quot; fill=\&quot;#574388\&quot;/&gt;&lt;text x=\&quot;72\&quot; y=\&quot;102\&quot;&gt;A&lt;/text&gt;&lt;rect x=\&quot;147\&quot; y=\&quot;82\&quot; width=\&quot;58\&quot; height=\&quot;30\&quot; rx=\&quot;10\&quot; fill=\&quot;#574388\&quot;/&gt;&lt;text x=\&quot;176\&quot; y=\&quot;102\&quot;&gt;B&lt;/text&gt;&lt;rect x=\&quot;95\&quot; y=\&quot;41\&quot; width=\&quot;58\&quot; height=\&quot;30\&quot; rx=\&quot;10\&quot; fill=\&quot;#574388\&quot;/&gt;&lt;text x=\&quot;124\&quot; y=\&quot;61\&quot;&gt;OR&lt;/text&gt;&quot;], [3, &quot;최소 컷셋을 모두 나열한 것은?&quot;, [&quot;A + B&quot;, &quot;A 또는 B&quot;, &quot;A + B 또는 C&quot;], &quot;A와 B를 함께 켜거나 C만 켜면 됩니다.&quot;, 2, &quot;&lt;path d=\&quot;M72 97V56H176V97M124 56V17H250V56\&quot; fill=\&quot;none\&quot; stroke=\&quot;#87ffd0\&quot; stroke-width=\&quot;3\&quot;/&gt;&lt;rect x=\&quot;43\&quot; y=\&quot;82\&quot; width=\&quot;58\&quot; height=\&quot;30\&quot; rx=\&quot;10\&quot; fill=\&quot;#574388\&quot;/&gt;&lt;text x=\&quot;72\&quot; y=\&quot;102\&quot;&gt;A&lt;/text&gt;&lt;rect x=\&quot;147\&quot; y=\&quot;82\&quot; width=\&quot;58\&quot; height=\&quot;30\&quot; rx=\&quot;10\&quot; fill=\&quot;#574388\&quot;/&gt;&lt;text x=\&quot;176\&quot; y=\&quot;102\&quot;&gt;B&lt;/text&gt;&lt;rect x=\&quot;95\&quot; y=\&quot;41\&quot; width=\&quot;58\&quot; height=\&quot;30\&quot; rx=\&quot;10\&quot; fill=\&quot;#574388\&quot;/&gt;&lt;text x=\&quot;124\&quot; y=\&quot;61\&quot;&gt;AND&lt;/text&gt;&lt;rect x=\&quot;221\&quot; y=\&quot;41\&quot; width=\&quot;58\&quot; height=\&quot;30\&quot; rx=\&quot;10\&quot; fill=\&quot;#574388\&quot;/&gt;&lt;text x=\&quot;250\&quot; y=\&quot;61\&quot;&gt;C&lt;/text&gt;&lt;rect x=\&quot;158\&quot; y=\&quot;2\&quot; width=\&quot;58\&quot; height=\&quot;30\&quot; rx=\&quot;10\&quot; fill=\&quot;#574388\&quot;/&gt;&lt;text x=\&quot;187\&quot; y=\&quot;22\&quot;&gt;OR&lt;/text&gt;&quot;]]" data-unit=" / 3"><p id="setup">최소 컷셋을 모두 나열한 것은?</p>
+<h2 id="question">+는 두 사건이 함께 발생한다는 뜻입니다.</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>A 또는 B</button><button type="button" aria-pressed="false"><b>B</b>A + B</button><button type="button" aria-pressed="false"><b>C</b>A + B 또는 C</button></div>
+<p id="result" role="status" data-retry="다시 풀어 보세요" data-success="정답입니다" data-why="AND는 A와 B가 함께 있어야 켜집니다."></p>
+<button type="button" id="reset">처음부터</button></article></main>
+<footer><p>오프라인에서 연습하고 최근 7일의 학습량과 단원별 오답을 확인하세요.
+한국산업인력공단 및 정부 기관과 무관한 독립 학습 앱입니다.</p><nav><a href="../support.html?app=kor-0050">고객 지원</a><a href="../privacy.html?app=kor-0050">개인정보 보호</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
