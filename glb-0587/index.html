@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTEC L3 Engineering Foundation · Kinetic and potential energy | RushLabs</title>
+<meta name="description" content="A 100 kg block starts at 10 m/s. Will it clear a four-metre rise? Slide the block and see where its kinetic energy goes.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="../study-preview/site.css">
+</head><body style="--tone:#141a29"><header><strong>RushLabs</strong><nav></nav></header>
+<main><section><img class="icon" src="icon.png" alt="" width="86" height="86">
+<h1>BTEC L3 Engineering Foundation</h1><p class="lead">Kinetic and potential energy</p><p class="summary">A 100 kg block starts at 10 m/s. Will it clear a four-metre rise? Slide the block and see where its kinetic energy goes.</p>
+<a class="store" href="https://apps.apple.com/gb/app/id6806691055">On the App Store<span aria-hidden="true">↗</span></a><small>Study offline</small>
+</section><article data-answer="1">
+<div class="row">Practice question<img id="ori" src="../study-preview/ori3.png" alt=""></div>
+<div class="visual"><svg viewBox="0 0 320 116" fill="white" font-size="15" font-weight="600" text-anchor="middle" aria-hidden="true">
+<text x="14" y="21" text-anchor="start">Ramp</text><text id="reading" x="305" y="21" text-anchor="end">1 / 3</text>
+<g id="scene"><path d="M16 94L216 72V94Z" fill="#285778" stroke="#78d9ff" stroke-width="2"/><circle cx="48" cy="79" r="10" fill="#ffb948"/><text x="76" y="24">10 m/s</text><text x="270" y="72">4 m</text><text x="268" y="25">100 kg</text></g></svg></div><label for="adjust">Ramp</label>
+<input style="display:block;width:100%;height:44px;accent-color:var(--tone)" type="range" id="adjust" min="0" max="2" value="0" aria-valuetext="1 / 3" data-items="[[1, &quot;How large is the energy surplus or shortfall?&quot;, [&quot;8924 J&quot;, &quot;1076 J&quot;, &quot;538 J&quot;], &quot;5000 J − 3924 J = 1076 J. Reaches the top.&quot;, 1, &quot;&lt;path d=\&quot;M16 94L216 72V94Z\&quot; fill=\&quot;#285778\&quot; stroke=\&quot;#78d9ff\&quot; stroke-width=\&quot;2\&quot;/&gt;&lt;circle cx=\&quot;48\&quot; cy=\&quot;79\&quot; r=\&quot;10\&quot; fill=\&quot;#ffb948\&quot;/&gt;&lt;text x=\&quot;76\&quot; y=\&quot;24\&quot;&gt;10 m/s&lt;/text&gt;&lt;text x=\&quot;270\&quot; y=\&quot;72\&quot;&gt;4 m&lt;/text&gt;&lt;text x=\&quot;268\&quot; y=\&quot;25\&quot;&gt;100 kg&lt;/text&gt;&quot;], [2, &quot;How large is the energy surplus or shortfall?&quot;, [&quot;74904 J&quot;, &quot;89904 J&quot;, &quot;37452 J&quot;], &quot;7500 J − 82404 J = -74904 J. Stops short.&quot;, 0, &quot;&lt;path d=\&quot;M16 94L216 52V94Z\&quot; fill=\&quot;#285778\&quot; stroke=\&quot;#78d9ff\&quot; stroke-width=\&quot;2\&quot;/&gt;&lt;circle cx=\&quot;48\&quot; cy=\&quot;76\&quot; r=\&quot;10\&quot; fill=\&quot;#ffb948\&quot;/&gt;&lt;text x=\&quot;76\&quot; y=\&quot;24\&quot;&gt;5 m/s&lt;/text&gt;&lt;text x=\&quot;270\&quot; y=\&quot;72\&quot;&gt;14 m&lt;/text&gt;&lt;text x=\&quot;268\&quot; y=\&quot;25\&quot;&gt;600 kg&lt;/text&gt;&quot;], [3, &quot;How large is the energy surplus or shortfall?&quot;, [&quot;136782 J&quot;, &quot;2241 J&quot;, &quot;4482 J&quot;], &quot;66150 J − 70632 J = -4482 J. Stops short.&quot;, 2, &quot;&lt;path d=\&quot;M16 94L216 32V94Z\&quot; fill=\&quot;#285778\&quot; stroke=\&quot;#78d9ff\&quot; stroke-width=\&quot;2\&quot;/&gt;&lt;circle cx=\&quot;48\&quot; cy=\&quot;73\&quot; r=\&quot;10\&quot; fill=\&quot;#ffb948\&quot;/&gt;&lt;text x=\&quot;76\&quot; y=\&quot;24\&quot;&gt;21 m/s&lt;/text&gt;&lt;text x=\&quot;270\&quot; y=\&quot;72\&quot;&gt;24 m&lt;/text&gt;&lt;text x=\&quot;268\&quot; y=\&quot;25\&quot;&gt;300 kg&lt;/text&gt;&quot;]]" data-unit=" / 3"><p id="setup">How large is the energy surplus or shortfall?</p>
+<h2 id="question">Compare ½mv² and mgh on a smooth ramp. Use g = 9.81 m/s².</h2>
+<div role="group" aria-labelledby="question" id="choices"><button type="button" aria-pressed="false"><b>A</b>8924 J</button><button type="button" aria-pressed="false"><b>B</b>1076 J</button><button type="button" aria-pressed="false"><b>C</b>538 J</button></div>
+<p id="result" role="status" data-retry="Try again" data-success="Correct" data-why="5000 J − 3924 J = 1076 J. Reaches the top."></p>
+<button type="button" id="reset">Reset</button></article></main>
+<footer><p>Independent practice. Not affiliated with Pearson.</p><nav><a href="../support.html?app=glb-0587">Support</a><a href="../privacy.html?app=glb-0587">Privacy</a></nav></footer>
+<script>'use strict'
+const el=id=>document.getElementById(id)
+const slider=el('adjust'), items=JSON.parse(slider.dataset.items)
+const buttons=[...el('choices').querySelectorAll('button')]
+function show(i){
+ const result=el('result')
+ const correct=i===items[Number(slider.value)][4]
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ el('ori').src='../study-preview/ori'+(correct?8:3)+'.png'
+ result.textContent=i<0?'':correct?result.dataset.success+' · '+result.dataset.why:result.dataset.retry
+}
+function sync(){
+ const [amount,prompt,options,why,key,art]=items[Number(slider.value)]
+ const text=amount+slider.dataset.unit
+ slider.setAttribute('aria-valuetext',text)
+ el('reading').textContent=text
+ el('scene').innerHTML=art
+ el('setup').textContent=prompt
+ el('result').dataset.why=why
+ document.querySelector('article').dataset.answer=key
+ buttons.forEach((b,i)=>b.lastChild.textContent=options[i])
+ show(-1)
+}
+buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
+slider.addEventListener('input',sync)
+el('reset').addEventListener('click',()=>{slider.value=slider.defaultValue;sync();buttons[0].focus()})
+sync()
+</script></body></html>
