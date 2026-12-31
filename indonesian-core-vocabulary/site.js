@@ -7,6 +7,7 @@ const korean = preferred.startsWith('ko');
 const text = (en, ko) => korean ? ko : en;
 const language = text('en','ko');
 document.documentElement.lang = language;
+if (korean) document.title = find('title').dataset.ko;
 const picture = find('.mascot');
 if (korean) picture.alt = picture.dataset.ko;
 document.querySelectorAll('a[href^="."]').forEach(a => {
@@ -34,6 +35,7 @@ change.addEventListener('click', () => {
 if (find('#words')) quiz();
 
 function quiz(){
+  find('#quiz').setAttribute('aria-label', text('Quiz','퀴즈'));
   const data = JSON.parse(find('#words').textContent);
   const stage = find('#stage');
   const label = row => row[korean ? 2 : 1];
